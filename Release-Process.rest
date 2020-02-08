@@ -7,10 +7,18 @@ git, see: https://github.com/zeek/zeek/issues/488
 Release Checklist
 -----------------
 
-Follow all these steps in order to complete a Zeek release.  If this is your
-first time making a release, you might expect this to take at least 3 hours to
-get everything organized and pushed out, but with familiarity it's more like a
-1-2 hour job (good luck!).
+Follow all these steps to complete a Zeek release.  The order of the steps can
+be approximate and sometimes you may want to reorder things depending on what
+you are doing (e.g. making a release candidate, feature release, patch release, etc.).
+Try to read the full process ahead and understand the entire state of how things
+should end up.  Sometimes there are one-off things you need to do, or even discover
+along the way (like documentation changes or test updates).  Generally it can help
+to create your own checklist based on this summary and insert the novel, one-off tasks
+at the place where it makes most sense.
+
+If this is your first time making a release, you might expect this to take at least
+a full day to get everything organized and pushed out, but with familiarity it can
+be closer to only a couple hours, especially for simple patch releases (good luck!).
 
 * For a patch release (X.Y.Z), verify that the ``release/X.Y`` branch passes
   CI: it runs automatically on every commit to the branch, just make sure
