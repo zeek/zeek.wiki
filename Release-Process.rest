@@ -103,7 +103,7 @@ get everything organized and pushed out, but with familiarity it's more like a
   Watch the Read the Docs build and the https://docs.zeek.org page to see that
   it builds and goes live with the new version correctly.  When moving tags,
   sometimes you need to manually trigger a build on the Read the Docs web
-  interface for it to correctly pick up the updates.
+  interface for it to correctly pick up the changes.
 
 * Create a new GitHub release at https://github.com/zeek/zeek/releases by
   filling in the release notes and uploading the .tar.gz and .tar.gz.asc files.
