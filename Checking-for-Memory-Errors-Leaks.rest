@@ -1,7 +1,3 @@
-====================================
-How-To Check for Memory Errors/Leaks
-====================================
-
 Configure Zeek with AddressSanitizer
 ====================================
 
