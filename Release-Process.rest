@@ -12,7 +12,7 @@ be approximate and sometimes you may want to reorder things depending on what
 you are doing (e.g. making a release candidate, feature release, patch release, etc.).
 Try to read the full process ahead and understand the entire state of how things
 should end up.  Sometimes there are one-off things you need to do, or even discover
-along the way (like documentation changes or test updates).  Generally it can help
+along the way (like documentation changes, test updates, or other fixes).  Generally, it can help
 to create your own checklist based on this summary and insert the novel, one-off tasks
 at the place where it makes most sense.
 
