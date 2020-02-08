@@ -1,5 +1,3 @@
-# Welcome to the Zeek wiki!
-
 Development Guides
 ==================
 
