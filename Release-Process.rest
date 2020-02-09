@@ -43,21 +43,21 @@ be closer to only a couple hours, especially for simple patch releases (good luc
     $ # Sanity check the resulting tarfile
     $ git push && git push --tags
 
-  .. note::
+  Note::
 
-    It's usually best to use the version of ``update-changes`` linked from
-    Zeek's ``master`` branch, not whatever is in the release branch as the
-    former may include bug fixes that aren't in the release yet (e.g. if
-    those bugs were discovered in the process of making a previous release).
+        It's usually best to use the version of ``update-changes`` linked from
+        Zeek's ``master`` branch, not whatever is in the release branch as the
+        former may include bug fixes that aren't in the release yet (e.g. if
+        those bugs were discovered in the process of making a previous release).
 
-    The ``update-changes`` script can be also re-run for the same version if
-    you make last minute tweaks and it will delete the old tags and create new
-    ones, but you should only do that if the version hasn't been pushed yet.
+        The ``update-changes`` script can be also re-run for the same version if
+        you make last minute tweaks and it will delete the old tags and create new
+        ones, but you should only do that if the version hasn't been pushed yet.
 
-  .. note::
+  Note::
 
-    If pushing tags warns of ``release`` already existing, just delete it and
-    push again like ``git push --delete origin release && git push --tags``.
+        If pushing tags warns of ``release`` already existing, just delete it and
+        push again like ``git push --delete origin release && git push --tags``.
 
 * Python projects may additionally have a ``make upload`` target to upload the
   release to PyPI.
