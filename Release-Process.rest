@@ -90,7 +90,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Push tarfiles and signatures to webserver::
 
-    $ scp <*.tar.gz*> www.zeek.org:~www/public_html/downloads
+    $ scp *.tar.gz* www.zeek.org:~www/public_html/downloads
 
 * With the tags and tarfiles now pushed out, you can make a dummy commit in the
   ``www`` repo (e.g. add a blank line to download page) and watch to see if the
