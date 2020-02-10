@@ -151,8 +151,6 @@ release, with the following tweaks:
   eventually; their version numbers don’t matter much anyway. Once all
   submodules are tagged as releases, prepare betas for Zeek and BroControl.
 
-* Copy the tarfiles into the ``downloads/beta/`` directory, not ``downloads/``.
-
 * Edit the web pages in the ``www`` repository:
 
   * In ``scripts/make-docs`` add a line ``beta -beta`` to ``VERSIONS``.
