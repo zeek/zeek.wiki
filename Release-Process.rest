@@ -95,7 +95,8 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * With the tags and tarfiles now pushed out, you can make a dummy commit in the
   ``www`` repo (e.g. add a blank line to download page) and watch to see if the
   downloads page at https://www.zeek.org/download/index.html gets properly
-  updated with new release information/links.
+  updated with new release information/links.  If there was a beta/RC download
+  link that's no longer relevant, remove it at this time.
 
 * Create a release tag in the ``zeek-docs`` repository (it's also a submodule
   of ``zeek`` in the ``doc/`` dir).  Commands to do that look may look like
@@ -151,9 +152,5 @@ release, with the following tweaks:
   eventually; their version numbers don’t matter much anyway. Once all
   submodules are tagged as releases, prepare betas for Zeek and BroControl.
 
-* Edit the web pages in the ``www`` repository:
-
-  * In ``scripts/make-docs`` add a line ``beta -beta`` to ``VERSIONS``.
-
-  * In ``root/download/index.rst`` enable the (raw HTML) block that shows the
-    link to the beta tarfile .
+* Edit the web pages in the ``www`` repository: In ``root/download/index.rst``
+  enable the (raw HTML) block that shows the link to the beta tarfile .
