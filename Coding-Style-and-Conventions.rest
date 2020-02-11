@@ -268,3 +268,15 @@ In new code, prefer using default initialization to set the values of member
 variables when they are defined in the header. Override the values in
 constructors only when necessary. For older code, use constructor
 initialization for consistency.
+
+Class Member Initialization
+--------------------
+
+Member initialization lists should be attached to the class name, with a
+space on either side of the ``:``. For example:
+
+.. sourcecode:: c++
+
+  Type : var(value), var2(value2)
+
+Members can move down to a second line if space is necessary.
