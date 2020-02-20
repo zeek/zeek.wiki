@@ -1,8 +1,5 @@
-The intended release schedule is detailed at:
-https://blog.zeek.org/2019/04/new-zeek-release-schedule.html
-
-For more background and a visual of how the release branching is managed in
-git, see: https://github.com/zeek/zeek/issues/488
+See [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence) for the intended release
+schedule as well as explanation and visual representation of the versioning scheme.
 
 Release Checklist
 -----------------
