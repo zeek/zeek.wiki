@@ -1,7 +1,7 @@
 
 # Types of Releases
 
-We strive to maintain a balance between providing quick access to new Zeek functionality for users willing to upgrade frequently, as well as long-term stability for those preferring the interruption to their operational setup. To that end, we maintain two separate release tracks: 
+We strive to maintain a balance between providing quick access to new Zeek functionality for users willing to upgrade frequently, as well as long-term stability for those preferring less interruption to their operational setup. To that end, we maintain two separate release tracks: 
 
 1. About every four months, we publish a *feature* release cut from the current development tree. We consider these releases stable and ready for production usage. For the current release we provide further maintenance updates with important fixes as needed. A feature release may be somewhat disruptive to current users due to the introduction of new features and changes to existing functionality.
 
@@ -15,16 +15,16 @@ Each new LTS release carries an updated major version: `3.0.0`, `4.0.0`, `5.0.0`
 
 Feature releases retain the major version of the current LTS release but increase the minor version with each release (e.g., `3.1.0`, `3.2.0`, `3.3.0`). Any further maintenance updates to a feature release increase its patch level (e.g., `3.1.1`, `3.1.2`, `3.1.3`).
 
-For release candidates, the version will match that of the upcoming release, with `-rcN` appended (e.g., `3.1-rc1`).
+For release candidates, the version will match that of the upcoming release, with `-rcN` appended (e.g., `3.1.0-rc1`).
 
-Finally, if you happen to see a version number `x.y.z-dev-NNN`, then that's an unstable development version from the git repository. Such a version number indicates that this development version will eventually become release version `x.y.z`, and that so far `NNN` commits have gone into the development since the previous feature release. As an example, `3.1.0-dev-NNN` will eventually turn into `3.1.0-rc1`, then into `3.1.0`. 
+Finally, if you happen to see a version number `x.y.z-dev.NNN`, then that's an unstable development version from the git repository. Such a version number indicates that this development version will eventually become release version `x.y.z`, and that so far `NNN` commits have gone into the development since the previous feature release. As an example, `3.1.0-dev.NNN` will eventually turn into `3.1.0-rc1`, then into `3.1.0`. 
 
 In short:
 - `x.0.0` are stables releases with one year of support
 - `x.y.0` with `y` > 0 are feature releases with about 4 months of support
 - `x.y.z` with `z` > 0 are maintenance updates 
-- `x.y.z-rcN` is the `n`-th release candidate for `x.y.z`
-- `x.y.z-dev-NNN` are unstable, non-release versions with no support
+- `x.y.z-rcN` is the `N`-th release candidate for `x.y.z`
+- `x.y.z-dev.NNN` are unstable, non-release versions with no support
 
 # Backwards Compatibility
 
