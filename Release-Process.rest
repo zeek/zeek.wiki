@@ -1,4 +1,4 @@
-See [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence) for the intended release
+See `Release Cadence <https://github.com/zeek/zeek/wiki/Release-Cadence>`_ for the intended release
 schedule as well as explanation and visual representation of the versioning scheme.
 
 Release Checklist
