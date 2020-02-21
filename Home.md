@@ -1,10 +1,10 @@
-Development Guides
-==================
-
-Processes & Policies
---------------------
+Project Policies and Processes
+==============================
 
 * [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence)
+
+Development Guides
+==================
 
 Contributors
 ------------
