@@ -16,3 +16,8 @@ Maintainers
 -----------
 
 * [Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
+
+Archived Content
+================
+
+* [Old development docs & notes](https://old.zeek.org/development/index.html)
