@@ -17,6 +17,11 @@ Maintainers
 
 * [Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
 
+On-going Work
+=============
+
+* [Performance investigations](http://github.com/zeek/zeek/wiki/Performance-Investigations)
+
 Archived Content
 ================
 
