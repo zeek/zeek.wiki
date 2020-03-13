@@ -85,7 +85,16 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
     $ for f in *.tar.gz; do gpg --detach-sign -a -u F8CB8019 --openpgp -o $f.asc $f; done
 
-* Push tarfiles and signatures to webserver::
+* Push tarfiles and signatures to webserver: download.zeek.org is hosted on S3.
+  simply push the files into the download.zeek.org bucket, e.g. using the aws cli:
+
+    $ aws s3 zeek-4.0.1.tar.gz s3://download.zeek.org/
+
+  The index page is automatically regenerated using a lambda when objects change. This regeneration
+  can take a few seconds. Please check that the new file does show up on https://download.zeek.org
+  after a while.
+
+  For now, also copy the files to our release archive on old.zeek.org:
 
     $ scp *.tar.gz* www.zeek.org:~www/public_html/downloads
 
