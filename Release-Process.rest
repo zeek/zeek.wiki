@@ -93,7 +93,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   The index page is automatically regenerated using a lambda when objects change. This regeneration
   can take a few seconds. Please check that the new file does show up on https://download.zeek.org
   after a while. If you want to upload files that are now supposed to show up in the index, put them
-  into the ```data/``` subdirectory. Neither the directory nor the files in it are included in the directory
+  into the ``data/`` subdirectory. Neither the directory nor the files in it are included in the directory
   index.
 
   For now, also copy the files to our release archive on old.zeek.org:
