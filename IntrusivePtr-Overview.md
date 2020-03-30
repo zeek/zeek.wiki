@@ -116,4 +116,4 @@ rv->Assign(2, addr_val.release());
 
 The first assignment shows we can just pass in the necessary +1 reference in the usual way by calling `Ref()`, then the second assignment shows we can also `release()` the reference implicit in the `IntrusivePtr` object itself and pass that along.  After releasing, the `IntrusivePtr` object essentially becomes a `nullptr`, not to be subsequently accessed.
 
-For functions that take a raw pointer argument and either don't participate in ref-counting or do the necessary `Ref()` call themselves, simple use `IntrusivePtr::get()` to access the raw pointer without modifying the ref-count.
+For functions that take a raw pointer argument and either don't participate in ref-counting or do the necessary `Ref()` call themselves, simply use `IntrusivePtr::get()` to access the raw pointer without modifying the ref-count.
