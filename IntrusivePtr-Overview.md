@@ -71,7 +71,22 @@ There's two main scenarios:
 
 * Returning an `IntrusivePtr` value simply means the caller is taking ownership of a +1 reference count which the `IntrusivePtr` will automatically take care of.  If it goes out of scope, the destructor calls `Unref()`, or if you then `std::move()` it to some other API that consumes `IntrusivePtr`, you've effectively passed ownership of the object lifetime.
 
-* Returning an `const IntrusivePtr&` value may be expected for some "getter" type functions.  It's again a simple case that doesn't need much thought for a caller to "handle" correctly: they can access the object like usual and if they need to pass it around, the other APIs taking an `IntrusivePtr` will automatically increment the reference count via the copy constructor.
+* Returning an `const IntrusivePtr&` value may be ok for some "getter" type functions (those that are simply returning reference to a data member that's already an `IntrusivePtr`).  It's again a simple case that doesn't need much thought for a caller to "handle" correctly: they can access the object like usual and if they need to pass it around or store it, the other APIs taking an `IntrusivePtr` will automatically increment the reference count via the copy constructor.
+
+### Calling Functions / Queuing Events
+
+These operations are basically the same as before, except rather than the argument list storing `Val*`, they pass along `IntrusivePtr`.  There are also some variadic templates for convenience of forwarding individual arguments to the `zeek::Args` constructor (which is an alias for `std::vector<IntrusivePtr<Val>>`).
+
+```c++
+// Example of calling script-layer functions
+auto func = global_scope()->Lookup("foo")->ID_Val()->AsFunc();
+func->Call(make_intrusive<StringVal>("1st arg"), make_intrusive<StringVal>("2nd arg"));
+```
+
+```c++
+// Example of enqueuing script-layer events
+mgr.Enqueue(my_event, make_intrusive<StringVal>("1st arg"), make_intrusive<StringVal>("2nd arg"));
+```
 
 ## Transitionary Usage Examples
 
