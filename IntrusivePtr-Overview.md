@@ -27,6 +27,8 @@ auto myval = make_intrusive<StringVal>("hello world");
 
 The `make_intrusive` function will forward all its arguments to the constructor you would have otherwise used for `new` allocation.  There are also several operator overloads for `IntrusivePtr` that make it natural to use like a regular pointer: `*`, `->`, `!`, etc.
 
+Note that a `nullptr` may also be implicitly converted to an `IntrusivePtr` for convenience.
+
 ### Passing `IntrusivePtr` Objects
 
 Here's an example comparing `RecordVal::Assign()` APIs:
