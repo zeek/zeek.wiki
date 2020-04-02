@@ -96,9 +96,15 @@ In a perfect world where every API is already moved to use `IntrusivePtr`, the a
 
 ### Creating `IntrusivePtr` Objects from Raw Pointers
 
-There are is a special constructor to help:
+There is a special constructor to help:
 
 ```c++
+Val* foo()
+    { return new StringVal("hi"); }
+
+void corge(IntrusivePtr<Val> v)
+    { /* Does something with "v" */ }
+
 Val* val = foo();
 IntrusivePtr v1{AdoptRef{}, val};
 corge(std::move(v1));
@@ -107,6 +113,12 @@ corge(std::move(v1));
 Here, `foo()` returned a raw pointer (with +1 ref-count) for us to manage and we create an `IntrusivePtr` to adopt ownership of that reference (no need to explicitly `Unref(val)` later on in this example).  You can go on to use `v1` in any of the typical ways described earlier.
 
 ```c++
+Val* bar()
+    { return some_preexisting_val; }
+
+void corge(IntrusivePtr<Val> v)
+    { /* Does something with "v" */ }
+
 Val* val = bar();
 IntrusivePtr v2{NewRef{}, val};
 corge(std::move(v2));
