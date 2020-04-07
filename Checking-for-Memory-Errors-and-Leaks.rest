@@ -48,7 +48,8 @@ Misc. Notes
 - Broker unit tests can also be run with sanitizers enabled (same configuration
   command as above), but tests for the python bindings may need to run like::
 
-    LD_PRELOAD=/lib/x86_64-linux-gnu/libasan.so.5 ASAN_OPTIONS="detect_leaks=0" ctest -R python
+    LD_PRELOAD=$(gcc -print-file-name=libasan.so) ASAN_OPTIONS="detect_leaks=0" ctest -R python
+    # For Clang, location of libasan available via $(clang -print-file-name=libclang_rt.asan-x86_64.so)
 
 - There's no need to write tests in any special way.  LeakSanitizer will be
   enabled before ``zeek_init()`` and even just before any top-level script
