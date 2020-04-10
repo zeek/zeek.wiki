@@ -100,11 +100,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
     $ scp *.tar.gz* old.zeek.org:~www/public_html/downloads
 
-* With the tags and tarfiles now pushed out, you can make a dummy commit in the
-  ``www`` repo (e.g. add a blank line to download page) and watch to see if the
-  downloads page at https://www.zeek.org/download/index.html gets properly
-  updated with new release information/links.  If there was a beta/RC download
-  link that's no longer relevant, remove it at this time.
+* Update the downloads page at https://zeek.org/get-zeek/ (release number/date and links to release tarfile/notes)
 
 * Create a release tag in the ``zeek-docs`` repository (it's also a submodule
   of ``zeek`` in the ``doc/`` dir).  Commands to do that look may look like
