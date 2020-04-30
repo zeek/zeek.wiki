@@ -116,7 +116,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   Watch the Read the Docs build and the https://docs.zeek.org page to see that
   it builds and goes live with the new version correctly.  When moving tags,
   sometimes you need to manually trigger a build on the Read the Docs web
-  interface for it to correctly pick up the changes.  Docs associated with
+  interface for it to correctly pick up the changes.  If an "LTS", "current" or
+  other release tag still fails to trigger a new build, "Edit" the version,
+  "wipe" it, and then trigger a build manually.  Docs associated with
   specific version numbers can be activated/deactivated via the RTD
   web interface at this point.
 
