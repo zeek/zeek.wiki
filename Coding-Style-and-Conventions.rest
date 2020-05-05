@@ -196,6 +196,29 @@ Class Member Visibility/Ordering
 - Attempt to order member variables to avoid the compiler adding padding
   between them and bloating the size of the objects.
 
+Zeek Namespaces
+===============
+
+Zeek is the process of migration to using two primary namespaces: `zeek`
+and `zeek::detail`. The `zeek` namespace is intended for interfaces that
+are used by external plugins and other code that expect a stable API. Any
+changes to this code will strictly follow the Zeek team's deprecation
+process. On the other hand, code in the `zeek::detail` namespace will not
+necessarily maintain a stable API. It is still available for use by
+external code, but the APIs included should be not be relied upon to not
+change from release to release.
+
+All of Zeek's headers will eventually live inside these two namespaces. As
+we are moving towards that world, we will follow our standard deprecation
+process for everything moving into `zeek`, meaning that we will initially
+keep aliases available inside the current global namespace. We will
+generally not keep aliases for anything moving into `zeek::detail`,
+although we may make exceptions in cases of substantial impact on external
+code. During the transition, everything still living only in the global
+namespace continues to follow the current semantics: No stability
+guarantees, but a "best effort" approach of not needlessly breaking APIs
+between releases.
+
 Language Support and Preferences
 ================================
 
