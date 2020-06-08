@@ -1,6 +1,14 @@
-Project Policies and Processes
-==============================
+Project Governance & Policies
+=============================
 
+* [Code Of Conduct](https://zeek.org/community-code-of-conduct)
+* [Slack Guidelines](https://zeek.org/slack-guidelines)
+
+Technical Processes
+===================
+* [Technical Projects & Roles](https://github.com/zeek/zeek/wiki/Technical-Projects-&-Roles)
+* [General Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
+* [Security Release Process](https://github.com/zeek/zeek/wiki/Security-Release-Process)
 * [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence)
 
 Development Guides
@@ -9,6 +17,7 @@ Development Guides
 Contributors
 ------------
 
+* [Contribution Guide](https://github.com/zeek/zeek/wiki/Contribution-Guide)
 * [Coding Style and Conventions](https://github.com/zeek/zeek/wiki/Coding-Style-and-Conventions)
 * [How-To Check for Memory Errors/Leaks](https://github.com/zeek/zeek/wiki/Checking-for-Memory-Errors-and-Leaks)
 * [`IntrusivePtr` Usage Guide](https://github.com/zeek/zeek/wiki/IntrusivePtr-Overview)
