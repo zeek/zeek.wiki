@@ -1,0 +1,116 @@
+## Security Reporting
+
+The Zeek Project is eager to work with the community to resolve any security vulnerabilities. We strive to address security concerns in a timely manner, and to properly acknowledge the contributor(s). To report a security vulnerability, please follow the [process on our website](https://zeek.org/security-reporting/).
+
+## Handling of Security Issues
+
+The handling of security issues poses a challenge for any open source project, as maintainers straddle the line between providing the usual transparency into development while shielding users from attacks before they have the means to protect themselves. For that reason, we generally treat severe security issues as confidential until we are ready to publish updates for all currently supported Zeek releases. At that point we will then open source the fix and provide additional context on the vulnerability’s implications.
+
+### Preparation of a Fix
+
+As we learn about a security issue, we first assess its severity by categorizing the vulnerability into one of the following groups:
+
+1. **Critical:**
+
+    1. Remotely exploitable vulnerabilities that may let attackers elevate their privileges, execute custom code, or modify system assets.
+
+    2. Remotely exploitable vulnerabilities that may provide attackers access to highly sensitive site information (e.g., password database, arbitrary files).
+
+2. **High**:
+
+    3. Remotely exploitable vulnerabilities that let attackers carry out denial of service attacks leaving Zeek functionality unavailable (e.g., by causing a crash or clogging up resources).
+
+    4. Remotely exploitable vulnerabilities that may provide attackers access to relatively insensitive site information (e.g., local IP addresses).
+
+3. **Medium**
+
+    5. Vulnerabilities that require local system access for exploitation.
+
+4. **Low, or no risk**: Anything that’s unlikely to impact a site’s operational security.
+
+We may up- or downgrade vulnerabilities based on their likelihood of exploitation. For example, a readily available exploit script that can remotely trigger any Zeek installation out there to immediately crash, would move the vulnerability from High to Critical. Likewise, a report that’s been prematurely, unintentionally, or irresponsibly disclosed would also qualify a vulnerability’s severity to be upgraded. On the other hand, a vulnerability that requires an obscure Linux kernel option to be set for exploitation, may move a Critical rating down to High or even just Medium.
+
+It is the responsibility of the *Zeek Security Team (ZST; see below)* to assess the severity of an  incoming security report. The rating then determines whether the issue requires confidential treatment:
+
+* For Low & Medium vulnerabilities, we will develop the patch inside the public git repository, and then push it out with the next patch release (which we may decide to pull forward). In this case, we will also add the issue to the [public meta ticket](https://github.com/zeek/zeek/issues/724) where we collect changes scheduled to go into the next patch release.
+
+* For High & Critical vulnerabilities, we will track the issue inside a separate, non-public issue tracker that’s accessible only to members of the Zeek Security Team. We will discuss fixes and proposed patches there, and we will not commit them to any public repository at this point. We expect ZST members to treat the information as confidential until openly published: They must not reveal any specifics to people who are not already privy to the information (unless the group decides that we need to involve additional, trusted people to develop and/or test a fix). Once we have developed a final fix, we collect sign-off from at least two of the Merge Masters (excluding the author of the fix) before proceeding further.
+
+The ZST determines the course of action within at most a week after the initial report.  We will then let the reporter know what to expect and begin working on the fix.
+
+Once we have a finalized fix (meaning sign-offs were obtained for a High/Critical severity patch, or else a Low/Medium severity patch has been merged into the master branch) , the ZST decides on a release date as well as the lead time for informing Zeek’s *Private Distributors Group* (see below) about the upcoming release. We will base the timeline on the issue’s severity, per the following table:
+
+<table>
+  <tr>
+    <td><b>Severity</b></td>
+    <td><b>Max time to fix release</b></td>
+    <td><b>Lead time for PDG</b></td>
+  </tr>
+  <tr>
+    <td>Critical</td>
+    <td>ASAP</td>
+    <td>24 hours</td>
+  </tr>
+  <tr>
+    <td>High</td>
+    <td>4 weeks</td>
+    <td>2 business days</td>
+  </tr>
+  <tr>
+    <td>Medium</td>
+    <td>12 weeks</td>
+    <td>1 week</td>
+  </tr>
+  <tr>
+    <td>Low</td>
+    <td>With next regular release</td>
+    <td>(no advance notice)</td>
+  </tr>
+</table>
+
+
+### Distribution of Updates
+
+Once we have a fix ready and decided on timeline, the distribution will happen in two steps:
+
+1. Ahead of release day, we inform the Private Distributors Group about the upcoming release for levels Medium or higher. The communication will include a description of the issue, an assessment of its severity, and any patches to fix the problem for all currently supported Zeek releases.
+
+2. On release day, we will first apply the patches to the affected public repositories. We will perform standard regression testing, and then publish updated releases as quickly as possible. Once published, we will announce the releases, including the same information that previously went out to the Private Distributors Group.
+
+The ZST may decide on a custom timeline, or a different process, on a case-by-case basis. It may choose to include a fix into a broader update that’s already planned as long as doing so does not further delay its release.
+
+## Zeek Security Team
+
+The Zeek Security Team consists of a small, trusted group of people who have volunteered to help triage and fix Zeek security issues. The team can be collectively reached at [security@zeek.org](mailto:security@zeek.org). Make sure to use [our GPG key](https://zeek.org/security-reporting/) for any discussion of security issues.
+
+The Zeek Security Team automatically includes all the Merge Masters as well as the Chair of the Leadership Team. Additional Team Members may be selected to join as well. Any change in membership must be approved by 2/3 of the current group, as well as by 2/3 of the Merge Masters.
+
+## Private Distributors Group
+
+Understanding that several downstream projects depend on Zeek, we maintain a small, carefully vetted list of third-party distributors of Zeek who we provide with advanced notice of upcoming security updates. Due to the sensitivity of the information being distributed, we require all of the following for an organization to become part of this group:
+
+1. Have an actively monitored security email alias for us to use.
+
+2. Have a clearly defined individual as a point of contact, along with a member of the Zeek Security Team vouching for that person.
+
+3. Be a Zeek distributor with a user base not limited to their own organization.
+
+4. Have a verifiable track record of providing security updates for their distribution of Zeek.
+
+5. Do not be a downstream, or rebuild, of another 3rd party distribution.
+
+6. Be an active contributor to the Zeek community.
+
+7. Accept the *Embargo Policy* that is outlined below.
+
+All communication with the Private Distributors Group takes place inside a private channel on Zeek’s Slack.
+
+If you are interested in joining the group, please contact [security@zeek.org](mailto:security@zeek.org) with the corresponding information. The Zeek Security Team will decide by 2/3 majority vote if you satisfy the requirements. The team may remove group members who no longer qualify likewise with 2/3 majority.
+
+### Embargo Policy
+
+The information members receive through their membership in the Private Distributors Group must not be made public, shared, nor even hinted at anywhere beyond the need-to-know within their specific teams, except with the Zeek Security Team’s explicit approval. This holds true until the issue’s public disclosure date/time. Members may not use the information for anything other than getting the issue fixed for their respective distribution's users.
+
+In the unfortunate event that a member shares information beyond what is allowed by this policy, they must urgently inform [security@zeek.org](mailto:security@zeek.org) of exactly what information leaked and to whom.
+
+_(Credit: The specifics on the Private Distributors Group are adapted from **[Kubernetes security process*.](https://github.com/kubernetes/security))_
