@@ -113,4 +113,4 @@ The information members receive through their membership in the Private Distribu
 
 In the unfortunate event that a member shares information beyond what is allowed by this policy, they must urgently inform [security@zeek.org](mailto:security@zeek.org) of exactly what information leaked and to whom.
 
-_(Credit: The specifics on the Private Distributors Group are adapted from **[Kubernetes security process*.](https://github.com/kubernetes/security))_
+_(Credit: The specifics on the Private Distributors Group are adapted from [Kubernetes security process](https://github.com/kubernetes/security))_.
