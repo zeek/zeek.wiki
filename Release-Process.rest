@@ -136,9 +136,16 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * Close the GitHub release project: https://github.com/zeek/zeek/projects
 
 * Send an announcement email to zeek@zeek.org and zeek-announce@zeek.org.
-  Signing the mail can be done like::
+  Optionally sign the mail if you think it important (usually isn't
+  because the announcement only contains links to HTTPS-hosted release
+  notes along with signed-tarfile)::
 
     $ gpg --clear-sign -a -u F8CB8019 --openpgp -o <output name>.asc.txt <input file>
+
+* Announce on other social media
+
+  * `Twitter <https://twitter.com/zeekurity>`_
+  * `Slack <https://zeekorg.slack.com>`_
 
 Release Candidates
 ------------------
