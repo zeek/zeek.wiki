@@ -12,19 +12,20 @@ As we learn about a security issue, we first assess its severity by categorizing
 
 1. **Critical:**
 
-    1. Remotely exploitable vulnerabilities that may let attackers elevate their privileges, execute custom code, or modify system assets.
+    - Remotely exploitable vulnerabilities that may let attackers elevate their privileges, execute custom code, or modify system assets.
 
-    2. Remotely exploitable vulnerabilities that may provide attackers access to highly sensitive site information (e.g., password database, arbitrary files).
+    - Remotely exploitable vulnerabilities that may provide attackers access to highly sensitive site information (e.g., password database, arbitrary files).
 
 2. **High**:
 
-    3. Remotely exploitable vulnerabilities that let attackers carry out denial of service attacks leaving Zeek functionality unavailable (e.g., by causing a crash or clogging up resources).
+    - Remotely exploitable vulnerabilities that let attackers carry out denial of service attacks leaving Zeek functionality unavailable (e.g., by causing a crash or clogging up resources).
 
-    4. Remotely exploitable vulnerabilities that may provide attackers access to relatively insensitive site information (e.g., local IP addresses).
+    - Remotely exploitable vulnerabilities that may provide attackers access to relatively insensitive site information (e.g., local IP addresses).
 
 3. **Medium**
 
-    5. Vulnerabilities that require local system access for exploitation.
+    - Vulnerabilities that require local system access for exploitation.
+    - Evasion attacks affecting Zeek's detection & analysis capabilities.
 
 4. **Low, or no risk**: Anything that’s unlikely to impact a site’s operational security.
 
