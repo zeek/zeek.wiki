@@ -104,7 +104,9 @@ Understanding that several downstream projects depend on Zeek, we maintain a sma
 
 7. Accept the *Embargo Policy* that is outlined below.
 
-All communication with the Private Distributors Group takes place inside a private channel on Zeek’s Slack.
+Communication with the Private Distributors Group will take place over email to the specified aliases, as well as inside a private Slack channel to which the point of contacts will be invited.
+
+takes place inside a private channel on Zeek’s Slack.
 
 If you are interested in joining the group, please contact [security@zeek.org](mailto:security@zeek.org) with the corresponding information. The Zeek Security Team will decide by 2/3 majority vote if you satisfy the requirements. The team may remove group members who no longer qualify likewise with 2/3 majority.
 
