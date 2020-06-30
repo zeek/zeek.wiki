@@ -31,6 +31,8 @@ On-going Work
 =============
 
 * [Performance investigations](http://github.com/zeek/zeek/wiki/Performance-Investigations)
+* [Zeek Supervisor Client Design](http://github.com/zeek/zeek/wiki/Zeek-Supervisor-Client)
+* [Zeek Supervisor Log Handling Design](http://github.com/zeek/zeek/wiki/Zeek-Supervisor-Log-Handling)
 
 Archived Content
 ================
