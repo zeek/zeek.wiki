@@ -1,5 +1,5 @@
 `IntrusivePtr` is a type of [smart pointer](https://en.wikipedia.org/wiki/Smart_pointer)
-that Zeek will start using comprehensively with release 3.2.  Associated
+that Zeek uses more comprehensively starting with release 3.2.  Associated
 benefits/goals:
 
 * Decrease amount of reference counting bugs that we've come to expect from the
@@ -12,6 +12,9 @@ benefits/goals:
 * Eliminate memory leaks that may occur during the stack unwind caused by
   runtime interpreter exceptions being thrown after encountering a Zeek
   scripting error (e.g. accessing uninitialized field/variable).
+
+(Note that examples below don't use the new `zeek::` namespace scoping
+everywhere you might need/want to in your own code).
 
 ## Usage Examples
 
@@ -213,3 +216,10 @@ For functions that take a raw pointer argument and either don't participate in
 ref-counting or do the necessary `Ref()` call themselves, simply use
 `IntrusivePtr::get()` to access the raw pointer without modifying the
 ref-count.
+
+## Convenience Aliases
+
+To help with code read-ability and type-ability, convenience aliases
+are generally provided for most `IntrusivePtr<T>`.  e.g. prefer to use `xPtr`
+instead of `IntrusivePtr<x>`, such as `ValPtr`, `TypePtr`, `RecordValPtr`,
+`RecordTypePtr`, `AttrPtr`, etc.
