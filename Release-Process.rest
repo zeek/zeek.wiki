@@ -159,11 +159,8 @@ release, with the following tweaks:
   the form ``vX.Y.Z-rc*`` (e.g. v3.0.0-rc1).
 
 * When doing a Zeek beta, it’s usually best to simply go ahead and make
-  releases of all the submodules, except BroControl, first. Often the
+  releases of all the submodules first. Often the
   submodules won’t change anymore between beta and release, so that saves some
   time later. If a submodule changes, just do another release for it
   eventually; their version numbers don’t matter much anyway. Once all
-  submodules are tagged as releases, prepare betas for Zeek and BroControl.
-
-* Edit the web pages in the ``www`` repository: In ``root/download/index.rst``
-  enable the (raw HTML) block that shows the link to the beta tarfile .
+  submodules are tagged as releases, prepare the Zeek RC.
