@@ -100,7 +100,10 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
     $ scp *.tar.gz* old.zeek.org:~www/public_html/downloads
 
-* Update the downloads page at https://zeek.org/get-zeek/ (release number/date and links to release tarfile/notes)
+* Update the downloads page at https://zeek.org/get-zeek/ via https://zeek.org/wp-admin/
+
+  * Go to Pages -> Get Zeek -> Edit With Divi, then ensure correct release number/date
+    and links to release tarfile/notes
 
 * Create a release tag in the ``zeek-docs`` repository (it's also a submodule
   of ``zeek`` in the ``doc/`` dir).  Commands to do that look may look like
