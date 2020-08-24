@@ -1,7 +1,7 @@
 Project Governance & Policies
 =============================
 
-* [Code Of Conduct](https://zeek.org/community-code-of-conduct)
+* [Code Of Conduct](https://github.com/zeek/zeek/wiki/Code-of-Conduct)
 * [Slack Guidelines](https://zeek.org/slack-guidelines)
 * [Zeek Project Leadership Team Process and Description](https://github.com/zeek/zeek/wiki/Zeek-Project--Leadership-Team----Process-and-Description)
 
