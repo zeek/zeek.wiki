@@ -28,6 +28,7 @@ Maintainers
 -----------
 
 * [Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
+* [Binary Package Maintenance](https://github.com/zeek/zeek/wiki/Binary-Package-Maintenance)
 
 On-going Work
 =============
