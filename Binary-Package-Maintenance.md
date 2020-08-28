@@ -53,3 +53,9 @@ Updating deb packages is a bit more involved than updating RPMs. For debian, the
 You typically have to at least update the ``.install`` files - they should mirror the changes to the rpm ``.spec`` file. For details on OBS and debian packages, see [the OBS page about debian packages](https://en.opensuse.org/openSUSE:Build_Service_Debian_builds). Also see the [debian packaging documentation](https://wiki.debian.org/Packaging).
 
 Unlike for rpm files, debian typically does not warn you about errors like missing/extra files.
+
+## Package maintenance
+
+When disabling a distribution (because we dropped support), note that you will manually have to remove the old build artifacts. Otherwise the last build version will remain on the server.
+
+The command to do this is ``osc wipebinaries --build-disabled`` -- but don't trust it -- check if the package is still there after a few hours. Sometimes it doesn't work.
