@@ -13,6 +13,10 @@ Technical Processes
 * [Security Release Process](https://github.com/zeek/zeek/wiki/Security-Release-Process)
 * [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence)
 
+Binary Packages
+===============
+* [Linux Binary Package information](https://github.com/zeek/zeek/wiki/Binary-Packages)
+
 Development Guides
 ==================
 
