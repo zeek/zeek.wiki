@@ -95,7 +95,7 @@ The election process will begin in August.
 23  August - Nomination Process Ends  
 24  August - Review Process Begins  
 4   September- Review Process Ends  
-7   September - Testimonial Phase Begins
+7   September - Testimonial Phase Begins<br/>
 18  September - Testimonial Phase Ends  
 21  September - Voting Process Begins  
 2  October - Voting Process Ends  
