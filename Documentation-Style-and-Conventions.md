@@ -106,11 +106,11 @@ Further tips:
   the `:doc:` role markup can be used like normal.  Here's an example:
 
   ```
-  ## This renders a link (in the summary section) to the documenation for
+  ## This renders a link (in the summary section) to the documentation for
   ## base/protocols/conn/main.zeek
   ## :doc:`/scripts/base/protocols/conn/main`
   ##
-  ## This would render a link to an index of all the script docs withinin the
+  ## This would render a link to an index of all the script docs within the
   ## base/protocols/conn/ directory:
   ## :doc:`/scripts/base/protocols/conn/index`
   ```
