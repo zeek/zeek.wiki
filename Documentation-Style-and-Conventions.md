@@ -1,4 +1,4 @@
-# Zeek Documentation Guidelines/Overview
+# Overview
 
 Documentation that's closely related to particular Zeek versions (e.g. `master`
 vs. `LTS`) is hosted by Read the Docs at https://docs.zeek.org.
