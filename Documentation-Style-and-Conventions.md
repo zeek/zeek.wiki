@@ -78,7 +78,7 @@ The associated *reStructuredText* that is produced from that Zeek script is
 here: https://raw.githubusercontent.com/zeek/zeek-docs/master/scripts/zeekygen/example.zeek.rst
 
 The final HTML output rendered by *Sphinx* is here:
-https://docs.zeek.org/en/current/scripts/zeekygen/example.zeek.html
+https://docs.zeek.org/en/master/scripts/zeekygen/example.zeek.html
 
 Further tips:
 
