@@ -59,7 +59,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * Python projects may additionally have a ``make upload`` target to upload the
   release to PyPI.
 
-* Ensure the ``zeek-docs`` repo has generated all the latest content::
+* (Starting from Zeek v4.0.0+) Ensure the ``zeek-docs`` repo has generated all the latest content::
 
     $ ./ci/update-zeekygen-docs.sh
 
