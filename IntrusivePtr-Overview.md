@@ -8,7 +8,7 @@ benefits/goals:
 * Help developers since the task of understanding reference-ownership semantics
   becomes implicit in the API rather than having to either read comments or
   implementation to figure it out (a task subject to be repeated frequently and
-  also prone to miss-remembering).
+  also prone to misremembering).
 * Eliminate memory leaks that may occur during the stack unwind caused by
   runtime interpreter exceptions being thrown after encountering a Zeek
   scripting error (e.g. accessing uninitialized field/variable).
@@ -99,7 +99,7 @@ ownership ambiguity mentioned previously.
 
 ### Returning `IntrusivePtr` Objects
 
-There's two main scenarios:
+There are two main scenarios:
 
 * Returning an `IntrusivePtr` value simply means the caller is taking ownership
   of a +1 reference count which the `IntrusivePtr` will automatically take care
