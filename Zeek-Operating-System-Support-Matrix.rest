@@ -78,6 +78,11 @@ Fedora 29 & 30; Ubuntu 19.04 & 19.10
 
 The distributions are out of official support. We still provide zeek & zeek-lts packages; however zeek-nightly is not build for these distributions anymore. Binary packages will be dropped for our next major release.
 
+Ubuntu 14.04
+------------
+
+The default compiler on Ubuntu 14.04 is too old to compile recent versions of Zeek. OBS only provides packages for zeek-lts (3.0).
+
 Ubuntu 16.04
 ------------
 
