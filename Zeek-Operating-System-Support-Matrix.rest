@@ -1,4 +1,4 @@
-The following table shows Zeek Operating System support, as well as if we perform CI tests against the OS, and if we provide `binary packages using the OpenSuse Build Service <https://github.com/zeek/zeek/wiki/Binary-Packages>`_ for it.
+The following table shows Zeek Operating System support using the default toolset of the OS. It also shows if we perform CI tests against the OS, and if we provide `binary packages using the OpenSuse Build Service <https://github.com/zeek/zeek/wiki/Binary-Packages>`_ for it.
 
 For columns with \*, see notes below. For linux systems, the listed compiler version is the default compiler installed by the OpenSuse Build service; for FreeBSD it is the version shipped with the OS; for MacOS it is the current version that comes with XCode.
 
