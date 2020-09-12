@@ -71,7 +71,7 @@ Debian 9.0
 
 The default compiler on Debian 9.0 is too old to compile recent versions of Zeek. Using the clang-7 package allows compilation of Zeek.
 
-OBS only provides packages for zeek-lts (3.0.0); due to the setup of OBS it is currently not possible for us to install distribution-specific compilers for .deb packages.
+OBS only provides packages for zeek-lts (3.0); due to the setup of OBS it is currently not possible for us to install distribution-specific compilers for .deb packages.
 
 Fedora 29 & 30; Ubuntu 19.04 & 19.10
 ------------------------------------
@@ -81,4 +81,4 @@ The distributions are out of official support. We still provide zeek & zeek-lts 
 Ubuntu 16.04
 ------------
 
-The default compiler is too old to build Zeek. CI downloads clang 9 and builds with it. We only provide binary packages for zeek-lts (3.0.0).
+The default compiler is too old to build Zeek. CI downloads clang 9 and builds with it. We only provide binary packages for zeek-lts (3.0).
