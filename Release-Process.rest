@@ -178,6 +178,8 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Update the `Binary Packages <https://github.com/zeek/zeek/wiki/Binary-Package-Maintenance>`_
 
+* Update the `OS matrix <https://github.com/zeek/zeek/wiki/Zeek-Operating-System-Support-Matrix>`_.
+
 * Announce on other social media
 
   * `Twitter <https://twitter.com/zeekurity>`_
