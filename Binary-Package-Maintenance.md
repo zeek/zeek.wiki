@@ -54,6 +54,26 @@ You typically have to at least update the ``.install`` files - they should mirro
 
 Unlike for rpm files, debian typically does not warn you about errors like missing/extra files.
 
+### Example: Updating a Patch Release
+
+Here's an example set of commands used to update from Zeek 3.2.1 to
+3.2.2.  Updating a LTS version would be similar.
+
+```
+# If you already have a checkout, can just do `osc up` in it instead of `osc co`.
+osc co security:zeek zeek
+cd security\:zeek/zeek
+echo 3.2.2 > VERSION
+bash build.release.sh
+cp /path/to/zeek-3.2.2.tar.gz .
+osc add zeek-3.2.2.tar.gz
+osc rm zeek-3.2.1.tar.gz
+osc ci -m "Update to 3.2.2"
+```
+
+See [OSC documentation](https://en.opensuse.org/openSUSE:OSC) for more
+information on how to use `osc`.
+
 ## Package maintenance
 
 When disabling a distribution (because we dropped support), note that you will manually have to remove the old build artifacts. Otherwise the last build version will remain on the server.
