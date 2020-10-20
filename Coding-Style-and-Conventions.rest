@@ -199,13 +199,13 @@ Class Member Visibility/Ordering
 Zeek Namespaces
 ===============
 
-Zeek is the process of migration to using two primary namespaces: `zeek`
+Zeek is in the process of migration to using two primary namespaces: `zeek`
 and `zeek::detail`. The `zeek` namespace is intended for interfaces that
 are used by external plugins and other code that expect a stable API. Any
 changes to this code will strictly follow the Zeek team's deprecation
 process. On the other hand, code in the `zeek::detail` namespace will not
 necessarily maintain a stable API. It is still available for use by
-external code, but the APIs included should be not be relied upon to not
+external code, but the APIs included should not be relied upon to not
 change from release to release.
 
 All of Zeek's headers will eventually live inside these two namespaces. As
