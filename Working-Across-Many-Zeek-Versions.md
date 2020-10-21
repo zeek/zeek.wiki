@@ -33,6 +33,33 @@ event zeek_init() { print "This example ran on Zeek 3.2+"; }
 event zeek_init() { print "This example ran on an older Zeek"; }
 
 @endif
+
+# To avoid an incompatibility or deprecation message due to a change in an
+# event handler's prototype, you may find it convenient to surround only the
+# the event handler prototype with the pre-processing conditional
+# (or even just surrounding the differing parameter) rather than
+# re-implement/copy logic that's common between the event handler bodies:
+
+@if ( Version::number >= 30200 )
+event icmp_router_advertisement(c: connection, info: icmp_info, cur_hop_limit: count,
+                                managed: bool, other: bool, home_agent: bool, pref: count,
+                                proxy: bool, rsv: count, router_lifetime: interval,
+                                reachable_time: interval, retrans_timer: interval,
+                                options: icmp6_nd_options)
+@else
+event icmp_router_advertisement(c: connection, icmp: icmp_conn, cur_hop_limit: count,
+                                managed: bool, other: bool, home_agent: bool, pref: count,
+                                proxy: bool, rsv: count, router_lifetime: interval,
+                                reachable_time: interval, retrans_timer: interval,
+                                options: icmp6_nd_options)
+@endif
+    {
+    # Common event handler code goes in here as long it doesn't refer to either
+    # the "info" or "icmp" arguments, which differ depending on Zeek version.
+    # This may also be a case where you may find it clearer to break the
+    # differing parameters out to an individual lines and have them be the only
+    # things surrounded by the pre-processing "@if" conditionals.
+    }
 ```
 
 ## Version-Aware Zeek Plugins (C++)
