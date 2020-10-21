@@ -21,6 +21,11 @@ Binary Packages
 Development Guides
 ==================
 
+Script/Plugin/Package Authors
+-----------------------------
+
+* [How-To Work Across Many Zeek Versions](https://github.com/zeek/zeek/wiki/Working-Across-Many-Zeek-Versions)
+
 Contributors
 ------------
 
