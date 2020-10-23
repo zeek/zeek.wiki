@@ -86,4 +86,4 @@ The default compiler on Ubuntu 14.04 is too old to compile recent versions of Ze
 Ubuntu 16.04
 ------------
 
-The default compiler is too old to build Zeek. CI downloads clang 9 and builds with it. We only provide binary packages for zeek-lts (3.0).
+The default compiler is too old to build Zeek. CI downloads clang 9 and builds with it. We also cannot provide packages for zeek-lts, since the compiler used by OBS by default crashes with an internal error. If you have an idea how to fix this, please let us know.
