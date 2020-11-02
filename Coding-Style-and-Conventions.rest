@@ -129,9 +129,11 @@ follows:
 - In source (``.cc`` files), the corresponding header for the source file
 - C includes such as ``<unistd.h>``
 - C++ includes such as ``<string>`` and ``<vector>``
+- Includes from third-party or external sources, such as broker or src/3rdparty
 - Local include headers from Zeek
+- Generated files from the build, such as bif or pac headers
 
-Futher conventions include:
+Further conventions include:
 
 - Prefer to use the C++ version of headers rather than the C Standard version
   (when writing C++, of course).  E.g. use ``<cstdio>`` over ``<stdio.h>``.
@@ -143,7 +145,8 @@ Futher conventions include:
   source tree because it's embedded for convenience (e.g. Broker/CAF).
 
 - Use quotes around the file name for anything that always comes from the Zeek
-  code base.  E.g. ``"Val.h"``
+  code base and prefix them with the full path to the file starting with
+  ``zeek``.  E.g. ``"zeek/Val.h"``
 
 - Use forward declarations instead of including whenever possible.
 
