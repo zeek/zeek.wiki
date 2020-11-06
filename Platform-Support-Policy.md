@@ -1,0 +1,18 @@
+The Zeek project officially supports a range of platforms and current releases. As a rule of thumb, we aim to support at least the two most recent stable releases actively supported on a given platform, and we strive to support freely available long-term support (LTS) versions. Specifically: 
+
+| Platform | Policy | Current Support | References |
+|----------|--------|-----------------|------------|
+| CentOS   | Current release and prior one still receiving full updates | CentOS 8, CentOS 7 | [link](https://wiki.centos.org/About/Product) |
+| Debian   | Current release and prior LTS one |  Debian 10 (Buster), Debian 9 (Stretch) | [link](https://wiki.debian.org/DebianReleases#Production_Releases), [link](https://wiki.debian.org/LTS) |
+| Fedora   | Current release and 1-2 prior supported ones <sup>[1](#fn1)</sup> | Fedora 33, Fedora 32 | [link](https://en.wikipedia.org/wiki/Fedora_version_history) |
+| FreeBSD  | Current and previous release at latest `releng` version| FreeBSD 12.1, FreeBSD 11.4 | [link](https://en.wikipedia.org/wiki/FreeBSD_version_history), [link](https://www.freebsd.org/security/security.html#sup) |
+| MacOS    | Current release as supported by Cirrus CI | Catalina | [link](https://github.com/cirruslabs/osx-images), [link](https://en.wikipedia.org/wiki/MacOS_version_history) |
+| Ubuntu   | Current release and prior ones on Standard Support | 20.04 LTS, 18.04 LTS, 16.04 LTS | [link](https://wiki.ubuntu.com/ReleaseTeam) |
+
+<a name="fn1">_1_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during t 1-month overlap window, 2 otherwise.
+
+NOTE: Our CI setup is currently not fully aligned with that policy. We're working to resolve this.
+
+Support goes both ways: if you're using a supported platform, Zeek will build and function as expected. Conversely, we refrain from using features (such as recent C++ or Python language features) that are _not_ provided on all of the currently supported platforms. Put simply: if it works with all platforms in our CI, we may end up using it, and won't use it otherwise.
+
+To track current versions, we maintain a release calendar in [Google Calendar](https://bit.ly/zeek-os-calendar-ical) and [iCal](https://bit.ly/zeek-os-calendar-ical) formats.
