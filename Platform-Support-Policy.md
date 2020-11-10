@@ -13,8 +13,6 @@ The Zeek project officially supports a range of platforms and current releases. 
 <br/>
 <sup><a name="fn2">_2_</a>: According [Cirrus CI](https://github.com/cirruslabs/cirrus-ci-docs/issues/726), images older than Catalina aren't currently available but they will start doing so from now on.</sup>
 
-NOTE: Our CI setup is currently not fully aligned with that policy. We're working to resolve this.
-
 To build Zeek on one of the above platforms, please consult our [CI setups](https://github.com/zeek/zeek/tree/master/ci) for platform-specific requirements. For Linux distros our Dockerfiles show required packages and configuration steps, and for VM images (FreeBSD & macOS) the `prepare.sh` scripts contain the same.
 
 Platform support goes both ways: if you're using a supported platform, Zeek will build and function as expected. Conversely, we refrain from using features (such as recent C++ or Python language features) that are _not_ provided on all of the currently supported platforms. Put simply: if it works with all platforms in our CI, we may end up using it, and won't use it otherwise.
