@@ -17,4 +17,7 @@ To build Zeek on one of the above platforms, please consult our [CI setups](http
 
 Platform support goes both ways: if you're using a supported platform, Zeek will build and function as expected. Conversely, we refrain from using features (such as recent C++ or Python language features) that are _not_ provided on all of the currently supported platforms. Put simply: if it works with all platforms in our CI, we may end up using it, and won't use it otherwise.
 
-To track current versions, we maintain a release calendar in [Google Calendar](https://bit.ly/zeek-os-calendar-ical) and [iCal](https://bit.ly/zeek-os-calendar-ical) formats.
+To track current versions, we maintain a release calendar in [Google Calendar](https://bit.ly/zeek-os-calendar-google) and [iCal](https://bit.ly/zeek-os-calendar-ical) formats.
+
+External resources that might help automate this in the future:
+- https://github.com/endoflife-date/endoflife.date
