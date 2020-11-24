@@ -17,6 +17,8 @@ We use GitHub’s Pull Requests (PRs) for all contributions. Please fork the rel
 
 If your change is small, everything should probably just be part of a single commit; best to then squash your work if you had originally created multiple commits. For larger changes, however, please break your work down into smaller chunks, with each commit representing a self-contained logical unit that can be reviewed independently. Keep in mind that the easier it is to review your contribution, the quicker we’ll be able provide feedback and merge it in.
 
+This [blog post](https://www.annashipman.co.uk/jfdi/good-pull-requests.html) has great advice on composing good PRs, and [here](https://chris.beams.io/posts/git-commit/) is good advice on helpful commit messages.
+
 When we merge your contribution, we’ll credit you by name in the CHANGES file. Let us know if you have any particular wishes or constraints in that regard.
 
 ## Code Guidelines
