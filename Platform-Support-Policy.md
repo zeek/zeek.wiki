@@ -4,7 +4,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 |----------|--------|-----------------|------------|
 | CentOS   | Current release and prior one still receiving maintenance updates | CentOS 8, CentOS 7 | [wiki.centos.org](https://wiki.centos.org/About/Product) |
 | Debian   | Current release and prior LTS one |  Debian 10 (Buster), Debian 9 (Stretch) | [wiki.debian.org](https://wiki.debian.org/DebianReleases#Production_Releases), [wiki.debian.org](https://wiki.debian.org/LTS) |
-| Fedora   | Current release and 1-2 prior supported ones <sup>[1](#fn1)</sup> | Fedora 33, Fedora 32, Fedora 31 | [wikipedia.org](https://en.wikipedia.org/wiki/Fedora_version_history) |
+| Fedora   | Current release and 1-2 prior supported ones <sup>[1](#fn1)</sup> | Fedora 33, Fedora 32 | [wikipedia.org](https://en.wikipedia.org/wiki/Fedora_version_history) |
 | FreeBSD  | Current and previous release at latest `releng` version| FreeBSD 12.2, FreeBSD 11.4 | [cirrus-ci.org](https://cirrus-ci.org/guide/FreeBSD/), [wikipedia.org](https://en.wikipedia.org/wiki/FreeBSD_version_history), [freebsd.org](https://www.freebsd.org/security/security.html#sup) |
 | MacOS    | Current and previous release as supported by Cirrus CI <sup>[2](#fn2)</sup> | Catalina | [cirrus-ci.org](https://cirrus-ci.org/guide/macOS/), [wikipedia.org](https://en.wikipedia.org/wiki/MacOS_version_history) |
 | Ubuntu   | Current release and prior ones on Standard Support | 20.04 LTS, 18.04 LTS, 16.04 LTS | [wiki.ubuntu.com](https://wiki.ubuntu.com/ReleaseTeam) |
