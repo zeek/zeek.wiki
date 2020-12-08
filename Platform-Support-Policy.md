@@ -9,7 +9,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 | MacOS    | Current and previous release as supported by Cirrus CI <sup>[3](#fn3)</sup> | Catalina | [cirrus-ci.org](https://cirrus-ci.org/guide/macOS/), [wikipedia.org](https://en.wikipedia.org/wiki/MacOS_version_history) |
 | Ubuntu   | Current release and prior ones on Standard Support | 20.04 LTS, 18.04 LTS, 16.04 LTS | [wiki.ubuntu.com](https://wiki.ubuntu.com/ReleaseTeam) |
 
-<sup><a name="fn1">_1_</a>: CentOS 8 will EOL earlier than expected, at the end of 2021, due to a [shift to CentOS 8 Stream](https://blog.centos.org/2020/12/future-is-centos-stream/). We'll adopt that shift.</sup>
+<sup><a name="fn1">_1_</a>: CentOS 8 will EOL earlier than expected, at the end of 2021, due to a [shift to CentOS Stream](https://blog.centos.org/2020/12/future-is-centos-stream/). We'll adopt that shift.</sup>
 <br/>
 <sup><a name="fn2">_2_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during t 1-month overlap window, 2 otherwise.</sup>
 <br/>
