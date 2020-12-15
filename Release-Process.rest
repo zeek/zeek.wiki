@@ -76,17 +76,12 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Finalize the Zeek repo
 
-  * Run ``update-changes -R vX.Y.Z`` (e.g. v3.0.0, v3.0.1, v3.1.0, or v3.1.1)
-  * At this point, it's a good idea to run ``make dist``, then do a quick
-    sanity check of the resulting Zeek tarfile.  E.g. check the new version
-    looks right and run the btest suite.
-  * Run ``git push && git push --tags``
   * If you're creating an X.Y.0 release (an initial *Feature* or *LTS* release,
     but not a patch/bugfix release):
 
     * Create the ``release/X.Y`` branch off of ``master``
 
-    * Create a supplementary ``-dev`` tag so that ``update-changes`` knows to use a
+    * Create a supplementary ``-dev`` tag in ``master`` so that ``update-changes`` knows to use a
       pre-release versioning scheme for all subsequent commits to ``master``.
       For example, after the 3.0.0 release,
       make/push a simple commit that reserves a spot in ``NEWS`` for future
@@ -100,6 +95,15 @@ be closer to only a couple hours, especially for simple patch releases (good luc
       not generally worth the trouble and additional tag-clutter: for patch releases,
       instead prefer to bump the version only during the final ``update-changes -R``
       of that patch release.
+
+  * Run ``update-changes -R vX.Y.Z`` (e.g. v3.0.0, v3.0.1, v3.1.0, or v3.1.1).
+    If you're creating a Release Candidate, the tag is instead named like ``v3.0.0-rc1`` (for example).
+
+  * At this point, it's a good idea to run ``make dist``, then do a quick
+    sanity check of the resulting Zeek tarfile.  E.g. check the new version
+    looks right and run the btest suite.
+
+  * Run ``git push && git push --tags``
 
 * Build tarfiles for all new releases: every repo comes with a ``make dist``
   target to generate these.
