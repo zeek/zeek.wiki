@@ -173,9 +173,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   * Some other notable sub-projects may also upload release files to GitHub.
     For example, Broker does, too: https://github.com/zeek/broker/releases
 
-* Close the GitHub release milestone (unless still in RC-phase): https://github.com/zeek/zeek/milestones
-
-* Close the GitHub release project (unless still in RC-phase): https://github.com/zeek/zeek/projects
+* If there's a blog post to make, do that from https://zeek.org/wp-admin/
 
 * Send an announcement email to zeek@zeek.org and zeek-announce@zeek.org.
   Optionally sign the mail if you think it important (usually isn't
@@ -192,6 +190,12 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
   * `Twitter <https://twitter.com/zeekurity>`_
   * `Slack <https://zeekorg.slack.com>`_
+
+* Close the GitHub release milestone (unless still in RC-phase): https://github.com/zeek/zeek/milestones
+
+* Close the GitHub release project (unless still in RC-phase): https://github.com/zeek/zeek/projects
+
+* Cleanup/organize the Upcoming Bug-Fix List: https://github.com/zeek/zeek/issues/724
 
 Release Candidates
 ------------------
