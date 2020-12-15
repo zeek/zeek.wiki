@@ -1,4 +1,4 @@
-Meeting date: 2020/20/21
+Meeting date: 2020/10/21
 
 ## Zeek Leadership Team Members
 
