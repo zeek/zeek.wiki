@@ -97,7 +97,11 @@ be closer to only a couple hours, especially for simple patch releases (good luc
       of that patch release.
 
   * Run ``update-changes -R vX.Y.Z`` (e.g. v3.0.0, v3.0.1, v3.1.0, or v3.1.1).
-    If you're creating a Release Candidate, the tag is instead named like ``v3.0.0-rc1`` (for example).
+    If you're creating a Release Candidate, the tag is instead created/named
+    named like ``update-changes -B v3.0.0-rc1`` (note the ``-B`` flag instead of ``-R``,
+    which also creates a ``beta`` tag instead of ``release`` -- these tags should be
+    mostly traditional/historical at this point, but still created anyway.  Some URLs
+    out there may still use them to refer to "latest" release).
 
   * At this point, it's a good idea to run ``make dist``, then do a quick
     sanity check of the resulting Zeek tarfile.  E.g. check the new version
@@ -169,9 +173,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   * Some other notable sub-projects may also upload release files to GitHub.
     For example, Broker does, too: https://github.com/zeek/broker/releases
 
-* Close the GitHub release milestone: https://github.com/zeek/zeek/milestones
+* Close the GitHub release milestone (unless still in RC-phase): https://github.com/zeek/zeek/milestones
 
-* Close the GitHub release project: https://github.com/zeek/zeek/projects
+* Close the GitHub release project (unless still in RC-phase): https://github.com/zeek/zeek/projects
 
 * Send an announcement email to zeek@zeek.org and zeek-announce@zeek.org.
   Optionally sign the mail if you think it important (usually isn't
