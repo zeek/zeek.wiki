@@ -1,5 +1,3 @@
-# Zeek LT Meeting notes
-
 Meeting date: 2020/20/21
 
 ## Zeek Leadership Team Members
