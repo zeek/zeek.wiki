@@ -16,28 +16,30 @@ Currently, the Zeek LT operates as an organizational board, technical governance
   * Play a key role in resolving disputes within the community, when all other avenues have been exhausted. Examples include proposals which get declined by the technical leadership for which the proposal submitter believes it failed for non-technical reasons, or addressing community members who violate our code of conduct. 
 
 
-# What is the composition of the Zeek LT? 
+# What is the composition of the Zeek LT?
+
 The LT is composed of a mix of representatives from different areas of the project and the broader Zeek community. Historically, the LT had 9 seats, created by invitation either due to an individual’s extensive engagement with the project, or their association with an organization which contributes significantly to the project. Going forward, all seats on the LT will be role-based or individual and the number of seats may change as the project evolves. Individual members represent themselves, sometimes along with specific functions they have for the Zeek project. Role-based seats open up when the serving member leaves their respective role.
  
 We aim to have 3 role-based seats and 6 individual seats. As we are transitioning from a historically more informal LT structure, we are associating some current individual members with the role they currently represent. 
 
-The Founder’s seat is held by Vern Paxson and will be exempted from the voting process. 
+The Founder’s seat is held by Vern Paxson and is exempted from the voting process. 
 
-## Draft composition of next LT 
+## Composition of Current LT 
 
-Role-based 
+Role-based seats
+
 * Vern Paxson (Founder’s seat) 
 * Robin Sommer (Technical Lead seat) 
 * Amber Graner (Community Lead seat)
-##  
 
-* Individual seats 
-  * TBD 
-  * TBD 
-  * TBD 
-  * TBD 
-  * TBD 
-  * TBD 
+Individual seats 
+
+ * Aashish Sharma 
+ * Fatema Bannat Wala 
+ * Johanna Amann (Chair)
+ * Keith Lehigh 
+ * Nick Turley 
+ * Seth Hall 
 
 ## How does the LT resist single company dominance? 
 
@@ -83,15 +85,21 @@ The LT can remove members who no longer meet the requirements by 2⁄3 majority 
 
 ## How is this document modified? 
 
-Should changes to this document be required, the LT will notify the community and seek input through the mailing list and a public call. The timeline for input from the community will be determined by scope of the changes that are being suggested. Once the community has been given time to provide input, the LT will take the community input into full consideration. The LT will notify the community of the outcome via public postings. 
+Should non-trivial changes to this document be required, the LT will notify the community and seek input through the mailing list and a public call. The timeline for input from the community will be determined by scope of the changes that are being suggested. Once the community has been given time to provide input, the LT will take the community input into full consideration. The LT will notify the community of the outcome via public postings.
+
+The parts of this document describing the current composition of the LT, as well as the election timelines will be updated before and after each election; the community will be update about the progress of the election progress, the outcome of elections and of any changes to the LT.
  
 ## Election Process 
 
-### When will the first election take place? 
+### Next Election cycle
 
-The election process will begin in August. 
+The second Zeek Leadership team elections are scheduled to take place around August 2022. The election timeline will be added to this document once we get closer to this date.
 
-12   August 2020 - Nomination Process  
+### August 2020 Elections 
+
+The first elections took place in August 2020. The following shows the timeline. 
+
+12  August 2020 - Nomination Process
 23  August - Nomination Process Ends  
 24  August - Review Process Begins  
 4   September- Review Process Ends  
@@ -112,5 +120,24 @@ The election process will begin in August.
 * **Voting Phase** During this phase members of the current Zeek LT will vote on the candidates. 
 * **Notification** Candidates will be notified via email then the following day the community will be notified. 
 * **Change in Leadership** A two week period to allow for transfer of knowledge, go over procedures and more. During the 2-week transition period the new LT members will vote on a Chairperson. 
+
+## Outcome of August 2020 Elections
+
+The composition of the leadership team after the August 2020 Elections is:
+
+Role-based seats
+
+* Vern Paxson (Founder’s seat) 
+* Robin Sommer (Technical Lead seat) 
+* Amber Graner (Community Lead seat)
+
+Individual seats 
+
+ * Aashish Sharma 
+ * Fatema Bannat Wala 
+ * Johanna Amann (Chair)
+ * Keith Lehigh 
+ * Nick Turley 
+ * Seth Hall 
 
 
