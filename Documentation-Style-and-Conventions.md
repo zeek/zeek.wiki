@@ -108,7 +108,7 @@ Further tips:
   ```
   ## This renders a link (in the summary section) to the documentation for
   ## base/protocols/conn/main.zeek
-  ## :doc:`/scripts/base/protocols/conn/main`
+  ## :doc:`/scripts/base/protocols/conn/main.zeek`
   ##
   ## This would render a link to an index of all the script docs within the
   ## base/protocols/conn/ directory:
