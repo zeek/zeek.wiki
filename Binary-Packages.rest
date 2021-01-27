@@ -16,8 +16,8 @@ contains the caf header and other development files - which may be necessary
 comcompile plugins. ``libbroker-devel`` contains broker header and development
 files.
 
-All packages are installed into ``/opt/zeek``. A user and a group named
-``zeek`` are added to the system, if they do not already exist. Users that
+All packages are installed into ``/opt/zeek``. A group named
+``zeek`` is added to the system, if it does not already exist. Users that
 are part of the ``zeek`` group can edit configuration files and view the
 Zeek log files.
 
