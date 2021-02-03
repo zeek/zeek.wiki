@@ -6,14 +6,14 @@ The Zeek project officially supports a range of platforms and current releases. 
 | Debian   | Current release and prior LTS one |  Debian 10 (Buster), Debian 9 (Stretch) | [wiki.debian.org](https://wiki.debian.org/DebianReleases#Production_Releases), [wiki.debian.org](https://wiki.debian.org/LTS) |
 | Fedora   | Current release and 1-2 prior supported ones <sup>[2](#fn2)</sup> | Fedora 33, Fedora 32 | [wikipedia.org](https://en.wikipedia.org/wiki/Fedora_version_history) |
 | FreeBSD  | Current and previous release at latest `releng` version| FreeBSD 12.2, FreeBSD 11.4 | [cirrus-ci.org](https://cirrus-ci.org/guide/FreeBSD/), [wikipedia.org](https://en.wikipedia.org/wiki/FreeBSD_version_history), [freebsd.org](https://www.freebsd.org/security/security.html#sup) |
-| MacOS    | Current and previous release as supported by Cirrus CI <sup>[3](#fn3)</sup> | Catalina | [cirrus-ci.org](https://cirrus-ci.org/guide/macOS/), [wikipedia.org](https://en.wikipedia.org/wiki/MacOS_version_history) |
+| MacOS    | Current and previous release as supported by Cirrus CI <sup>[3](#fn3)</sup> | Catalina, Big Sur | [cirrus-ci.org](https://cirrus-ci.org/guide/macOS/), [wikipedia.org](https://en.wikipedia.org/wiki/MacOS_version_history) |
 | Ubuntu   | Current release and prior ones on Standard Support | 20.04 LTS, 18.04 LTS, 16.04 LTS | [wiki.ubuntu.com](https://wiki.ubuntu.com/ReleaseTeam) |
 
 <sup><a name="fn1">_1_</a>: CentOS 8 will EOL earlier than expected, at the end of 2021, due to a [shift to CentOS Stream](https://blog.centos.org/2020/12/future-is-centos-stream/). We'll adopt that shift.</sup>
 <br/>
 <sup><a name="fn2">_2_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during t 1-month overlap window, 2 otherwise.</sup>
 <br/>
-<sup><a name="fn3">_3_</a>: According [Cirrus CI](https://github.com/cirruslabs/cirrus-ci-docs/issues/726), images older than Catalina aren't currently available but they will start doing so from now on.</sup>
+<sup><a name="fn3">_3_</a>: According [Cirrus CI](https://github.com/cirruslabs/cirrus-ci-docs/issues/726), images older than Catalina aren't available, but they will start persisting images going forward.</sup>
 
 To build Zeek on one of the above platforms, please consult our [CI setups](https://github.com/zeek/zeek/tree/master/ci) for platform-specific requirements. For Linux distros our Dockerfiles show required packages and configuration steps, and for VM images (FreeBSD & macOS) the `prepare.sh` scripts contain the same.
 
