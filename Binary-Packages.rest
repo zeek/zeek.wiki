@@ -49,7 +49,7 @@ For a list of supported operating systems, see `the support matrix <https://gith
 **Note:** Please follow the "add repository and install manually" directions given by the OpenSUSE build service. 
    Grabbing rpm/deb files directly does not work due to inter-file dependencies.
 
-**Note:** The binary packages are automatically signed by the openSUSE Build Service, which is outside of our control. For debian-based systems you have to manually re-add the key, getting it from the listed location on the download page and adding it with ``apt-key add`` when the old key expires. This last happened in January 2021; the next key expiration is currently set for March 2023.
+**Note:** The binary packages are automatically signed by the openSUSE Build Service, which is outside of our control. For debian-based systems you have to manually re-add the key, getting it from the listed location on the download page and adding it with ``apt-key add Release.key`` when the old key expires. This last happened in January 2021; the next key expiration is currently set for March 2023.
 
 You can download the `packages for the latest feature release build here <https://software.opensuse.org//download.html?project=security%3Azeek&package=zeek>`_. Please follow the instructions to add rpm/deb repositories; grabbing the binary files directly does not give you all dependencies. The `source files are available here <https://build.opensuse.org/package/show/security:zeek/zeek>`_.
 
