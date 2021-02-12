@@ -7,14 +7,19 @@ We are providing binary packages for a number of different Linux distributions
 using the `openSUSE Build Service`_. You can easily install the packages
 using the package system of your distribution.
 
-The Zeek repository is currently split into 6 packages. ``zeek`` is a
-meta-package, which will automatically install everything needed to run
-Zeek and Broctl. ``zeek-core`` only consists of the Zeek core and scripts.
-``zeekctl`` contains BroControl. ``zeek-devel`` contains header and other
-development files necessary to compile plugins. ``zeek-libcaf-devel``
-contains the caf header and other development files - which may be necessary
-comcompile plugins. ``libbroker-devel`` contains broker header and development
-files.
+The Zeek repository is currently split into 6 several packages. 
+
+Typically you will just install the ``zeek`` meta-package, which will automatically install everything needed to run
+Zeek and ZeekControl. 
+
+The other packages are:
+ * ``zeek-core`` only contains the Zeek core and scripts.
+ * ``zeekctl`` contains ZeekControl
+ * ``zeek-devel`` (or ``zeek-core-dev`` for .deb-based sysetms contains header and other development files necessary to compile plugins.
+ * ``zeek-libcaf-devel`` (or ``zeek-libcaf-dev`` for .deb-based systems) contains the caf header and other development files - which may be necessary to compile plugins. 
+ * ``libbroker-devel`` contains broker header and development files.
+ * ``zeek-btest`` is installed starting with the 4.0 release - and contains the system that is used to drive unit tests and may be necessary to test plugins.
+ * ``zeek-zkg`` is installed starting with the 4.0 release and contains the zeek package manager.
 
 All packages are installed into ``/opt/zeek``. A group named
 ``zeek`` is added to the system, if it does not already exist. Users that
@@ -44,7 +49,7 @@ For a list of supported operating systems, see `the support matrix <https://gith
 **Note:** Please follow the "add repository and install manually" directions given by the OpenSUSE build service. 
    Grabbing rpm/deb files directly does not work due to inter-file dependencies.
 
-**Note:** The binary packages are automatically signed by the openSUSE Build Service, which is outside of our control.
+**Note:** The binary packages are automatically signed by the openSUSE Build Service, which is outside of our control. For debian-based systems you have to manually re-add the key, getting it from the listed location on the download page and adding it with ``apt-key add`` when the old key expires. This last happened in January 2021; the next key expiration is currently set for March 2023.
 
 You can download the `packages for the latest feature release build here <https://software.opensuse.org//download.html?project=security%3Azeek&package=zeek>`_. Please follow the instructions to add rpm/deb repositories; grabbing the binary files directly does not give you all dependencies. The `source files are available here <https://build.opensuse.org/package/show/security:zeek/zeek>`_.
 
