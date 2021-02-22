@@ -26,11 +26,11 @@ Discussion about goals of the current LT, for the next 2 years:
 * We should set up community lead sub-teams. A first example of how this can work was the documentation project, which got a lot more outside participation.
 To this end we could either create a clear list of requests and tasks that people can take on right away. Or we could create a list of teams that people can sign up for.
 First ideas for these teams are:
- * Documentation
- * Training
- * News
- * Package Management
- * Testing
+  * Documentation
+  * Training
+  * News
+  * Package Management
+  * Testing
 * Make the Zeek project self-sustaining / financially independent with a predictable stream of revenue. This topic requires much more discussion in the future. The first step is to figure out which entity would handle the money stream for the project.
 
 
