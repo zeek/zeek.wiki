@@ -85,14 +85,14 @@ wget -r -np -c -A "*.rpm,*.deb" -R "*nightly*" https://download.opensuse.org/rep
 # create an empty file
 touch empty
 # create a file disabling our directory index lambda.
-aws s3 cp empty s3://www.zeek.org/aaa-disable-lambda
+aws s3 cp empty s3://download.zeek.org/aaa-disable-lambda
 rm empty
 # change in the correct directory for uploading...
 cd download.opensuse.org/repositories/security:/zeek/
 # use rclone to update the new files
 rclone -v --size-only copy . s3:download.zeek.org/binary-packages/
 # remove the file disabling the directory index lambda
-aws s3 rm s3://www.zeek.org/aaa-disable-lambda
+aws s3 rm s3://download.zeek.org/aaa-disable-lambda
 ```
 
 Note that we currently do not invalidate directory indexes for build artifacts - so it can take a while till they show up in the index of download.zeek.org.
