@@ -38,6 +38,8 @@ To update to a new version, you will also have to update the ``VERSION`` file be
 
 Note: for the nightly packages, the version file is automatically updated.
 
+After updating the packages, you also should upload the new build artifacts to the ``binary-packages`` folder of ``download.zeek.org``.
+
 ### RPM updates
 
 RPM packages are created using the rpm specfile of the respective package. We generate this file from a template, called ```zeek[-lts/nightly/rc].spec.template```. When updating a major version of Zeek, you probably will have to update this file. This mostly means that you will have to make sure that file changes since the last version have been added to the specfile. This mostly affects new/removed executables/folders.
@@ -73,6 +75,27 @@ osc ci -m "Update to 3.2.2"
 
 See [OSC documentation](https://en.opensuse.org/openSUSE:OSC) for more
 information on how to use `osc`.
+
+After the artifacts are built (which can take a few hours - check the webpage), you can upload them to ``download.zeek.org``. First - set up the aws cli and rclone with access keys that can access the ```www.zeek.org`` bucket. Afterwards use a machine with a quick internet connection to perform:
+
+```
+# Download the packages from OBS. They also have a rsync server - but that one is not secured with TLS. So we just use https...
+# We skip nightlies here
+wget -r -np -c -A "*.rpm,*.deb" -R "*nightly*" https://download.opensuse.org/repositories/security:/zeek/
+# create an empty file
+touch empty
+# create a file disabling our directory index lambda.
+aws s3 cp empty s3://www.zeek.org/aaa-disable-lambda
+rm empty
+# change in the correct directory for uploading...
+cd download.opensuse.org/repositories/security:/zeek/
+# use rclone to update the new files
+rclone -v --size-only copy . s3:download.zeek.org/binary-packages/
+# remove the file disabling the directory index lambda
+aws s3 rm s3://www.zeek.org/aaa-disable-lambda
+```
+
+Note that we currently do not invalidate directory indexes for build artifacts - so it can take a while till they show up in the index of download.zeek.org.
 
 ## Package maintenance
 
