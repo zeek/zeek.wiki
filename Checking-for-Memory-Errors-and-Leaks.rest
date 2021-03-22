@@ -30,6 +30,36 @@ with GCC 8.3.0).  A possible downside to ``-O1`` is it could optimize out real
 memory errors/leaks, but it's unlikely and people aren't expected to run
 ``-O0`` in production anyway.
 
+Configure Zeek with UndefinedBehaviorSanitizer
+==============================================
+
+Detecting Undefined Behavior with UBSan works similiarly::
+
+  ./configure --build-type=debug --sanitizers=undefined
+
+Again, by default, the ``-sanitizers`` flag sets ``-O1`` to offset some
+performance cost of using sanitizers, but you can disable that and use ``-O0``
+like this::
+
+  NO_OPTIMIZATIONS=1 ./configure --build-type=debug --sanitizers=undefined
+
+Also note that the default suite of UBSan checks will most likely trigger
+and detect Undefined Behavior in even the simplest run of Zeek.  Ideally,
+those problems eventually get fixed, but in the meantime, there is a way to
+disable certain checks that are likely to trigger while still using the
+majority of UB-checks (this is what Zeek's CI does)::
+
+  ZEEK_TAILORED_UB_CHECKS=1 ./configure --build-type=debug --sanitizers=undefined
+
+It's also common to use both ASan and UBSan together.  That looks like::
+
+  ZEEK_TAILORED_UB_CHECKS=1 ./configure --build-type=debug --sanitizers=address,undefined
+
+To get UBSan to exit with a stack trace on encountering Undefined Behavior,
+use this environment setting::
+
+  export UBSAN_OPTIONS=print_stacktrace=1
+
 Misc. Notes
 ===========
 
