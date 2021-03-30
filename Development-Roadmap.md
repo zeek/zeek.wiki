@@ -1,12 +1,14 @@
 We generally track our development roadmap through milestones in the relevant GitHub issue trackers:
 
-- Zeek 4.0 (LTS)
-    - [Zeek](https://github.com/zeek/zeek/milestone/6)
-    - [Broker](https://github.com/zeek/broker/milestone/2)
-
 - Zeek 4.1
     - [Zeek](https://github.com/zeek/zeek/milestone/7)
     - [Broker](https://github.com/zeek/broker/milestone/3)
+    - [Packet Manager](https://github.com/zeek/package-manager/milestone/1)
+
+- Zeek 4.2
+    - [Zeek](https://github.com/zeek/zeek/milestone/8)
+    - [Broker](https://github.com/zeek/broker/milestone/4)
+    - [Packet Manager](https://github.com/zeek/package-manager/milestone/2)
 
 - Spicy
     - [Initial release](https://github.com/zeek/spicy/milestone/1)
