@@ -7,6 +7,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 | Fedora   | Current release and 1-2 prior supported ones <sup>[2](#fn2)</sup> | Fedora 33, Fedora 32 | [wikipedia.org](https://en.wikipedia.org/wiki/Fedora_version_history) |
 | FreeBSD  | Current and previous release at latest `releng` version| FreeBSD 12.2, FreeBSD 11.4 | [cirrus-ci.org](https://cirrus-ci.org/guide/FreeBSD/), [wikipedia.org](https://en.wikipedia.org/wiki/FreeBSD_version_history), [freebsd.org](https://www.freebsd.org/security/security.html#sup) |
 | MacOS    | Current and previous release as supported by Cirrus CI <sup>[3](#fn3)</sup> | Catalina, Big Sur | [cirrus-ci.org](https://cirrus-ci.org/guide/macOS/), [wikipedia.org](https://en.wikipedia.org/wiki/MacOS_version_history) |
+| OpenSUSE Leap | Current release and prior one on regular support | 15.2 | [wikipedia.org](https://en.wikipedia.org/wiki/OpenSUSE_version_history)
 | Ubuntu   | Current release and prior ones on Standard Support | 20.04 LTS, 18.04 LTS, 16.04 LTS | [wiki.ubuntu.com](https://wiki.ubuntu.com/ReleaseTeam) |
 
 <sup><a name="fn1">_1_</a>: CentOS 8 will EOL earlier than expected, at the end of 2021, due to a [shift to CentOS Stream](https://blog.centos.org/2020/12/future-is-centos-stream/). We'll adopt that shift.</sup>
