@@ -25,7 +25,7 @@ export BROKER_METRICS_PORT=4242
 For troubleshooting whether Zeek did start the background thread correctly, run `curl`:
 
 ```sh
-curl http://localhost:4242
+curl http://localhost:4242/metrics
 ```
 
 Zeek should respond with text output using the Prometheus-native format that should look like this:
@@ -105,10 +105,10 @@ zeek_my_counter_total{label1="foo", label2="bar"} 1.000000 1612538124000
 
 Note that Zeek converts the hyphenated name `my-counter` to the underscore style preferred by Prometheus (i.e., `my_counter`). Zeek encodes Metric names as `<prefix>_<name>(_<unit>)(_total)`, whereas Zeek omits the unit when passing the pseudo-unit "1" and omits the `_total` suffix when passing `false` as the last argument to `CounterFamily` (or omitting the argument since it defaults to `false`). Further, Prometheus uses floating point numbers for all Metric values. Hence, Zeek may render all values using floating point notation even when using integers internally. he third row in the Prometheus example output above (1612538124000) stores the UNIX timestamp for the scraped value.
 
-The manager also provides convenience functions for retrieving singletons Metrics. For example, the manager would return the Metric object directly (rather than the family) for the gauge called `open_connections` below:
+The manager also provides convenience functions for retrieving singletons Metrics. For example, the manager would return the Metric object directly (rather than the family) for the gauge called `open-connections` below:
 
 ```cpp
-auto hdl = zeek::telemetry_mgr->GaugeSingleton("zeek", "open_connections", "Number of open connections.");
+auto hdl = zeek::telemetry_mgr->GaugeSingleton("zeek", "open-connections", "Number of open connections.");
 hdl.Inc(42);
 ```
 
@@ -127,4 +127,8 @@ https://github.com/zeek/zeek/blob/master/src/telemetry/Manager.h.
 
 ### Zeek Scripting API
 
-Currently, there is only a collection of BIFs available that wrap the C++ API. The BIFs are designated for internal use and inconvenient to use at the moment. A higher-level Telemetry scripting framework should follow soon. See https://github.com/zeek/zeek/issues/1491.
+Currently, there is only a collection of BIFs available that wrap the C++ API. The BIFs are inconvenient to use on their own but are designated as building block for a higher-level Telemetry scripting framework that should follow soon. See https://github.com/zeek/zeek/issues/1491.
+
+That being said, early adopters that wish to instrument their scripts without having to wait on the new framework can look at Zeek's btest suites on the Telemetry BIFs as a starting point: https://github.com/zeek/zeek/tree/master/testing/btest/telemetry. The directory contains one test script for each Metric type, each calling most (if not all) BIFs for that Metric type in both flavors (integers and doubles).
+
+For digging deeper into the Telemetry BIFs (or for contributing), users can find the implementation at https://github.com/zeek/zeek/blob/master/src/telemetry/telemetry.bif.
