@@ -62,6 +62,13 @@ for reference.
   and instead 404s until someone notices/fixes).
   [Documentation](https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#role-doc).
 
+- When linking to sections, prefer using `:ref:` with an explicit label
+  rather than standard *reStructureText* link as demonstrated in the
+  [Documentation](https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#role-ref).
+  The reason is similar to what's mentioned there: it's easier to maintain
+  since Sphinx emits warnings if links ever get broken due to a change in
+  a section's name/title.
+
 - Use other *reStructuredText* or *Sphinx* markup as you find applicable/useful.
 
 ## Zeekygen Guidelines
