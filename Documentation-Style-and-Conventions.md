@@ -17,6 +17,9 @@ output.  It also has its own useful [reStructuredText
 Primer](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html)
 for reference.
 
+For a more detailed description of the general documentation structure, organization,
+and process see the [zeek-docs README file](https://github.com/zeek/zeek-docs/blob/master/README) (also available [in HTML form](https://docs.zeek.org/en/master/README.html))
+
 ## General reStructuredText/Sphinx Guidelines
 
 * Generally, entities that refer to code or code-like constructs that you
