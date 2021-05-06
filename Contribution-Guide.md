@@ -27,7 +27,7 @@ Generally, try to adapt to the existing code structure as much as possible in te
 
 Please make sure to provide tests with your contribution. When working on Zeek itself, that means you should provide system-level tests using [BTest](https://github.com/zeek/btest) and/or unit tests using [doctest](https://github.com/onqtam/doctest). If your contribution adds new functionality, add tests that ensure everything is working as expected. If it fixes an existing problem, the tests should fail without your patch and pass once it gets applied.
 
-Please also include updates to the documentation for any user-visible changes. When contributing any Zeek script code, make sure it follows [documentation conventions](https://old.zeek.org//development/howtos/autodoc.html) for automatically extracting comments. If you are unsure how/where to document your contributions, feel free to ask.
+Please also include updates to the documentation for any user-visible changes. When contributing any Zeek script code, make sure it follows [documentation conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions#zeekygen-guidelines) for automatically extracting comments. If you are unsure how/where to document your contributions, feel free to ask.
 
 ## License
 
