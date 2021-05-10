@@ -24,7 +24,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * Update Zeek’s ``NEWS`` with release notes. The file should contain the most
   important information about the new version, including a summary of major
   changes, especially incompatible ones. It should also point out the major
-  changes in submodules.  Also, if ``local.bro`` has changed, point out how to
+  changes in submodules.  Also, if ``site/local.zeek`` has changed, point out how to
   adapt a previous one accordingly.
 
 * Finalize and make releases for all git submodules before their parent git
@@ -53,8 +53,12 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
   Note::
 
-        If pushing tags warns of ``release`` already existing, just delete it and
+        If pushing tags warns of ``release`` already existing, you can delete it and
         push again like ``git push --delete origin release && git push --tags``.
+        But, in Zeek's case, also think think first what the tag is meant to signify:
+        if your just making an LTS patch release and something in a Feature release
+        already has a ``release`` tag to indicate it being the latest release, you
+        don't have to alter the remote/origin repo's ``release`` tag at all.
 
 * Python projects may additionally have a ``make upload`` target to upload the
   release to PyPI.
@@ -98,14 +102,14 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
   * Run ``update-changes -R vX.Y.Z`` (e.g. v3.0.0, v3.0.1, v3.1.0, or v3.1.1).
     If you're creating a Release Candidate, the tag is instead created/named
-    named like ``update-changes -B v3.0.0-rc1`` (note the ``-B`` flag instead of ``-R``,
+    like ``update-changes -B v3.0.0-rc1`` (note the ``-B`` flag instead of ``-R``,
     which also creates a ``beta`` tag instead of ``release`` -- these tags should be
     mostly traditional/historical at this point, but still created anyway.  Some URLs
     out there may still use them to refer to "latest" release).
 
   * At this point, it's a good idea to run ``make dist``, then do a quick
-    sanity check of the resulting Zeek tarfile.  E.g. check the new version
-    looks right and run the btest suite.
+    sanity check of the resulting Zeek tarfile.  E.g. from untar'd dir,
+    check ``VERSION`` file contents, run the btest suite, etc.
 
   * Run ``git push && git push --tags``
 
@@ -155,17 +159,15 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   Once the builds complete, refresh https://docs.zeek.org and check the version indicators
   display as they're supposed to.
 
-  When moving tags, sometimes you need to manually trigger a build on the Read the Docs
-  web interface for it to correctly pick up the changes.  If an "LTS", "current" or
-  other release tag still fails to trigger a new build, "Edit" the version,
+  When moving tags, you generally need to manually trigger a build on the Read the Docs
+  web interface for it to correctly pick up the changes: "Edit" the version/tag,
   "wipe" it, and then trigger a build manually.
 
-  Docs associated with
-  specific version numbers can be activated/deactivated via the RTD
-  web interface at this point.
+  Docs associated with specific version numbers can be activated/deactivated/hidden via
+  the RTD web interface at this point.
 
 * Create a new GitHub release at https://github.com/zeek/zeek/releases by
-  filling in the release notes and uploading the .tar.gz and .tar.gz.asc files.
+  filling in the release notes and uploading the ``.tar.gz`` and ``.tar.gz.asc`` files.
   Note that this only helps because GitHub’s automatic process for creating
   zip/tarfiles of release tags doesn't include submodules (and that tends to
   confuse users). Hopefully GitHub changes this in the future.
@@ -211,6 +213,5 @@ release, with the following tweaks:
 * When doing a Zeek beta, it’s usually best to simply go ahead and make
   releases of all the submodules first. Often the
   submodules won’t change anymore between beta and release, so that saves some
-  time later. If a submodule changes, just do another release for it
-  eventually; their version numbers don’t matter much anyway. Once all
-  submodules are tagged as releases, prepare the Zeek RC.
+  time later. If a submodule changes, just do another patch-release for it.
+  Once all submodules are tagged as releases, prepare the Zeek RC.
