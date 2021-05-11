@@ -27,6 +27,13 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   changes in submodules.  Also, if ``site/local.zeek`` has changed, point out how to
   adapt a previous one accordingly.
 
+  For patch releases, you can typically copy directly from the information tracked
+  in https://github.com/zeek/zeek/issues/724 and use it as the release notes in ``NEWS``.
+
+  If there's security fixes involved in the release, you can add their descriptions and
+  draw attention to them.  (e.g. list them in a distinct "security fixes"
+  section that comes before other non-security bugfixes)
+
 * Finalize and make releases for all git submodules before their parent git
   repo to ensure the parent's submodule points at the correct version.  If a
   submodule has no changes since the last Zeek release, you don't necessarily
@@ -164,9 +171,12 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Create a new GitHub release at https://github.com/zeek/zeek/releases by
   filling in the release notes and uploading the ``.tar.gz`` and ``.tar.gz.asc`` files.
-  Note that this only helps because GitHub’s automatic process for creating
+  Note that these file-uploads only help because GitHub’s automatic process for creating
   zip/tarfiles of release tags doesn't include submodules (and that tends to
   confuse users). Hopefully GitHub changes this in the future.
+
+  For the release message, you can typically just paste the version-relevant release notes
+  as copied from the ``NEWS`` file.
 
   * Some other notable sub-projects may also upload release files to GitHub.
     For example, Broker does, too: https://github.com/zeek/broker/releases
