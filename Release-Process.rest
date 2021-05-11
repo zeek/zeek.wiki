@@ -132,10 +132,6 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   into the ``data/`` subdirectory. Neither the directory nor the files in it are included in the directory
   index.
 
-  For now, also copy the files to our release archive on old.zeek.org::
-
-    $ scp *.tar.gz* old.zeek.org:~www/public_html/downloads
-
 * Update the downloads page at https://zeek.org/get-zeek/ via https://zeek.org/wp-admin/
 
   * Go to Pages -> Get Zeek -> Edit With Divi, then ensure correct release number/date
