@@ -6,6 +6,13 @@ Project Governance & Policies
 * [Zeek Project Leadership Team Process and Description](https://github.com/zeek/zeek/wiki/Zeek-Project--Leadership-Team----Process-and-Description)
 * [Zeek Leadership Team Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes)
 
+## Sub-Groups
+
+* Documentation Group
+* News Group
+* Testing Group
+* Training Group
+
 Technical Processes
 ===================
 * [Development Roadmap](https://github.com/zeek/zeek/wiki/Development-Roadmap)
