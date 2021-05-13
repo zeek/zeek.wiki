@@ -20,6 +20,12 @@ TBA
 
 [zeek/zeek-docs](https://github.com/zeek/zeek-docs)
 
+## Read the Docs
+
+* [Master](https://docs.zeek.org/en/master/) 
+* [Feature Release](https://docs.zeek.org/en/current/)
+* [LTS Release](https://docs.zeek.org/en/lts/)
+
 ## Blog Posts
 
 [Just Released – New and Improved Zeek Documentation](https://zeek.org/2021/02/02/just-released-new-and-improved-zeek-documentation/)
