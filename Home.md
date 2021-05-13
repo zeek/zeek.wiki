@@ -40,6 +40,7 @@ Contributors
 Maintainers
 -----------
 
+* [Maintainer Guide](https://github.com/zeek/zeek/wiki/Maintainer-Guide)
 * [Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
 * [Binary Package Maintenance](https://github.com/zeek/zeek/wiki/Binary-Package-Maintenance)
 
