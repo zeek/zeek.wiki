@@ -9,7 +9,7 @@ Project Governance & Policies
 ## Sub-Groups
 
 * [Documentation Group](https://github.com/zeek/zeek/wiki/Documentation-Group)
-* News Group
+* [News Group](https://github.com/zeek/zeek/wiki/News-Group)
 * Testing Group
 * Training Group
 
