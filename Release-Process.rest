@@ -141,8 +141,12 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Update the downloads page at https://zeek.org/get-zeek/ via https://zeek.org/wp-admin/
 
-  * Go to Pages -> Get Zeek -> Edit With Divi, then ensure correct release number/date
-    and links to release tarfile/notes
+  * Go to Pages -> Get Zeek -> Edit With Divi
+  * Ensure correct release number/date and links to release tarfile/notes
+  * For a few months of the year, there won't be any need for a Feature Release to
+    to be listed (just the LTS Release), so add or remove a download box for a Feature Release as needed.
+    e.g. it can say "Current Feature Release" and "Stable & supported until the next release" and otherwise
+    follow the same structure as the LTS release.
 
 * Create a release tag in the ``zeek-docs`` repository (it's also a submodule
   of ``zeek`` in the ``doc/`` dir).  Commands to do that look may look like
@@ -203,7 +207,10 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Close the GitHub release project (unless still in RC-phase): https://github.com/zeek/zeek/projects
 
-* Cleanup/organize the Upcoming Bug-Fix List: https://github.com/zeek/zeek/issues/724
+* Cleanup/organize the Upcoming Bug-Fix List: https://github.com/zeek/zeek/issues/724.
+
+  * If there were any security issues in the release that weren't in that public list,
+    can add them now.
 
 Release Candidates
 ------------------
