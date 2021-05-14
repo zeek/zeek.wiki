@@ -81,7 +81,7 @@ basically follows these steps:
   scripts in a later step also tries to help catch mismatches in these
   commit-hash files and may prompt/remind you to check whether it's correct).
 
-* Run the test suite locally and verify it passes.  Note this can be
+* [Run the test suite](#running-the-testsuite) locally and verify it passes.  Note this can be
   important especially for external contributions since CI will not run some
   private test suites using that (untrusted) code.
 
@@ -109,6 +109,21 @@ basically follows these steps:
 * `git push` to send everything upstream.  If you've also merged anything
   into submodules or external test suites, make sure to push those
   in a postorder fashion: children before parents.
+
+## Running the testsuite
+
+The testsuite resides in the `testing` directory of the distribution. It includes a self-contained collection of btests for Zeek, a code coverage toolchain, and a mechanism for adding external testsuites. The Zeek project has two such suites:
+
+- https://github.com/zeek/zeek-testing: tests that involve public, large traces.
+- https://github.com/zeek/zeek-testing-private: similar, but with content that we cannot make public. As a merge master you're able to clone this repo.
+
+There's additional documentation for external testsuites [here](https://github.com/zeek/zeek/blob/master/testing/external/README).
+
+To add external suites, clone them into `testing/external`. If you're only using the public external testsuite, you can just say `make init`. Run `./scripts/find-git-repos` in that folder to verify that the test setup correctly identifies them.
+
+The external testsuites support release branches, matching those of Zeek itself. If you're running the testsuite for a Zeek release branch (e.g. `release/4.0`), switch the testsuites over to the corresponding branch.
+
+To run the testsuite, cd into `testing` and say `make`.
 
 ## Special Git Commit Message Keywords
 
@@ -202,3 +217,7 @@ that may help:
 
   Use `git undo` to backout the last `git commit` you did (mostly only for use
   when you realize a mistake in the last commit before having pushed it).
+
+## Other Git Tips
+
+* When cherry-picking commits, using the `-x` flag ensures that the commit message includes a sentence that explains the commit the cherry-pick came from. 
