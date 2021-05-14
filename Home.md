@@ -11,7 +11,7 @@ Project Governance & Policies
 * [Documentation Group](https://github.com/zeek/zeek/wiki/Documentation-Group)
 * [News Group](https://github.com/zeek/zeek/wiki/News-Group)
 * [Testing Group](https://github.com/zeek/zeek/wiki/Testing-Group)
-* Training Group
+* [Training Group](https://github.com/zeek/zeek/wiki/Training-Group)
 
 Technical Processes
 ===================
