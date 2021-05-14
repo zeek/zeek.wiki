@@ -47,8 +47,8 @@ basically follows these steps:
   (if branch is in an offical upstream Zeek GitHub repo under https://github.com/zeek/)
   or `git pull --log --no-commit --no-ff https://github.com/person/zeek their-branch`
   (if branch is in an external Zeek fork).  Note these are the either the
-  `git merge-branch` or `git pull-branch` aliases from the "Useful Git Aliases"
-  section below.  Main thing to notice is the convention of not using
+  `git merge-branch` or `git pull-branch` aliases from the [Useful Git Aliases](#useful-git-aliases)
+  section.  Main thing to notice is the convention of not using
   fast-forwarding when merging: a dedicated merge commit always gets created.
 
 * If there's any minor adjustments you want to make (e.g. whitespace cleanup),
@@ -63,13 +63,14 @@ basically follows these steps:
 
   Another common thing to be aware of is that some PRs end up touching Git
   submodules.  In those cases, you'll want to merge the changes into submodules
-  first (at some point, don't forget to push them in a postorder manner,
-  children before parents) and make sure the submodule pointers in parent
-  modules are correct staged into their merge commit.  For example you might
+  first. The merging process for most submodules is similar to the steps
+  you're reading now.  Also, don't forget to eventually push them in a postorder
+  manner, children before parents. You'll also have to ensure submodule pointers
+  in parent repos are correctly staged into their merge commit.  For example you might
   see in the `zeek` repo that a `git status` shows `modified: auxil/broker (new
   commits)`.  If you find that `auxil/broker` is now actually at the correct
   commit, you just run `git add -u auxil/broker` to stage that into the
-  changes.
+  changes.  
 
   And similarly, a PR may have made changes to external test suites that you
   have to merge.  Those are not handled with Git submodules directly, but
