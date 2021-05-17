@@ -13,6 +13,8 @@ Slack Channel: #training - To join the Zeek Slack Workspace click [here.](http:/
 
 Mailing list: [training@lists.zeek.org](mailto:training@lists.zeek.org)
 
+Subscribe to the mailing list at: [https://lists.zeek.org/mailman3/lists/training.lists.zeek.org/](https://lists.zeek.org/mailman3/lists/training.lists.zeek.org/)
+
 ## Meetings
 
 TBA
