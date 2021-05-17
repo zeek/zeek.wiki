@@ -11,7 +11,7 @@ Please submit your interest to become part of the Zeek Training Subgroup by fill
 
 Slack Channel: #training - To join the Zeek Slack Workspace click [here.](http://bit.ly/ZeekOrgSlackInvite)
 
-Mailing list: [training@lists.zeek.org](training@lists.zeek.org)
+Mailing list: [training@lists.zeek.org](mailto:training@lists.zeek.org)
 
 ## Meetings
 
