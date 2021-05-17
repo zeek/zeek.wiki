@@ -7,9 +7,11 @@ This group is open to the community, the "application" form is to see what areas
 
 This is an invitation to the community members to apply to become part of this training subgroup and help make an impact in the open source project by getting involved in the efforts and decision-making around Zeek training.  
 
-Please submit your interest to become part of the Zeek Training Subgroup by filling out this short form: [https://forms.gle/uQrnGsa4x3YdPxRe6](https://forms.gle/uQrnGsa4x3YdPxRe6)
+Please submit your interest to become part of the Zeek Training Subgroup by filling out this short application form: [https://forms.gle/uQrnGsa4x3YdPxRe6](https://forms.gle/uQrnGsa4x3YdPxRe6)
 
 Slack Channel: #training - To join the Zeek Slack Workspace click [here.](http://bit.ly/ZeekOrgSlackInvite)
+
+Mailing list: [training@lists.zeek.org](training@lists.zeek.org)
 
 ## Meetings
 
