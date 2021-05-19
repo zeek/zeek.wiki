@@ -72,6 +72,8 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * (Starting from Zeek v4.0.0+) Ensure the ``zeek-docs`` repo has generated all the latest content::
 
+    # Make sure to use have a fully up-to-date local Zeek build before building docs
+    $ ./configure && make -j $(nproc)
     $ ./ci/update-zeekygen-docs.sh
 
     # If there's changes, push those to the zeek-docs repo.
