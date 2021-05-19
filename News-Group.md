@@ -11,17 +11,18 @@ TBA
 
 ## In-Progress Newsletter (May)
 
-* Issue 10 - [May 2021](https://docs.google.com/document/d/1u9eIC8qySTDPgK31i2ByTvvb4hIOkgcTaCX4nefNwic/edit)
+* Issue 11  - June 2021
 
 _(If you would like to help with this issue, please reach out [Amber Graner](mailto:akgraner@zeek.org))_
 
 
-## Current Newsletter (April)
+## Current Newsletter (May)
 
-* Issue 9  - [April 2021](https://zeek.org/2021/04/30/zeek-monthly-newsletter-issue-9-april-2021/)
+* Issue 10 - [May 2021](https://zeek.org/2021/05/19/zeek-monthly-newsletter-issue-10-may-2021/)
 
 ## Archives
 
+* Issue 9  - [April 2021](https://zeek.org/2021/04/30/zeek-monthly-newsletter-issue-9-april-2021/)
 * Issue 8 - [February 2021](https://zeek.org/2021/02/05/zeek-monthly-newsletter-issue-8-february-2021/)
 * Issue 7 - [September 2020](https://zeek.org/2020/09/17/zeek-monthly-newsletter-issue-7-september-2020/)
 * Issue 6 - [July 2020](https://zeek.org/2020/07/08/zeek-monthly-newsletter-issue-6-july-2020/)
