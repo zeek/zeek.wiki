@@ -16,7 +16,7 @@ patch-releases:
 * See the [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence)
   for an overview of Zeek's release/branch structure and basic
   awareness that a bug may warrant fixing in multiple branches: e.g. `master`,
-  `rlease/4.0`, and `release/4.1` may all need to receive patches for a given
+  `release/4.0`, and `release/4.1` may all need to receive patches for a given
   bug.
 
 * The decision-tree/flow-chart of what gets backported to patch releases can be
