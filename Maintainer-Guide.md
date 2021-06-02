@@ -46,7 +46,7 @@ basically follows these steps:
 * `git merge --log --no-commit --no-ff origin/topic/person/example`
   (if branch is in an offical upstream Zeek GitHub repo under https://github.com/zeek/)
   or `git pull --log --no-commit --no-ff https://github.com/person/zeek their-branch`
-  (if branch is in an external Zeek fork).  Note these are the either the
+  (if branch is in an external Zeek fork).  Note, these are equivalent to the
   `git merge-branch` or `git pull-branch` aliases from the [Useful Git Aliases](#useful-git-aliases)
   section.  Main thing to notice is the convention of not using
   fast-forwarding when merging: a dedicated merge commit always gets created.
