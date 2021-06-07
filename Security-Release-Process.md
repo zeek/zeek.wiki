@@ -104,9 +104,9 @@ Understanding that several downstream projects depend on Zeek, we maintain a sma
 
 7. Accept the *Embargo Policy* that is outlined below.
 
-Communication with the Private Distributors Group will take place over email to the specified aliases, as well as inside a private Slack channel to which the point of contacts will be invited.
+Communication with the Private Distributors Group will take place over email to the specified aliases, as well as inside a private Slack channel to which the point of contacts will be invited. The email alias of an organization may automatically forward to additional members of the organization; however, the individual point of contact for the organization is responsible for making sure that everyone knows and respects the embargo policy.
 
-If you are interested in joining the group, please contact [security@zeek.org](mailto:security@zeek.org) with the corresponding information. The Zeek Security Team will decide by 2/3 majority vote if you satisfy the requirements. The team may remove group members who no longer qualify likewise with 2/3 majority.
+If your organization is interested in joining the group, please contact [security@zeek.org](mailto:security@zeek.org) with the corresponding information. The Zeek Security Team will decide by 2/3 majority vote if you satisfy the requirements. The team may remove group members who no longer qualify likewise with 2/3 majority. Replacements of the point of contact of an organization similarly require a 2/3 majority vote.
 
 ### Embargo Policy
 
