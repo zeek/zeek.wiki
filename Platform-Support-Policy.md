@@ -14,7 +14,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 <br/>
 <sup><a name="fn2">_2_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during t 1-month overlap window, 2 otherwise.</sup>
 <br/>
-<sup><a name="fn3">_3_</a>: According [Cirrus CI](https://github.com/cirruslabs/cirrus-ci-docs/issues/726), images older than Catalina aren't available, but they will start persisting images going forward.</sup>
+<sup><a name="fn3">_3_</a>: According [Cirrus CI](https://github.com/cirruslabs/cirrus-ci-docs/issues/726), images older than Catalina aren't available, but they have started persisting images going forward.</sup>
 
 To build Zeek on one of the above platforms, please consult our [CI setups](https://github.com/zeek/zeek/tree/master/ci) for platform-specific requirements. For Linux distros our Dockerfiles show required packages and configuration steps, and for VM images (FreeBSD & macOS) the `prepare.sh` scripts contain the same.
 
