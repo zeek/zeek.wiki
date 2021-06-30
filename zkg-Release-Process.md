@@ -59,11 +59,13 @@ Use the [semantic versioning](https://semver.org/) guidelines. zkg
 releases have been happening fairly frequently; don't hesitate to make
 a release when new material has accumulated in master.
 
+zkg's release versions are independent of Zeek. zkg gets released more frequently than Zeek. Keep in mind that the zkg version bundled with Zeek will be the one seeing most use.
+
 # Release branches
 
 The repository has one release branch:
-[release/1.7](https://github.com/zeek/package-manager/tree/release/1.7). All
-other releases currently happen on master. This predates Zeekification
-and isn't maintained any longer. Since zkg doesn't currently follow
-the same release regimen as Zeek itself (with annual LTS release etc),
-there's not necessarily a release branch for every X.Y release line.
+[release/1.7](https://github.com/zeek/package-manager/tree/release/1.7).
+Newer releases have happened on master. The 1.7 series predates Zeekification
+and no longer gets updates. Since zkg doesn't currently follow
+Zeek's release regimen (annual LTS releases, etc), there isn't one 
+release branch per X.Y.* series.
