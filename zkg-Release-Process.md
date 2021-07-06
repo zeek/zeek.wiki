@@ -41,6 +41,7 @@ You can use the `update-changes` script from [zeek-aux](https://github.com/zeek/
 
 - Once you have merged the release features into master, run `update-changes` to summarize the updates in CHANGES.
 - Run it again, but as `update-changes -R vX.Y.Z`. This updates CHANGES and VERSION via a new commit and establishes the git tags.
+- Your commit layout and content should now be as desired.
 - Do a `git push` and `git push -f --tags`. (The `-f` is to move the `release` tag.)
 - Create the release on PyPI:
   - 1Password has the login and password, and provides the
