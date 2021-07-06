@@ -40,8 +40,7 @@ More specifically:
 You can use the `update-changes` script from [zeek-aux](https://github.com/zeek/zeek-aux/) for the file/commit/tag management, as follows:
 
 - Once you have merged the release features into master, run `update-changes` to summarize the updates in CHANGES.
-- Push this to content to Github.
-- Run `update-changes -R vX.Y.Z`. This updates CHANGES and VERSION via a new commit and establishes the git tags.
+- Run it again, but as `update-changes -R vX.Y.Z`. This updates CHANGES and VERSION via a new commit and establishes the git tags.
 - Do a `git push` and `git push -f --tags`. (The `-f` is to move the `release` tag.)
 - Create the release on PyPI:
   - 1Password has the login and password, and provides the
