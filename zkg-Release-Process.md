@@ -53,6 +53,14 @@ You can use the `update-changes` script from [zeek-aux](https://github.com/zeek/
 - Pull the `aux/package-manager` submodule in the Zeek repository up to the new zkg `master`. No need to request approval for this update.
 - Done!
 
+# Documentation
+
+The [docs](https://docs.zeek.org/projects/package-manager/en/stable/) need no extra
+handling to update after you created a release. We host them on
+[readthedocs.io](https://readthedocs.org/projects/bro-package-manager/),
+and the updates happen via a [webhook](https://github.com/zeek/package-manager/settings/hooks)
+on the Github project that's configured to push on tag creation/deletion.
+
 # Release numbering
 
 Use the [semantic versioning](https://semver.org/) guidelines. zkg
