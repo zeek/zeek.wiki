@@ -33,4 +33,4 @@ TBA
 ## More information
 
 - [Announcing The Zeek Testing Subgroup](https://zeek.org/2021/04/21/announcing-the-zeek-testing-subgroup/)
-- [Guidelines for testing pre-release versions](https://github.com/zeek/zeek/wiki/Testing-Pre-releases-of-Zeek)
+- [Guidelines for testing prerelease versions](https://github.com/zeek/zeek/wiki/Testing-Pre-releases-of-Zeek)
