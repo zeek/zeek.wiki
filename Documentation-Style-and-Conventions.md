@@ -126,9 +126,9 @@ Further tips:
   ```
 
 * When Sphinx complains with a `WARNING: Inline emphasis start-string without end-string`,
-  check the corresponding source comment for occurrence of a bare `*` character.
+  check the corresponding source comment for occurrence of a bare special character (e.g. `*`, `_`, `|`, or `` ` ``).
   Note that the character may be anywhere in the text paragraph, and need not be
-  on the line that Sphinx complained about! Escaping by saying `\*` instead should
+  on the line that Sphinx complained about! Escaping by saying e.g. `\*` instead should
   fix the warning.
 
 * When Sphinx complains with a `WARNING: search index couldn't be loaded, but
