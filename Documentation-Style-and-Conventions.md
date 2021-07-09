@@ -124,3 +124,13 @@ Further tips:
   ## base/protocols/conn/ directory:
   ## :doc:`/scripts/base/protocols/conn/index`
   ```
+
+* When Sphinx complains with a `WARNING: Inline emphasis start-string without end-string`,
+  check the corresponding source comment for occurrence of a bare `*` character.
+  Note that the character may be anywhere in the text paragraph, and need not be
+  on the line that Sphinx complained about! Escaping by saying `\*` instead should
+  fix the warning.
+
+* When Sphinx complains with a `WARNING: search index couldn't be loaded, but
+  not all documents will be built: the index will be incomplete.`, then remove
+  the build directory in your `zeek-doc` clone and start fresh.
