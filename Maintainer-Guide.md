@@ -210,6 +210,9 @@ that may help:
     Conventional way to merge branches located in external Zeek forks.
     Example: `git pull-branch https://github.com/person/zeek their-branch`
 
+    Note: if you use a `branch.autosetuprebase` setting in your `~/.gitconfig`,
+    you may also need to add `--rebase=false`. 
+
 * `wdiff = diff --word-diff`
 
    Use `git wdiff` or `git wdiff --staged` to do a word-based diff.
