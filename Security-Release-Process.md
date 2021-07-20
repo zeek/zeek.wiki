@@ -31,6 +31,8 @@ As we learn about a security issue, we first assess its severity by categorizing
 
 We may up- or downgrade vulnerabilities based on their likelihood of exploitation. For example, a readily available exploit script that can remotely trigger any Zeek installation out there to immediately crash, would move the vulnerability from High to Critical. Likewise, a report that’s been prematurely, unintentionally, or irresponsibly disclosed would also qualify a vulnerability’s severity to be upgraded. On the other hand, a vulnerability that requires an obscure Linux kernel option to be set for exploitation, may move a Critical rating down to High or even just Medium.
 
+We generally exclude experimental functionality from the higher-risk groups. Vulnerabilities in anything that the release notes refer to as being experimental/preliminary/work-in-progress will be considered as "Low / no risk" if the functionality is not enabled by a default installation.
+
 It is the responsibility of the *Zeek Security Team (ZST; see below)* to assess the severity of an  incoming security report. The rating then determines whether the issue requires confidential treatment:
 
 * For Low & Medium vulnerabilities, we will develop the patch inside the public git repository, and then push it out with the next patch release (which we may decide to pull forward). In this case, we will also add the issue to the [public meta ticket](https://github.com/zeek/zeek/issues/724) where we collect changes scheduled to go into the next patch release.
