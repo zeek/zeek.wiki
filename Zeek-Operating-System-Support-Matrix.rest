@@ -1,6 +1,14 @@
-The following table shows Zeek Operating System support using the default toolset of the OS. It also shows if we perform CI tests against the OS, and if we provide `binary packages using the OpenSuse Build Service <https://github.com/zeek/zeek/wiki/Binary-Packages>`_ for it.
+The following table shows Zeek Operating System support using the default
+toolset of the OS. It also shows if we perform CI tests against the OS, and if
+we provide `binary packages using the OpenSuse Build Service
+<https://github.com/zeek/zeek/wiki/Binary-Packages>`_ for it.
 
-For columns with \*, see notes below. For linux systems, the listed compiler version is the default compiler installed by the OpenSuse Build service; for FreeBSD it is the version shipped with the OS; for macOS it is the current version that comes with XCode (note that Apple's custom ``clang`` uses a different version scheme than upstream llvm/clang, but the version it's derived from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Xcode_7.0_-_12.x_(since_Free_On-Device_Development)>`_).
+For columns with \*, see notes below. For Linux systems, the listed compiler
+version is the default compiler installed by the OpenSuse Build service; for
+FreeBSD it is the version shipped with the OS; for macOS it is the current
+version that comes with XCode (note that Apple's custom ``clang`` uses a
+different version scheme than upstream llvm/clang, but the version it's derived
+from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Xcode_7.0_-_12.x_(since_Free_On-Device_Development)>`_).
 
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 | Operating System   | EOL       | Extended Support | Zeek Support      |CI|OBS| Compiler        +
@@ -17,7 +25,9 @@ For columns with \*, see notes below. For linux systems, the listed compiler ver
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Debian 10           |~2022      |                  |Yes                |✓ |✓  |GCC 8.3.0        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Debian Testing      |N/A        |                  |Yes                |  |✓  |GCC 10.2.0       |
+|Debian 11           |~2024      |~2026             |Yes                |✓ |   |GCC 10.2.1       |
++--------------------+-----------+------------------+-------------------+--+---+-----------------+
+|Debian Testing      |N/A        |                  |Yes                |  |✓  |GCC 10.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Fedora 32           |~2021-05-30|                  |Yes                |✓ |✓  |GCC 10.0.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -37,7 +47,7 @@ For columns with \*, see notes below. For linux systems, the listed compiler ver
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Ubuntu 14.04        |2019-04-30 |2022-04-30        |No                 |  |   |GCC 4.8.2        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Ubuntu 16.04        |2021-04-30 |2024-03-30        |Yes(*)             |✓ |   |GCC 5.3.1        |
+|Ubuntu 16.04        |2021-04-30 |2024-03-30        |Yes(*)             |  |   |GCC 5.3.1        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Ubuntu 18.04        |2023-04-30 |2028-04-30        |Yes                |✓ |✓  |GCC 7.3.0        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
