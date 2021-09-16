@@ -15,7 +15,7 @@ follows the `Whitesmiths coding style
 <https://en.wikipedia.org/wiki/Indentation_style#Whitesmiths_style>`_
 
 Clang-Format
-------------
+============
 
 Zeek supports formatting the C++ code via ``clang-format``. It requires at least
 ``clang-format`` 12.0.1 due to some additions that were made in that version to
