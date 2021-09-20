@@ -29,9 +29,16 @@ As we learn about a security issue, we first assess its severity by categorizing
 
 4. **Low, or no risk**: Anything that’s unlikely to impact a site’s operational security.
 
+5. **Out of scope **:
+    - Attack possibilities that require control of the scripts loaded into Zeek.
+    - Attack possibilities that require control over the local Zeek installation.
+    - (See below for more context on being out of scope.)
+
 We may up- or downgrade vulnerabilities based on their likelihood of exploitation. For example, a readily available exploit script that can remotely trigger any Zeek installation out there to immediately crash, would move the vulnerability from High to Critical. Likewise, a report that’s been prematurely, unintentionally, or irresponsibly disclosed would also qualify a vulnerability’s severity to be upgraded. On the other hand, a vulnerability that requires an obscure Linux kernel option to be set for exploitation, may move a Critical rating down to High or even just Medium.
 
 We generally exclude experimental functionality from the higher-risk groups. Vulnerabilities inside anything that the release notes refer to as being experimental/preliminary/work-in-progress will be considered as "Low / no risk" as long as the functionality is not automatically enabled/active with a default Zeek installation.
+
+> *A note on out-of-scope vulnerabilities: We consider any vulnerabilities out of scope that we can't realistically expect to fix through code changes in Zeek. For example, if attackers control the Zeek scripts being loaded (e.g., through a malicious Zeek package), they'll have various ways to execute custom code, most directly by simply calling Zeek's `system()` built-in function. Likewise, if they control the host system sufficiently to impact Zeek's runtime behavior (e.g., by replacing an external tool that Zeek relies on, or manipulating Zeek's `PATH`), there's not much we can do about that. Fundamentally, these risks stem from Zeek providing an unrestricted execution environment, just like many other language platforms do. We will still attempt to address such issues when we learn about them, in particular if they involve potentially surprising behavior of Zeek's standard scripts (e.g., shell executions hidden inside frameworks should certainly sanitize their command line arguments). However, we will treat them as a standard issues outside of this security process.*
 
 It is the responsibility of the *Zeek Security Team (ZST; see below)* to assess the severity of an  incoming security report. The rating then determines whether the issue requires confidential treatment:
 
