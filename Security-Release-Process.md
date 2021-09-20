@@ -29,10 +29,11 @@ As we learn about a security issue, we first assess its severity by categorizing
 
 4. **Low, or no risk**: Anything that’s unlikely to impact a site’s operational security.
 
-5. **Out of scope **:
-    - Attack possibilities that require control of the scripts loaded into Zeek.
-    - Attack possibilities that require control over the local Zeek installation.
-    - (See below for more context on being out of scope.)
+5. **Out of scope**:
+
+    - Risks that require control of the scripts loaded into Zeek.
+    - Risks that require control over the local Zeek installation.
+    - (*See below for more context on being out of scope.*)
 
 We may up- or downgrade vulnerabilities based on their likelihood of exploitation. For example, a readily available exploit script that can remotely trigger any Zeek installation out there to immediately crash, would move the vulnerability from High to Critical. Likewise, a report that’s been prematurely, unintentionally, or irresponsibly disclosed would also qualify a vulnerability’s severity to be upgraded. On the other hand, a vulnerability that requires an obscure Linux kernel option to be set for exploitation, may move a Critical rating down to High or even just Medium.
 
