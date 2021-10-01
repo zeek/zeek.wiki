@@ -1,5 +1,7 @@
-The following table shows Zeek Operating System support using the default
-toolset of the OS. It also shows if we perform CI tests against the OS, and if
+The following table shows Zeek's operating system support using the default
+toolset of the OS. It reflects our `platform support policy
+<https://github.com/zeek/zeek/wiki/Platform-Support-Policy>`_.
+It also shows if we perform CI tests against the OS, and if
 we provide `binary packages using the OpenSuse Build Service
 <https://github.com/zeek/zeek/wiki/Binary-Packages>`_ for it.
 
