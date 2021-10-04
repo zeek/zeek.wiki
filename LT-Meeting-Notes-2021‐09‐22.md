@@ -7,10 +7,10 @@ Meeting date: 2021/09/22
 * **Aashish Sharma, Lawrence Berkeley Lab**
 * **Amber Graner, Corelight (Community Seat, non-voting)**
 * **Fatema Bannat Wala, ESnet**
-* **Johanna Amann, ICSI/Corelight/Berkeley Lab (chair, (Zeek merge-master))**
+* **Johanna Amann, ICSI/Corelight/Berkeley Lab (chair, Zeek merge-master)**
 * **Keith Lehigh, Indiana University**
 * **Nick Turley, Brigham Young University**
-* **Robin Sommer, Corelight (Technical Lead Seat, (Zeek merge-master))**
+* **Robin Sommer, Corelight (Technical Lead Seat, Zeek merge-master)**
 * **Seth Hall, Corelight (Zeek merge-master)**
 * **Vern Paxson, Corelight & University of California at Berkeley (Founder Seat)**
 
