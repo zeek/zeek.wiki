@@ -33,7 +33,7 @@ Meeting date: 2021/09/22
    * Longer-term future (Zeek 5): we plan to [package-ize the remaining policy scripts](https://github.com/zeek/zeek/discussions/414) that are in Zeek.
 * Brainstorming
    
- The rest of the meeting was a brainstorming session about potential helpful changes to Zeek. For a lot of these subjects, we are interested in community feedback – feel free to reach out to us on [Slack or via the email list](https://zeek.org/community/), or bring up ideas in [GitHub discussions](https://github.com/zeek/zeek/discussions).
+   The rest of the meeting was a brainstorming session about potential helpful changes to Zeek. For a lot of these subjects, we are interested in community feedback – feel free to reach out to us on [Slack or via the email list](https://zeek.org/community/), or bring up ideas in [GitHub discussions](https://github.com/zeek/zeek/discussions).
    * Script-land
       * The Zeek script-level frameworks have not been significantly updated since the big rewrite that happened for Zeek 2.0. We would appreciate feedback by the community about what you are missing in scriptland.
 Ideas that were brought up during the meeting:
