@@ -316,4 +316,11 @@ space on either side of the ``:``. For example:
 
   Type : var(value), var2(value2)
 
+`using` vs `typedef`
+--------------------
+
+The C++ Core Guidelines recommend `using` statements over `typedef`. There
+are limited cases where `typedef` is allowed, such as in code that might be
+included by C files, but otherwise `using` should be preferred.
+
 Members can move down to a second line if space is necessary.
