@@ -23,4 +23,4 @@ The minutes for the Zeek Leadership Team meetings are published in this wiki. Th
 * [2021-09-08 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2021%E2%80%9009%E2%80%9008)
 * [2021-09-22 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2021%E2%80%9009%E2%80%9022)
 * [2021-10-06 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2021%E2%80%9010%E2%80%9006)
-* 2021-10-20: Meeting scheduled
+* [2021-10-20 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2021%E2%80%9010%E2%80%9020)
