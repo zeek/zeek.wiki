@@ -16,7 +16,7 @@ The individual packages are:
 
 * ``zeek-core`` only contains the Zeek core and scripts.
 * ``zeekctl`` contains ZeekControl.
-* ``zeek-devel`` (or ``zeek-core-dev`` for .deb-based sysetms contains header and other development files necessary to compile plugins.
+* ``zeek-devel`` (or ``zeek-core-dev`` for .deb-based sysetms) contains header and other development files necessary to compile plugins.
 * ``zeek-libcaf-devel`` (or ``zeek-libcaf-dev`` for .deb-based systems) contains the caf header and other development files - which may be necessary to compile plugins. 
 * ``libbroker-devel`` contains broker header and development files.
 * ``zeek-btest`` is installed starting with the 4.0 release - and contains the system that is used to drive unit tests and may be necessary to test plugins.
