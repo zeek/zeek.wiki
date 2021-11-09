@@ -19,11 +19,14 @@ Clang-Format
 
 Zeek supports formatting the C++ code via ``clang-format``. It requires at least
 ``clang-format`` 12.0.1 due to some additions that were made in that version to
-better support the Whitesmiths style. Zeek also includes a set of python scripts
-to more easily reformat in the ``auxil/run-clang-format`` directory. An example
-command to reformat the code:
-
-``python3 auxil/run-clang-format/run-clang-format.py --clang-format-executable `which clang-format-12` -r src -i``
+better support the Whitesmiths style. Zeek also includes a pre-commit hook that
+will check formatting for any commit to the master branch. This hook can also
+be run manually by installing the ``pre-commit`` python packet (using ``pip``),
+and then running the ``pre-commit install`` command. Once the hook is installed,
+C++ files will be formatted automatically on commit. One can also explicitly
+trigger running of clang-format for all staged files with ``pre-commit run clang-format``
+or on all files in the repository with ``pre-commit run -a clang-format``. See
+`pre-commit’s documentation <https://pre-commit.com/#usage>`_ for a more in-depth introduction.
 
 Whitespace
 ==========
