@@ -109,6 +109,16 @@ be closer to only a couple hours, especially for simple patch releases (good luc
       instead prefer to bump the version only during the final ``update-changes -R``
       of that patch release.
 
+    * For our `Docker images <https://github.com/zeek/zeek/wiki/Docker-Images>`_,
+      update the Github workflows to adapt the image tagging on the release branches.
+      On the previous release branch, switch to using the ``lts`` tag
+      (`example <https://github.com/zeek/zeek/commit/9be1d6234faed73b9a438a6d9877bb47e1ad0c86>`_).
+      On the new release branch add the use of ``latest``
+      (`example <https://github.com/zeek/zeek/commit/90d8f3222e5750c3bd48498946d54e5b71cc682d>`_).
+      On the previous LTS branch remove the additional image tag, so any additional
+      releases on that branch only get tagged with its version number.
+      The image build for the new release will trigger once you push its git tag.
+
   * Run ``update-changes -R vX.Y.Z`` (e.g. v3.0.0, v3.0.1, v3.1.0, or v3.1.1).
     If you're creating a Release Candidate, the tag is instead created/named
     like ``update-changes -B v3.0.0-rc1`` (note the ``-B`` flag instead of ``-R``,
