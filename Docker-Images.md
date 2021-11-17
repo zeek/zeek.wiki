@@ -1,5 +1,3 @@
-# Zeek Docker image repositories
-
 We use two repositories on the Docker Hub to publish images:
 
 - https://hub.docker.com/r/zeekurity/zeek contains images for our releases. The latest feature release is tagged `latest`, and our latest LTS release is tagged `lts`. To run these, use the following:
