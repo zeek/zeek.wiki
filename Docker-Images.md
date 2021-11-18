@@ -22,7 +22,7 @@ We use two repositories on the Docker Hub to publish images:
   zeek version 4.1.1
   ```
 
-- https://hub.docker.com/r/zeekurity/zeek-dev contains an image for our master branch. It updates every time we merge into master.
+- https://hub.docker.com/r/zeekurity/zeek-dev contains an image for our master development branch. It updates every time we merge into it.
 
   ```
   $ docker run -it zeekurity/zeek-dev
