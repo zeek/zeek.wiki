@@ -210,6 +210,8 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Update the `OS matrix <https://github.com/zeek/zeek/wiki/Zeek-Operating-System-Support-Matrix>`_.
 
+* Update the `Docker Hub README <https://hub.docker.com/r/zeekurity/zeek>`_ to show the full image version list.
+
 * Announce on other social media
 
   * `Twitter <https://twitter.com/zeekurity>`_
