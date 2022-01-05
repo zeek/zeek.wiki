@@ -131,7 +131,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
   * At this point, it's a good idea to run ``make dist``, then do a quick
     sanity check of the resulting Zeek tarfile.  E.g. from untar'd dir,
-    check ``VERSION`` file contents, run the btest suite, etc.
+    check ``VERSION`` file contents, run the btest suite, etc. ``make dist`` will
+    attempt to clean up any extra files in the clone you run it from, but check
+    to make sure things such as macOS's ``.DS_Store`` files weren't included.
 
   * Run ``git push && git push --tags``
 
