@@ -2,7 +2,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 
 | Platform | Policy | Schedule References |
 |----------|--------|---------------------|
-| CentOS   | Current release and prior one still receiving maintenance updates<sup>[1](#fn1)</sup> | [wiki.centos.org](https://wiki.centos.org/About/Product) |
+| CentOS   | Current release and prior one still receiving maintenance updates<sup>[1](#fn1)</sup> | [wiki.centos.org](https://wiki.centos.org/About/Product), [www.centos.org](https://www.centos.org/centos-stream/) |
 | Debian   | Current release and prior LTS one | [wiki.debian.org](https://wiki.debian.org/DebianReleases#Production_Releases), [wiki.debian.org](https://wiki.debian.org/LTS) |
 | Fedora   | Current release and 1-2 prior supported ones <sup>[2](#fn2)</sup> | [wikipedia.org](https://en.wikipedia.org/wiki/Fedora_version_history) |
 | FreeBSD  | Current and previous release at latest `releng` version | [cirrus-ci.org](https://cirrus-ci.org/guide/FreeBSD/), [wikipedia.org](https://en.wikipedia.org/wiki/FreeBSD_version_history), [freebsd.org](https://www.freebsd.org/security/#sup) |
@@ -10,9 +10,9 @@ The Zeek project officially supports a range of platforms and current releases. 
 | OpenSUSE Leap | Current release and prior one on regular support | [wikipedia.org](https://en.wikipedia.org/wiki/OpenSUSE_version_history)
 | Ubuntu   | Current release and prior ones on Standard Support | [wiki.ubuntu.com](https://wiki.ubuntu.com/ReleaseTeam) |
 
-<sup><a name="fn1">_1_</a>: CentOS 8 will EOL earlier than expected, at the end of 2021, due to a [shift to CentOS Stream](https://blog.centos.org/2020/12/future-is-centos-stream/). We'll adopt that shift.</sup>
+<sup><a name="fn1">_1_</a>: CentOS 8 EOL'd earlier than expected, at the end of 2021, due to the [shift to CentOS Stream](https://blog.centos.org/2020/12/future-is-centos-stream/). We've adopted that shift.</sup>
 <br/>
-<sup><a name="fn2">_2_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during t 1-month overlap window, 2 otherwise.</sup>
+<sup><a name="fn2">_2_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during the 1-month overlap window, 2 otherwise.</sup>
 <br/>
 <sup><a name="fn3">_3_</a>: According [Cirrus CI](https://github.com/cirruslabs/cirrus-ci-docs/issues/726), images older than Catalina aren't available, but they have started persisting images going forward.</sup>
 
