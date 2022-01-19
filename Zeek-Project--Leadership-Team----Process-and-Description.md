@@ -47,7 +47,7 @@ We recognize that although seats on the LT are role- or individual-based, the pe
 
 ## How are these individuals selected? 
 
-Historically, members were added by invitation as the project grew and organizations became involved. Going forward, there will be an election process. We will hold an open community nomination process for the first term, and the current LT will vote on the nominees, with the intention of enabling community voting after the first 2-year term. Role-based seats will require candidates to demonstrate, as gauged by the current LT, corresponding qualifications for filling that seat. 
+Historically, members were added by invitation as the project grew and organizations became involved. Going forward, there will be an election process. We will hold an open community nomination process, and the current LT will vote on the nominees. Role-based seats will require candidates to demonstrate, as gauged by the current LT, corresponding qualifications for filling that seat. 
 
 In order to maintain continuity we will fill half the seats annually, except during the first term under the new governance structure. For this first term, the LT Chair will solicit volunteers or randomly select half the members to serve a 3-year term with the other half serving a two-year term. Delaying the annual replacement process for a full two-year term allows the new LT to focus on implementing community voting and accomplishing other significant goals. 
 
