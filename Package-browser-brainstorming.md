@@ -50,6 +50,8 @@ Comments: no information about testing / compatibility, no dependencies, no expl
 
 ## Rust
 
+### crates.io
+
 URL: https://crates.io/
 
 Example package: https://crates.io/crates/rand
@@ -59,6 +61,14 @@ Site features: search, browse by category, high-level stats, recent/popular pack
 Package features: readme, install command, homepage link, docs link, repo link, version, dependencies, reverse dependencies
 
 Comments: has a "try on Rust playground" feature
+
+### lib.rs
+
+URL: https://lib.rs
+
+Example package: https://lib.rs/crates/rand
+
+Site features: improvements on top of <https://crates.io>, in particular extracts more metadata from repo info, a improved algorithm to rank packages to display, and surfacing of dependency freshness, see their [about page](https://lib.rs/about)
 
 ## Splunk
 
@@ -79,7 +89,3 @@ Package features: overview, details, version history, compatibility, license, ca
 * Indicate clusterization of package (i.e., does this need manager/proxy/worker/etc)
 * Indicate high-level features: BinPAC, Spicy, plugin use, has executable
 * Run in try.zeek.org when unproblematic (pure Zeek packages, for example). Note that for packages that use our Github Zeek package action, there's a possibility to [spell out external dependencies](https://github.com/zeek/action-zkg-install#input-arguments), so we could potentially run "complicated" plugins too if we tap into this information. (Very few packages will support this right now.)
-
-
-
-
