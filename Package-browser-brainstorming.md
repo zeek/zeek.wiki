@@ -68,7 +68,7 @@ URL: https://lib.rs
 
 Example package: https://lib.rs/crates/rand
 
-Site features: improvements on top of <https://crates.io>, in particular extracts more metadata from repo info, a improved algorithm to rank packages to display, and surfacing of dependency freshness, see their [about page](https://lib.rs/about)
+Site features: improvements on top of <https://crates.io>, in particular extracts more metadata from repo info, an [improved algorithm to rank packages](https://github.com/rust-lang/rfcs/blob/master/text/1824-crates.io-default-ranking.md) to display, and surfacing of dependency freshness, see their [about page](https://lib.rs/about)
 
 ## Splunk
 
