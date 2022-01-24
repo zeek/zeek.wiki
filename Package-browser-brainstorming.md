@@ -68,7 +68,7 @@ Package features: overview, details, version history, compatibility, license, ca
 * Indicate log(s) created by package and their content
 * Indicate clusterization of package (i.e., does this need manager/proxy/worker/etc)
 * Indicate high-level features: BinPAC, Spicy, plugin use, has executable
-* Run in try.zeek.org when unproblematic (pure Zeek packages, for example)
+* Run in try.zeek.org when unproblematic (pure Zeek packages, for example). Note that for packages that use our Github Zeek package action, there's a possibility to [spell out external dependencies](https://github.com/zeek/action-zkg-install#input-arguments), so we could potentially run "complicated" plugins too if we tap into this information. (Very few packages will support this right now.)
 
 
 
