@@ -2,6 +2,16 @@ A comparison of package-browsing websites for various different packaging ecosys
 
 # Other sites
 
+## Conan
+
+URL: https://conan.io/center/
+
+Example package: https://conan.io/center/openssl
+
+Site features: search, featured packages, community news
+
+Package features: version history, tags, license, number of downloads, "recipes" for use, dependencies, reverse dependencies
+
 ## CPAN
 
 URL: https://www.cpan.org/
