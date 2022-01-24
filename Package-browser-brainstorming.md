@@ -68,6 +68,7 @@ Package features: overview, details, version history, compatibility, license, ca
 * Indicate log(s) created by package and their content
 * Indicate clusterization of package (i.e., does this need manager/proxy/worker/etc)
 * Indicate high-level features: BinPAC, Spicy, plugin use, has executable
+* Run in try.zeek.org when unproblematic (pure Zeek packages, for example)
 
 
 
