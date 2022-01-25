@@ -11,7 +11,7 @@ Meeting date: 2022/01/12
 * **Keith Lehigh, Indiana University**
 * **Nick Turley, Brigham Young University**
 * **Robin Sommer, Corelight (Technical Lead Seat, Zeek merge-master)**
-* **Seth Hall, Corelight (Zeek merge-master)**
+* Seth Hall, Corelight (Zeek merge-master)
 * **Vern Paxson, Corelight & University of California at Berkeley (Founder Seat)**
 
 ## Minutes
