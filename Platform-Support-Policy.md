@@ -2,7 +2,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 
 | Platform | Policy | Schedule References |
 |----------|--------|---------------------|
-| CentOS   | Current release and prior one still receiving maintenance updates<sup>[1](#fn1)</sup> | [wiki.centos.org](https://wiki.centos.org/About/Product), [www.centos.org](https://www.centos.org/centos-stream/) |
+| CentOS / CentOS Stream  | Current release and prior one still receiving maintenance updates<sup>[1](#fn1)</sup> | [wiki.centos.org](https://wiki.centos.org/About/Product), [www.centos.org](https://www.centos.org/centos-stream/) |
 | Debian   | Current release and prior LTS one | [wiki.debian.org](https://wiki.debian.org/DebianReleases#Production_Releases), [wiki.debian.org](https://wiki.debian.org/LTS) |
 | Fedora   | Current release and 1-2 prior supported ones <sup>[2](#fn2)</sup> | [wikipedia.org](https://en.wikipedia.org/wiki/Fedora_version_history) |
 | FreeBSD  | Current and previous release at latest `releng` version | [cirrus-ci.org](https://cirrus-ci.org/guide/FreeBSD/), [wikipedia.org](https://en.wikipedia.org/wiki/FreeBSD_version_history), [freebsd.org](https://www.freebsd.org/security/#sup) |
