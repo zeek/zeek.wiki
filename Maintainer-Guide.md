@@ -25,6 +25,11 @@ patch-releases:
   with something a user was trying to do, have no workaround, and do not
   require extensive new features/code tend to get fixed in patch releases.
 
+* CI platform updates do get backported, so our supported releases see the same
+  CI coverage, unless covering a platform involves an unreasonably large changeset.
+  (This approach is effective starting with the 4.2 release, and will therefore
+  apply to 5.0. It does not apply to 4.0.x.)
+
 ## Merging Pull Requests
 
 One of the most common maintainer tasks is reviewing and merging GitHub
