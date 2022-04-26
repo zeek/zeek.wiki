@@ -47,9 +47,7 @@ It is the responsibility of the *Zeek Security Team (ZST; see below)* to assess 
 
 * For High & Critical vulnerabilities, we will track the issue inside a separate, non-public issue tracker that’s accessible only to members of the Zeek Security Team. We will discuss fixes and proposed patches there, and we will not commit them to any public repository at this point. We expect ZST members to treat the information as confidential until openly published: They must not reveal any specifics to people who are not already privy to the information (unless the group decides that we need to involve additional, trusted people to develop and/or test a fix). Once we have developed a final fix, we collect sign-off from at least two of the Merge Masters (excluding the author of the fix) before proceeding further.
 
-The ZST determines the course of action within at most a week after the initial report.  We will then let the reporter know what to expect and begin working on the fix.
-
-Once we have a finalized fix (meaning sign-offs were obtained for a High/Critical severity patch, or else a Low/Medium severity patch has been merged into the master branch) , the ZST decides on a release date as well as the lead time for informing Zeek’s *Private Distributors Group* (see below) about the upcoming release. We will base the timeline on the issue’s severity, per the following table:
+The ZST determines the course of action within at most a week after the initial report.  We will then let the reporter know what to expect and begin working on the fix. At this point, we will also let Zeek’s *Private Distributors Group* (PDG; see below) know that a security release is forthcoming, for now without details on the specifics of the vulnerability and release timing. Once we have a finalized fix (meaning sign-offs were obtained for a High/Critical severity patch, or else a Low/Medium severity patch has been merged into the master branch), the ZST decides on a release date as well as the lead time for sending patches to the PDG. We will base the timeline on the issue’s severity, per the following table:
 
 <table>
   <tr>
@@ -84,7 +82,7 @@ Once we have a finalized fix (meaning sign-offs were obtained for a High/Critica
 
 Once we have a fix ready and decided on timeline, the distribution will happen in two steps:
 
-1. Ahead of release day, we inform the Private Distributors Group about the upcoming release for levels Medium or higher. The communication will include a description of the issue, an assessment of its severity, and any patches to fix the problem for all currently supported Zeek releases.
+1. Ahead of release day, we inform the Private Distributors Group about the upcoming release for levels Medium or higher. The communication will include a description of the issue, an assessment of its severity, and any patches to fix the problem for all currently supported Zeek releases. At the same time we provide this to the PDG, we also send out a public note, without specifics, informing users that a security release is upcoming.
 
 2. On release day, we will first apply the patches to the affected public repositories. We will perform standard regression testing, and then publish updated releases as quickly as possible. Once published, we will announce the releases, including the same information that previously went out to the Private Distributors Group.
 
