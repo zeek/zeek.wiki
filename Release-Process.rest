@@ -190,6 +190,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   Docs associated with specific version numbers can be activated/deactivated/hidden via
   the RTD web interface at this point.
 
+  If a new Broker release was done at the same time, the builds on RTD must be done for
+  Broker as well from https://readthedocs.org/projects/bro-broker/.
+
 * Create a new GitHub release at https://github.com/zeek/zeek/releases by
   filling in the release notes and uploading the ``.tar.gz`` and ``.tar.gz.asc`` files.
   Note that these file-uploads only help because GitHub’s automatic process for creating
