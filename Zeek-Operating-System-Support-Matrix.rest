@@ -17,7 +17,7 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +====================+===========+==================+===================+==+===+=================+
 |CentOS 6            |2017-05-10 |2020-11-30        |?                  |  |   |?                |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|CentOS 7            |2020-12-31 |2024-06-30        |Yes (*)            |✓ |✓  |GCC 7.3.1 (\*)   |
+|CentOS 7            |2020-12-31 |2024-06-30        |Yes (*)            |✓ |   |GCC 7.3.1 (\*)   |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |CentOS 8            |2021-12-31 |2021-12-31        |Yes                |  |   |GCC 8.3.1        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -33,25 +33,23 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Debian Testing      |N/A        |                  |Yes                |  |✓  |GCC 10.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Fedora 34           |2022-05-17 |                  |Yes                |✓ |✓  |GCC 11.0.1       |
+|Fedora 34           |2022-05-17 |                  |Yes                |  |   |GCC 11.0.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Fedora 35           |2022-12-07 |                  |Yes                |✓ |✓  |GCC 11.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
+|Fedora 36           |2024-05-17 |                  |Yes                |✓ |✓  |GCC 12.0.1
++--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |SLE 12              |2024-10-31 |2027-10-31        |No                 |  |   |GCC 4.8.5 (SP5)  |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|SLE 15              |2028-07-31 |2031-07-31        |Yes                |  |✓  |GCC 7.4.1 (SP1)  |
+|SLE 15              |2028-07-31 |2031-07-31        |No                 |  |   |GCC 7.4.1 (SP1)  |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|openSUSE Leap 15.2  |2021-12-31 |                  |Yes                |  |✓  |GCC 7.5.0        |
-+--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|openSUSE Leap 15.3  |TBD        |                  |Yes                |  |✓  |GCC 7.5.0        |
+|openSUSE Leap 15.3  |TBD        |                  |Yes                |  |   |GCC 7.5.0        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |openSUSE Tumbleweed |N/A        |                  |Yes                |  |✓  |GCC 10.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Ubuntu 14.04        |2019-04-30 |2022-04-30        |No                 |  |   |GCC 4.8.2        |
-+--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Ubuntu 16.04        |2021-04-30 |2024-03-30        |Yes(*)             |  |   |GCC 5.3.1        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Ubuntu 18.04        |2023-04-30 |2028-04-30        |Yes                |✓ |✓  |GCC 7.3.0        |
+|Ubuntu 18.04        |2023-04-30 |2028-04-30        |Yes(*)             |✓ |   |GCC 7.3.0        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Ubuntu 20.04        |2025-04-30 |2030-04-30        |Yes                |✓ |✓  |GCC 9.3.0        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -59,7 +57,7 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Ubuntu 21.10        |2022-06-30 |                  |Yes                |✓ |✓  |GCC 11.2.0       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Ubuntu 22.10        |2027-04-30 |                  |Yes                |  |✓  |GCC 11.2.0       |
+|Ubuntu 22.04        |2027-04-30 |                  |Yes                |✓ |✓  |GCC 11.2.0       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |macOS 10.14         |2021-11-30 |                  |Yes                |  |   |AppleClang 11.0.0|
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -86,23 +84,23 @@ Notes
 CentOS 7
 --------
 
-The default compiler is too old; however Zeek can be compiled using one of the devtoolsets. Our binary packages use devtoolset-7; the compiler version given is the version in devtoolset-7.
+The default compiler is too old; however Zeek can be compiled using one of the devtoolsets. 
+
+We are currently not able to offer binary packages for Zeek 5.
 
 Debian 9.0
 ----------
 
-The default compiler on Debian 9.0 is too old to compile recent versions of Zeek. Using the clang-7 package allows compilation of Zeek.
+The default compiler on Debian 9.0 is too old to compile recent versions of Zeek. Using the clang-11 package, plus downloading a new version of cmake allows compilation of Zeek.
 
 OBS does not provide packages for Debian 9; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers for .deb packages.
-
-Ubuntu 14.04
-------------
-
-The default compiler on Ubuntu 14.04 is too old to compile recent versions of Zeek.
 
 Ubuntu 16.04
 ------------
 
-The default compiler is too old to build Zeek. CI downloads clang 9 and builds with it. 
+The default compiler is too old to build Zeek.  
 
-OBS does not provide packages for Ubuntu 16.04; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers for .deb packages.
+Debian 18.04
+-------------
+
+The default compiler  too old to compile recent versions of Zeek. Using the clang-10 package, plus downloading a new version of cmake allows compilation of Zeek.
