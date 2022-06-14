@@ -41,9 +41,11 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |SLE 12              |2024-10-31 |2027-10-31        |No                 |  |   |GCC 4.8.5 (SP5)  |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|SLE 15              |2028-07-31 |2031-07-31        |No                 |  |   |GCC 7.4.1 (SP1)  |
+|SLE 15              |2028-07-31 |2031-07-31        |Yes(*)             |  |   |GCC 10.3.0 (SP3) |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|openSUSE Leap 15.3  |TBD        |                  |Yes                |  |   |GCC 7.5.0        |
+|openSUSE Leap 15.3  |2022-11-30 |                  |Yes(*)             |  |   |GCC 10.3.0       |
++--------------------+-----------+------------------+-------------------+--+---+-----------------+
+|openSUSE Leap 15.4  |TBD        |                  |Yes(*)             |  |   |GCC 11.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |openSUSE Tumbleweed |N/A        |                  |Yes                |  |✓  |GCC 10.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -104,3 +106,9 @@ Debian 18.04
 -------------
 
 The default compiler  too old to compile recent versions of Zeek. Using the clang-10 package, plus downloading a new version of cmake allows compilation of Zeek.
+
+SLE & OpenSUSE
+--------------
+
+
+The default compiler  too old to compile recent versions of Zeek. Using the gcc-10 or gcc-11 packages allows compilation of Zeek.
