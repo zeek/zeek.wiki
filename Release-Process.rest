@@ -49,6 +49,14 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
   Note::
 
+        If doing a Release Candidate for Zeek, you can skip this step for submodules
+        (especially e.g. broker), since those submodules may change during the 
+        release candidate cycle. Create submodule releases once the release
+        candidate cycleis over and you can be sure they're not going to change
+        again.
+
+  Note::
+
         It's usually best to use the version of ``update-changes`` linked from
         Zeek's ``master`` branch, not whatever is in the release branch as the
         former may include bug fixes that aren't in the release yet (e.g. if
