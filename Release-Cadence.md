@@ -6,7 +6,7 @@ We strive to maintain a balance between providing quick access to new Zeek funct
 1. About every four months, we publish a *feature* release cut from the current development tree. 
 A feature release may be somewhat disruptive to current users due to the introduction of new features and changes to existing functionality, but otherwise we consider these releases stable and ready for production usage. For the current feature release, we will provide further maintenance updates with important fixes as needed. 
 
-2. About every year, we publish a *long-term support (LTS)* release that, over the course of that year until the next one comes out, we will support with further maintenance updates containing important fixes.
+2. About every year, we publish a *long-term support (LTS)* release that, over the course of that year we will support with further maintenance updates containing important fixes. Once a new LTS release comes out, we will stop maintaining the previous one after one further feature release on top of that new LTS. In other words: if you are staying on the LTS track, you will have about 4 months to upgrade after a new LTS release comes out.
 
 For any releases coming with major changes to functionality, we publish *release candidates* before their final versions go out, so that users get a chance to provide feedback. Typically, we provide a release candidate about two weeks ahead of the actual release.
 
