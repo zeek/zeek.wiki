@@ -103,7 +103,7 @@ The Prometheus output for this metric would look somewhat like this:
 zeek_my_counter_total{label1="foo", label2="bar"} 1.000000 1612538124000
 ```
 
-Note that Zeek converts the hyphenated name `my-counter` to the underscore style preferred by Prometheus (i.e., `my_counter`). Zeek encodes Metric names as `<prefix>_<name>(_<unit>)(_total)`, whereas Zeek omits the unit when passing the pseudo-unit "1" and omits the `_total` suffix when passing `false` as the last argument to `CounterFamily` (or omitting the argument since it defaults to `false`). Further, Prometheus uses floating point numbers for all Metric values. Hence, Zeek may render all values using floating point notation even when using integers internally. he third row in the Prometheus example output above (1612538124000) stores the UNIX timestamp for the scraped value.
+Note that Zeek converts the hyphenated name `my-counter` to the underscore style preferred by Prometheus (i.e., `my_counter`). Zeek encodes Metric names as `<prefix>_<name>(_<unit>)(_total)`, whereas Zeek omits the unit when passing the pseudo-unit "1" and omits the `_total` suffix when passing `false` as the last argument to `CounterFamily` (or omitting the argument since it defaults to `false`). Further, Prometheus uses floating point numbers for all Metric values. Hence, Zeek may render all values using floating point notation even when using integers internally. The third row in the Prometheus example output above (1612538124000) stores the UNIX timestamp for the scraped value.
 
 The manager also provides convenience functions for retrieving singletons Metrics. For example, the manager would return the Metric object directly (rather than the family) for the gauge called `open-connections` below:
 
