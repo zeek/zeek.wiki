@@ -50,7 +50,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   Note::
 
         If doing a Release Candidate for Zeek, you can skip this step since
-        submodules may change during the release candidate testing cycle. Once
+        submodules may change during the release candidate testing cycle.
         Submodule releases can be completed once the testing cycle is done and
         the final Zeek release is being built.
 
