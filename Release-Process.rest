@@ -234,7 +234,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Close the GitHub release milestone (unless still in RC-phase): https://github.com/zeek/zeek/milestones
 
-* Close the GitHub release project (unless still in RC-phase): https://github.com/zeek/zeek/projects
+* Close the GitHub release project (unless still in RC-phase): https://github.com/orgs/zeek/projects?type=beta
 
 * Cleanup/organize the Upcoming Bug-Fix List: https://github.com/zeek/zeek/issues/724.
 
