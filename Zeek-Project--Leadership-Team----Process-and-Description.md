@@ -99,7 +99,7 @@ The second Zeek Leadership team elections are scheduled to take place around Aug
 
 The first elections took place in August 2020. The following shows the timeline. 
 
-12  August 2020 - Nomination Process
+12  August 2020 - Nomination Process<br />
 23  August - Nomination Process Ends  
 24  August - Review Process Begins  
 4   September- Review Process Ends  
