@@ -93,24 +93,28 @@ The parts of this document describing the current composition of the LT, as well
 
 ### Next Election cycle
 
-The second Zeek Leadership team elections are scheduled to take place around August 2022. The election timeline will be added to this document once we get closer to this date.
+The second Zeek Leadership team elections are scheduled to take place around August 2022. 
 
-### August 2020 Elections 
+### August 2022 Elections Timeline
 
-The first elections took place in August 2020. The following shows the timeline. 
+Half of the seats are up for re-election in the August 2022 Election this year. The seats up for re-election are currently held by Johanna Amann, Seth Hall, and Nick Turley. The remaining seats will be up for re-election in August 2023. These seats are currently held by Aashish Sharma, Fatema Bannat Wala, Keith Lehigh.
 
-12  August 2020 - Nomination Process<br />
-23  August - Nomination Process Ends  
-24  August - Review Process Begins  
-4   September- Review Process Ends  
-7   September - Testimonial Phase Begins<br/>
-18  September - Testimonial Phase Ends  
-21  September - Voting Process Begins  
-2  October - Voting Process Ends  
-5  October -  Candidates are notified  
-6  October - Change in Leadership starts and Community Notified  
-14  October - New members introduced at Zeek Week  
-20  October - Change in Leadership ends - new members in Place
+The role-based seats are not part of the election process. These are held by Vern Paxson (Founder's seat), and Robin Sommer (Technical Lead seat). The Community Lead seat (non-voting) is currently vacant.
+
+The following shows the timetable for the August 2022 elections:
+
+* 8 August - Nomination Process begins
+* 19 August - Nomination Process ends
+* 22 August - Review Process begins
+* 2 September - Review Process ends
+* 5 September - Testimonial Phase negins
+* 16 September - Testimonial Phase ends
+* 19 September - Voting Process begins
+* 29 September - Voting Process ends
+* 3 October - Candidates are notified
+* 6 October - Change in Leadership starts and Community notified
+* 13 October - New members introduced at Zeek Week
+* 20 October - Change in Leadership ends, new members in place
 
 ## What happens at each stage of the Election Process? 
 
@@ -120,6 +124,23 @@ The first elections took place in August 2020. The following shows the timeline.
 * **Voting Phase** During this phase members of the current Zeek LT will vote on the candidates. 
 * **Notification** Candidates will be notified via email then the following day the community will be notified. 
 * **Change in Leadership** A two week period to allow for transfer of knowledge, go over procedures and more. During the 2-week transition period the new LT members will vote on a Chairperson. 
+
+### August 2020 Elections 
+
+The first elections took place in August 2020. The following shows the timeline. 
+
+* 12  August 2020 - Nomination Process
+* 23  August - Nomination Process Ends  
+* 24  August - Review Process Begins  
+* 4   September- Review Process Ends  
+* 7   September - Testimonial Phase Begins
+* 18  September - Testimonial Phase Ends  
+* 21  September - Voting Process Begins  
+* 2  October - Voting Process Ends  
+* 5  October -  Candidates are notified  
+* 6  October - Change in Leadership starts and Community Notified  
+* 14  October - New members introduced at Zeek Week  
+* 20  October - Change in Leadership ends - new members in Place
 
 ## Outcome of August 2020 Elections
 
@@ -139,5 +160,3 @@ Individual seats
  * Keith Lehigh 
  * Nick Turley 
  * Seth Hall 
-
-
