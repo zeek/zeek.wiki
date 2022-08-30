@@ -1,6 +1,6 @@
 # Overview
 
-The Telemetry API enables Zeek to collect and export performance data. Telemetry is generally used as an umbrella term for Traces, Metrics, and System Logs (cf., the [OpenTelmetry Project](https://opentelemetry.io/)). Currently, the Telemetry API in Zeek only covers Metrics: lightweight measurements (observations) of run-time events such as open connections or request duration.
+The Telemetry API enables Zeek to collect and export performance data. Telemetry is generally used as an umbrella term for Traces, Metrics, and System Logs (cf., the [OpenTelemetry Project](https://opentelemetry.io/)). Currently, the Telemetry API in Zeek only covers Metrics: lightweight measurements (observations) of run-time events such as open connections or request duration.
 
 # Metrics
 
