@@ -30,7 +30,6 @@ Role-based seats
 
 * Vern Paxson (Founder’s seat) 
 * Robin Sommer (Technical Lead seat) 
-* Amber Graner (Community Lead seat)
 
 Individual seats 
 
