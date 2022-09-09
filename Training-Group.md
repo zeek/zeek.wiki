@@ -4,7 +4,7 @@ The Zeek training subgroup focuses on formulating goals for Zeek-approved traini
 
 This group is open to the community. Help make an impact in the open source project by getting involved in the efforts and decision-making around Zeek training.
 
-We use an "application" form to see what areas of the training group interest you. Please submit your interests here: [https://forms.gle/uQrnGsa4x3YdPxRe6](https://forms.gle/uQrnGsa4x3YdPxRe6)
+We use an "application" form to see what areas of the training group interest you. Please submit your interests [here](https://forms.gle/uQrnGsa4x3YdPxRe6).
 
 To join the conversation:
 
