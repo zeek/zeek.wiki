@@ -124,6 +124,24 @@ The following shows the timetable for the August 2022 elections:
 * **Notification** Candidates will be notified via email then the following day the community will be notified. 
 * **Change in Leadership** A two week period to allow for transfer of knowledge, go over procedures and more. During the 2-week transition period the new LT members will vote on a Chairperson. 
 
+## Outcome of August 2022 Elections
+
+During the August 2022 election, we got less nominations than seats. Thus, a special election for the vacant seat will be held in early 2023. The composition of the leadership team after the August 2022 elections is:
+
+Role-based seats
+
+* Vern Paxson (Founder’s seat) 
+* Christian Kreibich (Technical Lead seat) 
+
+Individual seats 
+
+ * Aashish Sharma 
+ * Fatema Bannat Wala 
+ * Johanna Amann (Chair)
+ * Keith Lehigh 
+ * Robin Sommer 
+ * Vacant 
+
 ### August 2020 Elections 
 
 The first elections took place in August 2020. The following shows the timeline. 
