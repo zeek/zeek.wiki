@@ -1,4 +1,4 @@
-Meeting date: 2022/08/10
+Meeting date: 2022/09/07
 
 ## Zeek Leadership Team Members
 
