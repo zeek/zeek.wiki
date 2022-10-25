@@ -21,7 +21,7 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |CentOS 8            |2021-12-31 |2021-12-31        |Yes                |  |   |GCC 8.3.1        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|CentOS 8 Stream     |2024-05-31 |                  |Yes                |✓ |   |GCC 8.4.1        |
+|CentOS 8 Stream     |2024-05-31 |                  |Yes (*)            |✓ |✓  |GCC 8.4.1        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |CentOS 9 Stream     |TBA        |                  |Yes                |✓ |   |GCC 11.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -89,6 +89,12 @@ CentOS 7
 The default compiler is too old; however Zeek can be compiled using one of the devtoolsets. 
 
 We are currently not able to offer binary packages for Zeek 5.
+
+
+CentOS 8
+--------
+
+CentOS 8 binary package builds are currently broken, pending resolution of https://lists.opensuse.org/archives/list/buildservice@lists.opensuse.org/thread/KYBPPIMZTWMPRMFA3GJBZF5TY5ZTRMKH/
 
 Debian 9.0
 ----------
