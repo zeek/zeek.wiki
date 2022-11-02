@@ -15,9 +15,7 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 | Operating System   | EOL       | Extended Support | Zeek Support      |CI|OBS| Compiler        +
 +====================+===========+==================+===================+==+===+=================+
-|CentOS 6            |2017-05-10 |2020-11-30        |?                  |  |   |?                |
-+--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|CentOS 7            |2020-12-31 |2024-06-30        |Yes (*)            |✓ |   |GCC 7.3.1 (\*)   |
+|CentOS 7            |2020-12-31 |2024-06-30        |Yes (*)            |✓ |✓  |GCC 7.3.1 (\*)   |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |CentOS 8            |2021-12-31 |2021-12-31        |Yes                |  |   |GCC 8.3.1        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -25,15 +23,11 @@ from can be found in `this table <https://en.wikipedia.org/wiki/Xcode#Version_co
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |CentOS 9 Stream     |TBA        |                  |Yes                |✓ |   |GCC 11.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Debian 9            |2020-07-06 |2022-06-30        | (*)               |  |   |GCC 6.3.0        |
-+--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Debian 10           |2022-07    |2024-06           |Yes                |✓ |   |GCC 8.3.0        |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Debian 11           |2024-07    |2026-06           |Yes                |✓ |✓  |GCC 10.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Debian Testing      |N/A        |                  |Yes                |  |✓  |GCC 10.2.1       |
-+--------------------+-----------+------------------+-------------------+--+---+-----------------+
-|Fedora 34           |2022-05-17 |                  |Yes                |  |   |GCC 11.0.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
 |Fedora 35           |2022-12-07 |                  |Yes                |✓ |✓  |GCC 11.2.1       |
 +--------------------+-----------+------------------+-------------------+--+---+-----------------+
@@ -88,33 +82,26 @@ CentOS 7
 
 The default compiler is too old; however Zeek can be compiled using one of the devtoolsets. 
 
-We are currently not able to offer binary packages for Zeek 5.
-
-
 CentOS 8
 --------
 
 CentOS 8 binary package builds are currently broken, pending resolution of https://lists.opensuse.org/archives/list/buildservice@lists.opensuse.org/thread/KYBPPIMZTWMPRMFA3GJBZF5TY5ZTRMKH/
 
-Debian 9.0
+Debian 10
 ----------
 
 The default compiler on Debian 9.0 is too old to compile recent versions of Zeek. Using the clang-11 package, plus downloading a new version of cmake allows compilation of Zeek.
 
-OBS does not provide packages for Debian 9; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers for .deb packages.
-
-Ubuntu 16.04
-------------
-
-The default compiler is too old to build Zeek.  
+OBS does not provide packages for Debian 10; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers/cmake versions for .deb packages.
 
 Debian 18.04
 -------------
 
 The default compiler  too old to compile recent versions of Zeek. Using the clang-10 package, plus downloading a new version of cmake allows compilation of Zeek.
 
+OBS does not provide packages for Debian 10; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers/cmake versions for .deb packages.
+
 SLE & OpenSUSE
 --------------
-
 
 The default compiler is too old to compile recent versions of Zeek. Using the gcc-10 or gcc-11 packages allows compilation of Zeek.
