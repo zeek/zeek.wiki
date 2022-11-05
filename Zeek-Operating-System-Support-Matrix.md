@@ -9,7 +9,7 @@ version is the default compiler installed by the OpenSuse Build service; for
 FreeBSD it is the version shipped with the OS; for macOS it is the current
 version that comes with XCode (note that Apple's custom ``clang`` uses a
 different version scheme than upstream llvm/clang, but the version it's derived
-from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_comparison_table).
+from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_comparison_table)).
 
 | Operating System   | EOL       | Extended Support | Zeek Support               |CI|OBS                 | Compiler                 |
 |--------------------|-----------|------------------|----------------------------|--|--------------------|--------------------------|
