@@ -14,7 +14,6 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 | Operating System   | EOL       | Extended Support | Zeek Support               |CI|OBS                 | Compiler                 |
 |--------------------|-----------|------------------|----------------------------|--|--------------------|--------------------------|
 |CentOS 7            |2020-12-31 |2024-06-30        |Yes [(*)](#centos-7)        |✓ |✓                   |GCC 7.3.1                 |
-|CentOS 8            |2021-12-31 |2021-12-31        |Yes                         |  |                    |GCC 8.3.1                 |
 |CentOS 8 Stream     |2024-05-31 |                  |Yes [(*)](#centos-8)        |✓ |✓                   |GCC 8.4.1                 |
 |CentOS 9 Stream     |TBA        |                  |Yes                         |✓ |                    |GCC 11.2.1                |
 |Debian 10           |2022-07    |2024-06           |Yes                         |✓ | [(*)](#debian-10)  |GCC 8.3.0                 |
