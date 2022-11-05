@@ -11,36 +11,36 @@ version that comes with XCode (note that Apple's custom ``clang`` uses a
 different version scheme than upstream llvm/clang, but the version it's derived
 from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_comparison_table)).
 
-| Operating System   | EOL       | Extended Support | Zeek Support               |CI|OBS                 | Compiler                 |
-|--------------------|-----------|------------------|----------------------------|--|--------------------|--------------------------|
-|CentOS 7            |2020-12-31 |2024-06-30        |Yes [(*)](#centos-7)        |✓ |✓                   |GCC 7.3.1                 |
-|CentOS 8 Stream     |2024-05-31 |                  |Yes [(*)](#centos-8-stream) |✓ |✓                   |GCC 8.4.1                 |
-|CentOS 9 Stream     |TBA        |                  |Yes                         |✓ |                    |GCC 11.2.1                |
-|Debian 10           |2022-07    |2024-06           |Yes                         |✓ | [(*)](#debian-10)  |GCC 8.3.0                 |
-|Debian 11           |2024-07    |2026-06           |Yes                         |✓ |✓                   |GCC 10.2.1                |
-|Debian Testing      |N/A        |                  |Yes                         |  |✓                   |GCC 10.2.1                |
-|Fedora 35           |2022-12-07 |                  |Yes                         |✓ |✓                   |GCC 11.2.1                |
-|Fedora 36           |2024-05-17 |                  |Yes                         |✓ |✓                   |GCC 12.0.1                |
-|SLE 12              |2024-10-31 |2027-10-31        |No                          |  |                    |GCC 4.8.5 (SP5)           |
-|SLE 15              |2028-07-31 |2031-07-31        |Yes [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
-|openSUSE Leap 15.3  |2022-11-30 |                  |Yes [(*)](#sle--opensuse)   |✓ |✓                   |GCC 10.3.0                |
-|openSUSE Leap 15.4  |2023-11-30 |                  |Yes [(*)](#sle--opensuse)   |✓ |✓                   |GCC 11.2.1                |
-|openSUSE Tumbleweed |N/A        |                  |Yes                         |✓ |✓                   |GCC 10.2.1                |
-|Ubuntu 16.04        |2021-04-30 |2024-03-30        |Yes [(*)](#ubuntu-1604)     |  |                    |GCC 5.3.1                 |
-|Ubuntu 18.04        |2023-04-30 |2028-04-30        |Yes [(*)](#ubuntu-1804)     |✓ |                    |GCC 7.3.0                 |
-|Ubuntu 20.04        |2025-04-30 |2030-04-30        |Yes                         |✓ |✓                   |GCC 9.3.0                 |
-|Ubuntu 22.04        |2027-04-30 |                  |Yes                         |✓ |✓                   |GCC 11.2.0                |
-|Ubuntu 22.10        |2023-07-14 |                  |Yes                         |  |                    |GCC 12.2.0                |
-|macOS 10.14         |2021-11-30 |                  |Yes                         |  |                    |AppleClang 11.0.0         |
-|macOS 10.15         |TBA        |                  |Yes                         |  |                    |AppleClang 11.0.3         |
-|macOS 11            |TBA        |                  |Yes                         |✓ |                    |AppleClang 12.0.0         |
-|macOS 12            |TBA        |                  |Yes                         |✓ |                    |AppleClang 13.0.0         |
-|FreeBSD 11.3        |2020-09-30 |                  |Yes                         |  |                    |Clang 8.0.0               |
-|FreeBSD 11.4        |2021-09-30 |                  |Yes                         |  |                    |Clang 10.0.0              |
-|FreeBSD 12.2        |2024-06-30 |                  |Yes                         |✓ |                    |Clang 10.0.1              |
-|FreeBSD 13.0        |2026-01-31 |                  |Yes                         |✓ |                    |Clang 11.0.1              |
-|FreeBSD 13.1        |2026-01-31 |                  |Yes                         |✓ |                    |Clang 13.0.0              |
-|FreeBSD 14.0        |TBA        |                  |Not yet                     |✓ |                    |Clang 14.0.6              |
+| Operating System   | EOL       | Extended Support | Zeek Support             |CI|OBS                 | Compiler                 |
+|--------------------|-----------|------------------|--------------------------|--|--------------------|--------------------------|
+|CentOS 7            |2020-12-31 |2024-06-30        |✓ [(*)](#centos-7)        |✓ |✓                   |GCC 7.3.1                 |
+|CentOS 8 Stream     |2024-05-31 |                  |✓ [(*)](#centos-8-stream) |✓ |✓                   |GCC 8.4.1                 |
+|CentOS 9 Stream     |TBA        |                  |✓                         |✓ |                    |GCC 11.2.1                |
+|Debian 10           |2022-07    |2024-06           |✓                         |✓ | [(*)](#debian-10)  |GCC 8.3.0                 |
+|Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
+|Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
+|Fedora 35           |2022-12-07 |                  |✓                         |✓ |✓                   |GCC 11.2.1                |
+|Fedora 36           |2024-05-17 |                  |✓                         |✓ |✓                   |GCC 12.0.1                |
+|SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
+|SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
+|openSUSE Leap 15.3  |2022-11-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 10.3.0                |
+|openSUSE Leap 15.4  |2023-11-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 11.2.1                |
+|openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 10.2.1                |
+|Ubuntu 16.04        |2021-04-30 |2024-03-30        |✓ [(*)](#ubuntu-1604)     |  |                    |GCC 5.3.1                 |
+|Ubuntu 18.04        |2023-04-30 |2028-04-30        |✓ [(*)](#ubuntu-1804)     |✓ |                    |GCC 7.3.0                 |
+|Ubuntu 20.04        |2025-04-30 |2030-04-30        |✓                         |✓ |✓                   |GCC 9.3.0                 |
+|Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
+|Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |                    |GCC 12.2.0                |
+|macOS 10.14         |2021-11-30 |                  |✓                         |  |                    |AppleClang 11.0.0         |
+|macOS 10.15         |TBA        |                  |✓                         |  |                    |AppleClang 11.0.3         |
+|macOS 11            |TBA        |                  |✓                         |✓ |                    |AppleClang 12.0.0         |
+|macOS 12            |TBA        |                  |✓                         |✓ |                    |AppleClang 13.0.0         |
+|FreeBSD 11.3        |2020-09-30 |                  |✓                         |  |                    |Clang 8.0.0               |
+|FreeBSD 11.4        |2021-09-30 |                  |✓                         |  |                    |Clang 10.0.0              |
+|FreeBSD 12.2        |2024-06-30 |                  |✓                         |✓ |                    |Clang 10.0.1              |
+|FreeBSD 13.0        |2026-01-31 |                  |✓                         |✓ |                    |Clang 11.0.1              |
+|FreeBSD 13.1        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
+|FreeBSD 14.0        |TBA        |                  |(not yet)                 |✓ |                    |Clang 14.0.6              |
 
 Notes
 =====
