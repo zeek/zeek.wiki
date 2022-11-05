@@ -54,7 +54,7 @@ The default compiler is too old; however Zeek can be compiled using one of the d
 CentOS 8
 --------
 
-CentOS 8 binary package builds are currently broken, pending resolution of https://lists.opensuse.org/archives/list/buildservice@lists.opensuse.org/thread/KYBPPIMZTWMPRMFA3GJBZF5TY5ZTRMKH/
+CentOS 8 binary package builds are currently broken, pending resolution of [this problem with OBS/CentOS](https://lists.opensuse.org/archives/list/buildservice@lists.opensuse.org/thread/KYBPPIMZTWMPRMFA3GJBZF5TY5ZTRMKH/).
 
 Debian 10
 ----------
