@@ -214,12 +214,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * If there's a blog post to make, do that from https://zeek.org/wp-admin/
 
-* Send an announcement email to zeek@zeek.org and zeek-announce@zeek.org.
-  Optionally sign the mail if you think it important (usually isn't
-  because the announcement only contains links to HTTPS-hosted release
-  notes along with signed-tarfile)::
-
-    $ gpg --clear-sign -a -u F8CB8019 --openpgp -o <output name>.asc.txt <input file>
+* Make an announcement post on Discourse under the Announcement category, and tag it with
+  the announcement tag. This will also automatically send a notification to the #general 
+  channel in the Zeek Slack server that the post has been made.
 
 * Update the `Binary Packages <https://github.com/zeek/zeek/wiki/Binary-Package-Maintenance>`_
 
