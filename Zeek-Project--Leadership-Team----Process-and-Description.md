@@ -29,7 +29,7 @@ The Founder’s seat is held by Vern Paxson and is exempted from the voting proc
 Role-based seats
 
 * Vern Paxson (Founder’s seat) 
-* Robin Sommer (Technical Lead seat) 
+* Christian Kreibich (Technical Lead seat) 
 
 Individual seats 
 
@@ -37,8 +37,7 @@ Individual seats
  * Fatema Bannat Wala 
  * Johanna Amann (Chair)
  * Keith Lehigh 
- * Nick Turley 
- * Seth Hall 
+ * Robin Sommer 
 
 ## How does the LT resist single company dominance? 
 
