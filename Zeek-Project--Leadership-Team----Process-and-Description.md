@@ -130,7 +130,8 @@ During the August 2022 election, we got less nominations than seats. Thus, a spe
 Role-based seats
 
 * Vern Paxson (Founder’s seat) 
-* Christian Kreibich (Technical Lead seat) 
+* Christian Kreibich (Technical Lead seat)
+* Kelley Misata (Community Lead seat)
 
 Individual seats 
 
