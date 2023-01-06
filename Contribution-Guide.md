@@ -24,7 +24,7 @@ When we merge your contribution, we’ll credit you by name in the CHANGES file.
 
 ## Contributions to our Documentation
 
-If you'd like to make a contribution to the documentation on [docs.zeek.org](https://docs.zeek.org), please submit pull requests to the [zeek-docs](https://github.com/zeek/zeek-docs) and take a look at our [Documentation Style and Conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions).
+If you'd like to make a contribution to the documentation on [docs.zeek.org](https://docs.zeek.org), please submit pull requests to the [zeek-docs](https://github.com/zeek/zeek-docs) repository and take a look at our [Documentation Style and Conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions).
 
 For smaller, single-file contributions you can complete the process entirely in the Github UI, as follows:
 
