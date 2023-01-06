@@ -22,7 +22,7 @@ This [blog post](https://www.annashipman.co.uk/jfdi/good-pull-requests.html) has
 
 When we merge your contribution, we’ll credit you by name in the CHANGES file. Let us know if you have any particular wishes or constraints in that regard.
 
-## Contributions to our Documemntation
+## Contributions to our Documentation
 
 If you'd like to make a contribution to the documentation on [docs.zeek.org](https://docs.zeek.org), please submit pull requests to the [zeek-docs](https://github.com/zeek/zeek-docs) and take a look at our [Documentation Style and Conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions).
 
