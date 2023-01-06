@@ -22,6 +22,25 @@ This [blog post](https://www.annashipman.co.uk/jfdi/good-pull-requests.html) has
 
 When we merge your contribution, we’ll credit you by name in the CHANGES file. Let us know if you have any particular wishes or constraints in that regard.
 
+## Contributions to our Documemntation
+
+If you'd like to make a contribution to the documentation on [docs.zeek.org](https://docs.zeek.org), please submit pull requests to the [zeek-docs](https://github.com/zeek/zeek-docs) and take a look at our [Documentation Style and Conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions).
+
+For smaller, single-file contributions you can complete the process entirely in the Github UI, as follows:
+
+- Locate the file to edit. There's a one-to-one correspondence between URL paths on docs.zeek.org and files in the zeek-docs repo. For example, the sources of https://docs.zeek.org/en/master/install.html reside in https://github.com/zeek/zeek-docs/blob/master/install.rst.
+- Enter edit mode for this file: clicking the pencil icon in the top right or hit the `e` key.
+
+  ![Screenshot_20230106_132534](https://user-images.githubusercontent.com/493785/211102885-19994581-027d-4e2d-89da-6b5db4dfd88e.png)
+
+- Make your desired changes.
+- Submit your change as a PR. At the bottom of the page, create a new branch for your contribution as suggested by Github and click "Propose changes":
+
+  ![Screenshot_20230106_131924](https://user-images.githubusercontent.com/493785/211102503-175a3731-e8ff-4938-947e-2bc113bbca09.png)
+
+- In the next screen, you can inspect a diff of your changes. Make sure there aren't any unintended editing artifacts, and submit the PR.
+- At this point, our CI setup will verify that the documentation builds successfully and a member of our development team will pick up the PR. Thank you!
+
 ## Code Guidelines
 
 Generally, try to adapt to the existing code structure as much as possible in terms of style & idioms. The [Zeek Wiki](https://github.com/zeek/zeek/wiki) provides a collection of corresponding guidelines for contributors, including a [style guide](https://github.com/zeek/zeek/wiki/Coding-Style-and-Conventions).
