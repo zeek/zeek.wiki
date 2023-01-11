@@ -19,7 +19,6 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian 10           |2022-07    |2024-06           |✓                         |✓ | [(*)](#debian-10)  |GCC 8.3.0                 |
 |Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
-|Fedora 35           |2022-12-07 |                  |✓                         |✓ |✓                   |GCC 11.2.1                |
 |Fedora 36           |2023-05-17 |                  |✓                         |✓ |✓                   |GCC 12.0.1                |
 |Fedora 37           |2023-12-14 |                  |✓                         |✓ |                    |GCC 12.2.1                |
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
