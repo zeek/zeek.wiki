@@ -99,7 +99,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   * If you're creating an X.Y.0 release (an initial *Feature* or *LTS* release,
     but not a patch/bugfix release):
 
-    * Create the ``release/X.Y`` branch off of ``master``
+    * Create and push a ``release/X.Y`` branch off of ``master``.
 
     * Create a supplementary ``-dev`` tag in ``master`` so that ``update-changes`` knows to use a
       pre-release versioning scheme for all subsequent commits to ``master``.
