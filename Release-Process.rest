@@ -101,18 +101,17 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
     * Create and push a ``release/X.Y`` branch off of ``master``.
 
-    * Create a supplementary ``-dev`` tag in ``master`` so that ``update-changes`` knows to use a
-      pre-release versioning scheme for all subsequent commits to ``master``.
-      For example, after the 3.0.0 release,
-      make/push a simple commit that reserves a spot in ``NEWS`` for future
-      3.1.0 *Feature* release changes, update ``VERSION`` manually to
-      ``3.1.0-dev``, and then tag that commit like::
+    * Switch back to master and create a commit that does the following:
+
+      * Add a new section to NEWS for the next release.
+      * Update VERSION to create a ``-dev`` placeholder for the start of the next version.
+      * Update the ``testing/btest/scripts/site/local-compat.test`` to match the new version.
+
+    * Add a tag to that commit to point to the ``-dev`` version. For exampled, after the
+      3.0.0 release, create a tag for ``3.1.0-dev``::
 
         $ git tag -a v3.1.0-dev -m "Start of 3.1.0 development"
         $ git push --tags
-
-      Also update the ``testing/btest/scripts/site/local-compat.test`` file to match the new
-      version number so the test continues to pass.
 
     * The same procedure could technically also be done for patch releases, but it's
       not generally worth the trouble and additional tag-clutter: for patch releases,
