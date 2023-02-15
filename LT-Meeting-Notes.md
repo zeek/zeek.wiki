@@ -53,3 +53,6 @@ The minutes for the Zeek Leadership Team meetings are published in this wiki. Th
 * [2022-12-07 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2022%E2%80%9012%E2%80%9007)
 * [2022-12-14 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2022%E2%80%9012%E2%80%9014)
 * [2023-01-11 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9001%E2%80%9011)
+* [2023-01-18 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9001%E2%80%9018)
+* [2023-01-25 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9001%E2%80%9025)
+* [2023-02-01 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9002%E2%80%9001)
