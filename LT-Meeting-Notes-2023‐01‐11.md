@@ -15,7 +15,7 @@ Meeting date: 2023/01/11
 
 ### Guests
 
-* Richard Bejtlich (Corelight)
+* **Richard Bejtlich (Corelight)**
 
 ## Minutes
 
