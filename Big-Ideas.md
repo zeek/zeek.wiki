@@ -2,6 +2,8 @@ This document is a list of various ideas collected over many years by the Zeek t
 
 NOTE: This shouldn’t be considered an implementation roadmap, but a collection of such ideas to track over time.
 
+See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
+
 - Infrastructure & Resources
   - Retire the machine behind old.zeek.org
   - Package website redesign (Tim)
