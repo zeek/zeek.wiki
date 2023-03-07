@@ -1,0 +1,180 @@
+This document is a list of various ideas collected over many years by the Zeek team for features, changes, research, and other tasks. Sometimes, ideas from this list end up as new issues and/or pull requests on Github. We do our best to link to those where possible. Completed tasks are listed separately, below.
+
+NOTE: This shouldn’t be considered an implementation roadmap, but a collection of such ideas to track over time.
+
+- Infrastructure & Resources
+  - Retire the machine behind old.zeek.org
+  - Package website redesign (Tim)
+  - Website revamp — minimize to resolve:
+    - Lots of outdated information
+    - 170+ broken links
+    - Blogging in limbo between Discourse and Wordpress
+- Documentation
+  - Complete push to cover packet capture more comprehensively
+  - Write in-depth plugin concepts guide
+- Code Base
+  - Subsystems
+    - Clusterized PCAP ingestion (Jan)
+    - [Plugin SDK](https://github.com/zeek/zeek/issues/266)
+    - Cluster Controller (Christian)
+      - https://blog.zeek.org/2019/03/beyond-brocontrol-new-process.html
+      - https://github.com/zeek/zeek/discussions/582
+    - [Replace regex engine](https://github.com/zeek/zeek/issues/426) (on hold due to lack of options)
+    - [Customizable session semantics](https://github.com/zeek/zeek/issues/284)
+    - Broker
+      - [Multi-hop routing](https://github.com/zeek/zeek/issues/290) (Dominik)
+      - New serialization format (Dominik)
+      - [Persistent in-network state](https://github.com/zeek/zeek/issues/291)
+      - Hook up Broker’s internal logging to proper Zeek log
+    - [Spicy & HILTI](https://github.com/zeek/spicy) (Robin/Benjamin)
+      - New analyzers (ongoing)
+      - Replace existing analyzers (Benjamin/Johanna)
+      - Speed up compilation (Benjamin)
+      - [Move plugin over into Zeek proper](https://github.com/zeek/spicy-plugin/issues/183) (Robin)
+    - Containerized packages
+      - [EuroZeek Presentation](https://indico.cern.ch/event/762505/contributions/3375194/attachments/1832182/3000792/EuroZeek_2019.pdf)
+      - Libraries of potential interest
+        - [Cap’n Proto](https://capnproto.org/)
+        - [Libdart](https://github.com/target/libdart)
+        - LAVA’s [tbl](https://github.com/LiveAsynchronousVisualizedArchitecture/lava/blob/master/Libraries.md#tblhpp) (low-level data structure)
+        - [Shm_container](https://github.com/mikewei/shm_container)
+        - [concurrent_queue](https://github.com/cameron314/concurrentqueue)
+    - [Zeek Agent v2](https://github.com/zeek/zeek-agent-v2) (Robin)
+    - Provide native HTTP request functionality (replace current ActiveHTTP — but see JavaScript ideas below)
+    - [Change time and interval to store nanosecond resolution](https://github.com/zeek/zeek/issues/1643)
+  - Code quality and maintenance
+    - Security audit
+    - Code Modernization
+      - Add structured binding support to List and Dictionary
+      - Use std::string_view to standardize how we handle strings ([#708](https://github.com/zeek/zeek/issues/708))
+      - [Fix Reporter so that it can take std::string directly as arguments instead of needing to call c_str() first (using libfmt)](https://github.com/zeek/zeek/issues/872) (Tim)
+      - CMake overhaul (Dominik)
+  - Analyzers
+    - Multipath TCP (recognize at least)
+    - SCTCP
+    - Better VLAN visibility
+  - Scripting language
+    - [async statement](https://github.com/zeek/zeek/issues/292), or more generally: coroutines?
+    - [Event dependencies](https://github.com/zeek/zeek/issues/269)
+    - String extraction
+    - Review & overhaul handling of text vs binary data  (includes UTF-8 work from [#596](https://github.com/zeek/zeek/issues/596))
+    - String interpolation
+    - Overhaul name spacing
+    - [LSP server](https://github.com/bbannier/zeek-language-server) (Benjamin)
+    - New types
+      - nullable/optional
+      - result/error
+    - Provide functionality to operate on JSON data
+      - JSON reader
+    - [Script formatter](https://github.com/zeek/zeekscript) (Christian)
+    - Script linter (need a place to collect ideas for this)
+    - Disable event handlers (or groups of event handler) on a per connection basis
+      - If there's no handler anymore, stop processing connection
+  - Scripts, Frameworks, Packages
+    - Package curation for commonly desired infrastructure
+      - List recommended packages prominently, e.g. for data export options
+      - Also curate most-wanted packages/plugins
+    - General direction
+      - Focus core scripts on infrastructure
+      - Push analysis & detection into packages
+      - [Move policy scripts into packages](https://github.com/zeek/zeek/issues/414) 
+    - Logging
+      - Zeek log schemas as a release-level deliverable:
+        - standardize a JSON-level rendering of what Zeek logs look like
+        - Produce such as log schema with each release, to allow tracking changes in one place and via tooling
+        - Possibly expand tooling to capture how packages adapt this log schema by adding columns, logs, etc.
+      - Delayed logging, with a generalized notion of additional log annotations
+      - Universal log format alterations (based on a predicate, say — anything that contains a conn_id changes in a particular way).
+        - Could relate to delayed logging, as a generalized “log alteration framework”
+    - New frameworks
+      - [High-level cluster state sharing framework](https://github.com/zeek/zeek/discussions/2833)
+      - Persistence / data sharing framework
+        - SQLite-backed datastores are the only out-of-the-box persistence option in Zeek right now, and are not designed to address any and all use cases
+        - Could initially explore alternatives via dedicated packages and low-level BiFs, to shape into a framework at a later stage
+        - Contenders: generic SQL backend, Redis, memcached
+      - Authentication framework
+        - Track host/IP/user mapping
+        - LDAP/AD integration
+      - Alerting framework (Replace notice framework with something more generic than interfaces to Slack etc.)
+      - Asset database framework (aggregate information from different sources: network, zeek-agent, Suricata)
+    - Port Sumstats to new Broker ALM functionality [ALM is on hold]
+    - Higher-level logs: create narratives that can be understood without detailed protocol knowledge
+    - Provide extended reflection capabilities
+      - TODO: need specific use cases
+    - Zeek profiles: create packages that configure Zeek for.a specific use-case, e.g.
+      - Minimum log volume
+      - Comprehensive logging, record whatever you can
+    - Configuration wizard
+      - Select basic profile, tune common options
+  - Performance
+    - Script compiler (Vern)
+      - ZAM
+      - C++
+    - CPU & memory profiling (Tim)
+      - Scripts
+      - Interpreter
+      - Event engine
+      - Redundancy of file analysis
+    - [Timer buckets](https://github.com/zeek/zeek/tree/topic/timw/timermgr_buckets) (Tim)
+  - Build system & deployment
+    - New install/RPM structure (after supervisor)
+    - "Easy install": One-click package installation
+  - JavaScript
+    - Include ZeekJS as an external builtin plugin that is activated when libnode-dev is installed. Starting with Ubuntu 22.10 and Debian Bookworm, this package is an apt-get install away. Fedora has one since much longer
+    - Basic motivation: Open access to a vast and active ecosystem of third-party libraries and tools. Possibly attract JavaScript developers. "Lets not build a replacement for ActiveHTTP".
+
+## Past efforts
+
+Kept largely for reference since we often need to recall the decision-making around past work, so this is mostly useful for items that link to past discussions, tickets, etc.
+
+- Infrastructure & Resources
+  - Move docs to RTD (Jon)
+  - Move code to GitHub (Jon)
+  - Move JIRA tickets to GitHub (Jon)
+  - Website redesign (Amber)
+  - Testlab setup for performance benchmarking (Tim)
+  - Move mailing lists to Discourse (Johanna)
+- Documentation
+  - New User Manual (Richard)
+- Code Base
+  - Install headers (Jon)
+  - [Bro-to-Zeek rename](https://github.com/zeek/zeek/projects/2)
+  - README redesign and modernization (Zeke)
+  - Subsystems
+  - [DPDify transport-layer](https://github.com/zeek/zeek/issues/248) (Jan, Tim)
+  - Support for non-IP protocols (Tim)
+  - [New I/O loop](https://github.com/zeek/zeek/issues/264) (Tim)
+  - Broker
+    - Port cluster framework & BroControl (Jon) 
+    - New/real network protocol (Dominik)
+    - Windows support (Dominik)
+    - [Synchronize data stores with script tables](https://docs.zeek.org/en/current/frameworks/broker.html#broker-backed-zeek-tables-for-data-synchronization-and-persistence) (Johanna)
+    - Add Websocket API for clients to easily subscribe/publish (Dominik)
+  - [Spicy & HILTI](https://github.com/zeek/spicy) (Robin/Benjamin)
+    - 1.0 release 
+    - [Error recovery et al](https://github.com/zeek/spicy/wiki/Proposal:-Error-recovery,-partial-connections,-and-format-detection) (Benjamin)
+  - Code quality and maintenance
+    - Define & implement coding conventions (Tim)
+    - [Remove 2.x legacy functionality](https://github.com/zeek/zeek/issues/243) (Johanna)
+    - Unit testing using doctest 
+    - Code Modernization
+      - Convert internal containers types to C++ templates
+        - Add proper iterator support
+        - Remove loop_over_list/loop_over_queue methods
+      - Extend iterator support to support more std algorithms like std::sort
+      - Add support for standard for loops to Dict to allow looping over std::pair for the keys and values
+      - [Convert the manual ref counting to use IntrusivePtr<>](https://github.com/zeek/zeek/issues/893) (Jon)
+  - Analyzers
+    - QUIC (Jon)
+    - MQTT (Seth)
+  - Scripting language
+    - [Paraglob](https://github.com/zeek/zeek/issues/268) (Zeke)
+  - Scripts, Frameworks, Packages
+    - Logging
+      - [UTF8 logging](https://github.com/zeek/zeek/pull/451) (Tim)
+      - [Better log predicate management](https://github.com/zeek/zeek/issues/364)
+    - Configuration framework (Johanna)
+      - Port existing options
+      - Integrate with BroControl/Broker
+    - Telemetry on Zeek's operation (Arne/Dominik)
+    - Community ID (Christian)
