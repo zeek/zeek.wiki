@@ -121,6 +121,7 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
   - Build system & deployment
     - New install/RPM structure (after supervisor)
     - "Easy install": One-click package installation
+    - Rewrite Cirrus config to use Starlark build system
   - JavaScript
     - Include ZeekJS as an external builtin plugin that is activated when libnode-dev is installed. Starting with Ubuntu 22.10 and Debian Bookworm, this package is an apt-get install away. Fedora has one since much longer
     - Basic motivation: Open access to a vast and active ecosystem of third-party libraries and tools. Possibly attract JavaScript developers. "Lets not build a replacement for ActiveHTTP".
