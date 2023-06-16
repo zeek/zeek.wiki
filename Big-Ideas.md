@@ -32,7 +32,6 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
       - New analyzers (ongoing)
       - Replace existing analyzers (Benjamin/Johanna)
       - Speed up compilation (Benjamin)
-      - [Move plugin over into Zeek proper](https://github.com/zeek/spicy-plugin/issues/183) (Robin)
     - Containerized packages
       - [EuroZeek Presentation](https://indico.cern.ch/event/762505/contributions/3375194/attachments/1832182/3000792/EuroZeek_2019.pdf)
       - Libraries of potential interest
@@ -156,6 +155,7 @@ Kept largely for reference since we often need to recall the decision-making aro
   - [Spicy & HILTI](https://github.com/zeek/spicy) (Robin/Benjamin)
     - 1.0 release 
     - [Error recovery et al](https://github.com/zeek/spicy/wiki/Proposal:-Error-recovery,-partial-connections,-and-format-detection) (Benjamin)
+    - [Move plugin over into Zeek proper](https://github.com/zeek/spicy-plugin/issues/183) (Robin)
   - Code quality and maintenance
     - Define & implement coding conventions (Tim)
     - [Remove 2.x legacy functionality](https://github.com/zeek/zeek/issues/243) (Johanna)
