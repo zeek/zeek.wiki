@@ -89,15 +89,11 @@ The parts of this document describing the current composition of the LT, as well
  
 ## Election Process 
 
-### Next Election cycle
-
-The second Zeek Leadership team elections are scheduled to take place around August 2022. 
-
 ### August 2022 Elections Timeline
 
-Half of the seats are up for re-election in the August 2022 Election this year. The seats up for re-election are currently held by Johanna Amann, Seth Hall, and Nick Turley. The remaining seats will be up for re-election in August 2023. These seats are currently held by Aashish Sharma, Fatema Bannat Wala, Keith Lehigh.
+Half of the seats were up for re-election in the August 2022 Election. The seats up for re-election were held by Johanna Amann, Seth Hall, and Nick Turley. The remaining seats will be up for re-election in August 2023. These seats are currently held by Aashish Sharma, Fatema Bannat Wala, and Keith Lehigh.
 
-The role-based seats are not part of the election process. These are held by Vern Paxson (Founder's seat), and Robin Sommer (Technical Lead seat). The Community Lead seat (non-voting) is currently vacant.
+The role-based seats are not part of the election process. These were held by Vern Paxson (Founder's seat) and Robin Sommer (Technical Lead seat). The Community Lead seat (non-voting) is currently vacant.
 
 The following shows the timetable for the August 2022 elections:
 
