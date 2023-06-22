@@ -16,18 +16,6 @@ _(See [blog post](https://zeek.org/2021/04/21/announcing-the-zeek-testing-subgro
 
 Email: [testing@zeek.org](mailto:testing@zeek.org)
 
-## Meetings
-
-TBA
-
-## Tasks
-
-TBA
-
-## Repository 
-
-TBA
-
 ## More information
 
 - [Announcing The Zeek Testing Subgroup](https://zeek.org/2021/04/21/announcing-the-zeek-testing-subgroup/)
