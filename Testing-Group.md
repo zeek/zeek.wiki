@@ -14,8 +14,6 @@ _(See [blog post](https://zeek.org/2021/04/21/announcing-the-zeek-testing-subgro
 
 ** Application for Participation - [https://forms.gle/5L6v6oUYu2U6j3fv9 ](https://forms.gle/5L6v6oUYu2U6j3fv9 ) 
 
-Slack Channel: #testing - To join the Zeek Slack Workspace click [here.](http://bit.ly/ZeekOrgSlackInvite)
-
 Email: [testing@zeek.org](mailto:testing@zeek.org)
 
 ## Meetings
