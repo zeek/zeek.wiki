@@ -15,7 +15,7 @@ Meeting date: 2023/04/19
 
 ## Guests
 
-* **Richard Bejtlich (Corelight)*
+* **Richard Bejtlich (Corelight)**
 
 ## Minutes
 
