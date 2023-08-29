@@ -29,7 +29,8 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Ubuntu 18.04        |2023-04-30 |2028-04-30        |✓ [(*)](#ubuntu-1804)     |✓ |                    |GCC 7.3.0                 |
 |Ubuntu 20.04        |2025-04-30 |2030-04-30        |✓                         |✓ |✓                   |GCC 9.3.0                 |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
-|Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |✓                   |GCC 12.2.0                |
+|Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |                    |GCC 12.2.0                |
+|Ubuntu 23.04        |2024-01-30 |                  |✓                         |  |✓                   |GCC 12.2.0                |
 |macOS 10.14         |2021-11-30 |                  |✓                         |  |                    |AppleClang 11.0.0         |
 |macOS 10.15         |TBA        |                  |✓                         |  |                    |AppleClang 11.0.3         |
 |macOS 11            |TBA        |                  |✓                         |✓ |                    |AppleClang 12.0.0         |
