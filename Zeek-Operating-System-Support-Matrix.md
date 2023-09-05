@@ -24,6 +24,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
 |SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
 |openSUSE Leap 15.4  |2023-11-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 11.2.1                |
+|openSUSE Leap 15.5  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 10.2.1                |
 |Ubuntu 16.04        |2021-04-30 |2024-03-30        |✓ [(*)](#ubuntu-1604)     |  |                    |GCC 5.3.1                 |
 |Ubuntu 18.04        |2023-04-30 |2028-04-30        |✓ [(*)](#ubuntu-1804)     |✓ |                    |GCC 7.3.0                 |
@@ -48,7 +49,7 @@ Notes
 CentOS 7
 --------
 
-The default compiler is too old; however Zeek can be compiled using one of the devtoolsets. 
+The default compiler is too old; however Zeek can be compiled using one of the devtoolsets. The default version of python is similarly too old; for our binary packages we use the `rh-python38` package. It might be necessary to source `/opt/rh/rh-python38/enable` before using the python scripts shipped with Zeek.
 
 CentOS 8 Stream
 ---------------
@@ -77,4 +78,4 @@ OBS does not provide packages for Ubuntu 18.04; due to the setup of OBS it is cu
 SLE & OpenSUSE
 --------------
 
-The default compiler is too old to compile recent versions of Zeek. Using the gcc-10 or gcc-11 packages allows compilation of Zeek.
+The default compiler is too old to compile recent versions of Zeek. Using the gcc-10 or gcc-11 packages allows compilation of Zeek. Similarly the default python installation is too old for recent versions of Zeek. Using the python39 packages works.
