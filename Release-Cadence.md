@@ -39,3 +39,8 @@ In short:
 - `x.y.z` with `z` > 0 are maintenance updates 
 - `x.y.z-rcN` is the `N`-th release candidate for `x.y.z`
 - `x.y.z-dev.NNN` are unstable, non-release versions with no support
+
+# Git tagging
+
+The following diagram illustrates how versioning is reflected in `git` tags in the toplevel repository.
+![Versioning Scheme](VersionScheme.png)
