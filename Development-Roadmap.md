@@ -12,6 +12,6 @@ A few notes about our project maintenance:
 - The project boards _do not_ cover every single issue or PR merged for a given release; it would clutter the boards too much to do so. We aim to cover all planned work, plus any work that gets called out in our `NEWS` file, i.e., the release notes.
 - We often don't include external contributions for which we haven't yet received a PR. So depending on what people are working on externally, there may be more going into a release than you can immediately see through the project. 
 
-The boards serve as an indicator of what the team is going to work on in the near-to-mid future. That said, please keep in mind that nothing's cast in stone here; we may add more to a release as a development cycle progresses, or bump items to later versions if priorities change.
+The boards therefore serve as an incomplete indicator of what the team is going to work on in the near-to-mid future. That said, please keep in mind that nothing's cast in stone here; we may add more to a release as a development cycle progresses, or bump items to later versions if priorities change.
 
 If you are working on a contribution, please make sure to read our [Contribution Guide](https://github.com/zeek/zeek/wiki/Contribution-Guide).
