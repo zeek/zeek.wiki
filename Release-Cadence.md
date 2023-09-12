@@ -31,7 +31,6 @@ We call out deprecated functionality in a dedicated section in the release notes
 Please note that we cannot promise 100% backwards compatibility between LTS versions as sometimes there’s just no good deprecation path without blocking development for an extended period. We will seek community input on the Zeek user mailing list in cases where we need to choose.
 
 # Versioning Summary
-
 In short:
 - `x.0.0` are stables releases with one year of support
 - `x.y.0` with `y` > 0 are feature releases with about 4 months of support
@@ -41,6 +40,6 @@ In short:
 - `x.y.z-dev.NNN` are unstable, non-release versions with no support
 
 # Git tagging
-
 The following diagram illustrates how versioning is reflected in `git` tags in the toplevel repository.
+
 ![Versioning Scheme](VersionScheme.png)
