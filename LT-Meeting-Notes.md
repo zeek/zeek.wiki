@@ -1,4 +1,6 @@
-The minutes for the Zeek Leadership Team meetings are published in this wiki. This is the current list of past and planned meetings, including links to the minutes:
+The minutes for the Zeek Leadership Team meetings were published in this wiki until ~August 2023. Meetings starting with the September 2023 meeting will only be published in our discourse forum at https://community.zeek.org/c/lt-meeting-notes/
+
+This is the list of past meetings, including links to the minutes:
 
 * [2020-10-21 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2020%E2%80%9010%E2%80%9021)
 * [2020-11-04 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2020%E2%80%9011%E2%80%9004)
@@ -70,3 +72,4 @@ The minutes for the Zeek Leadership Team meetings are published in this wiki. Th
 * 2023-07-13: No meeting
 * [2023-07-27 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9007%E2%80%9027)
 * [2023-08-10 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9008%E2%80%9010)
+* [2023-08-24 Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes-2023%E2%80%9008%E2%80%9024)
