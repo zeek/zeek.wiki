@@ -75,6 +75,8 @@ The default compiler is too old to compile recent versions of Zeek. Using the cl
 
 OBS does not provide packages for Ubuntu 18.04; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers/cmake versions for .deb packages.
 
+Note that with neither CI coverage nor OBS support, our support for this version is best-effort.
+
 SLE & OpenSUSE
 --------------
 
