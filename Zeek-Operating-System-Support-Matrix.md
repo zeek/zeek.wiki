@@ -27,7 +27,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |openSUSE Leap 15.5  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 10.2.1                |
 |Ubuntu 16.04        |2021-04-30 |2024-03-30        |✓ [(*)](#ubuntu-1604)     |  |                    |GCC 5.3.1                 |
-|Ubuntu 18.04        |2023-04-30 |2028-04-30        |✓ [(*)](#ubuntu-1804)     |✓ |                    |GCC 7.3.0                 |
+|Ubuntu 18.04        |2023-04-30 |2028-04-30        |✓ [(*)](#ubuntu-1804)     |  |                    |GCC 7.3.0                 |
 |Ubuntu 20.04        |2025-04-30 |2030-04-30        |✓                         |✓ |✓                   |GCC 9.3.0                 |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
 |Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |                    |GCC 12.2.0                |
