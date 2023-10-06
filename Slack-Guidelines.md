@@ -2,20 +2,20 @@ Slack serves as the main communication platform for the Zeek community outside o
 
 Chat is searchable and public. Do not make comments that you would not say on a video recording or in another public space. Please be courteous to others.
 
-* [Code of Conduct](https://github.com/zeek/zeek/wiki/slack-guidelines#code-of-conduct)
-* [Admins](https://github.com/zeek/zeek/wiki/slack-guidelines#admins)
-* [General Communication Guidelines](https://github.com/zeek/zeek/wiki/slack-guidelines#general-communication-guidelines)
-  * [Workspace Channel History](https://github.com/zeek/zeek/wiki/slack-guidelines#workspace-channel-history)
-  * [Specific Channel Rules](https://github.com/zeek/zeek/wiki/slack-guidelines#specific-channel-rules)
-  * [Escalating and/or Reporting a Problem](https://github.com/zeek/zeek/wiki/slack-guidelines#escalating-andor-reporting-a-problem)
-* [Requesting a Channel](https://github.com/zeek/zeek/wiki/slack-guidelines#requesting-a-channel)
-  * [Delegating Channel Ownership](https://github.com/zeek/zeek/wiki/slack-guidelines#delegating-channel-ownership)
-* [Moderation](https://github.com/zeek/zeek/wiki/slack-guidelines#moderation)
-  * [Admin Expectations and Guidelines](https://github.com/zeek/zeek/wiki/slack-guidelines#admin-expectations-and-guidelines)
-  * [Sending Messages to the Channel](https://github.com/zeek/zeek/wiki/slack-guidelines#sending-messages-to-the-channel)
-  * [Processing Slack Requests](https://github.com/zeek/zeek/wiki/slack-guidelines#processing-slack-requests)
-    * [Processing Channel Requests](https://github.com/zeek/zeek/wiki/slack-guidelines#processing-channel-requests)
-  * [Inactivating Accounts](https://github.com/zeek/zeek/wiki/slack-guidelines#inactivating-accounts)
+* [Code of Conduct](#code-of-conduct)
+* [Admins](#admins)
+* [General Communication Guidelines](#general-communication-guidelines)
+  * [Workspace Channel History](#workspace-channel-history)
+  * [Specific Channel Rules](#specific-channel-rules)
+  * [Escalating and/or Reporting a Problem](#escalating-andor-reporting-a-problem)
+* [Requesting a Channel](#requesting-a-channel)
+  * [Delegating Channel Ownership](#delegating-channel-ownership)
+* [Moderation](#moderation)
+  * [Admin Expectations and Guidelines](#admin-expectations-and-guidelines)
+  * [Sending Messages to the Channel](#sending-messages-to-the-channel)
+  * [Processing Slack Requests](#processing-slack-requests)
+    * [Processing Channel Requests](#processing-channel-requests)
+  * [Inactivating Accounts](#inactivating-accounts)
 
 ## Code of Conduct
 Zeek adheres to the [Zeek Code of Conduct](https://github.com/zeek/zeek/wiki/Code-of-Conduct) throughout the project, and includes all communication mediums.
