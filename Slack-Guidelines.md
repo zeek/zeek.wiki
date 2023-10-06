@@ -21,16 +21,8 @@ Chat is searchable and public. Do not make comments that you would not say on a 
 Zeek adheres to the [Zeek Code of Conduct](https://github.com/zeek/zeek/wiki/Code-of-Conduct) throughout the project, and includes all communication mediums.
 
 ## Admins
-The current admins are:
 
-* Amber Graner
-* Keith Lehigh
-* Robin Sommer
-* Johanna Amann
-
-They can collectively be reached by messaging @zeek-admins. If you have an administrative issue or question, either DM (direct message) that group, or reach out to any of the admin individually if you prefer.
-
-Slack Admins will have listed that they are a Slack admin in their Slack profile, along with their specific timezone.
+The Slack admins can collectively be reached by messaging @zeek-admins. If you have an administrative issue or question, please DM (direct message) that group.
 
 ## General Communication Guidelines
 
