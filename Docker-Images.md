@@ -35,8 +35,3 @@ We use two repositories on the Docker Hub to publish images:
 Our Docker images run a recent Debian distro and provide a default installation of the Zeek distribution into `/usr/local/zeek`, including `zkg` and the remaining Zeek toolchain. The `/usr/local/zeek/bin` folder is in `PATH`. The image has no custom entrypoint and doesn't automatically run Zeek. To keep the image sizes relatively small, our images also do not ship with a development environment by default. 
 
 For more specific Zeek applications, please derive from our images and customize as needed.
-
-# Pointers
-
-- Our [Dockerfile](https://github.com/zeek/zeek/blob/master/docker/Dockerfile)
-- Our image-building [Github workflow](https://github.com/zeek/zeek/blob/master/.github/workflows/docker.yml)
