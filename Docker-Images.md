@@ -1,15 +1,15 @@
 We use two repositories on the Docker Hub to publish images:
 
-- https://hub.docker.com/r/zeekurity/zeek contains images for our releases. The latest feature release is tagged `latest`, and our latest LTS release is tagged `lts`. To run these, use the following:
+- https://hub.docker.com/r/zeek/zeek contains images for our releases. The latest feature release is tagged `latest`, and our latest LTS release is tagged `lts`. To run these, use the following:
 
   ```
-  $ docker run -it zeekurity/zeek
+  $ docker run -it zeek/zeek
   root@f1f6c4687063:/# zeek --version
   zeek version 4.1.1
   ```
 
   ```
-  $ docker run -it zeekurity/zeek:lts
+  $ docker run -it zeek/zeek:lts
   root@736799d46016:/# zeek --version
   zeek version 4.0.4
   ```
@@ -17,15 +17,15 @@ We use two repositories on the Docker Hub to publish images:
   You can also run specific versions:
 
   ```
-  $ docker run -it zeekurity/zeek:4.1.1
+  $ docker run -it zeek/zeek:4.1.1
   root@f5d11e37055d:/# zeek --version
   zeek version 4.1.1
   ```
 
-- https://hub.docker.com/r/zeekurity/zeek-dev contains an image for our master development branch. It updates every time we merge into it.
+- https://hub.docker.com/r/zeek/zeek-dev contains an image for our master development branch. It updates every time we merge into it.
 
   ```
-  $ docker run -it zeekurity/zeek-dev
+  $ docker run -it zeek/zeek-dev
   root@840742a29e59:/# zeek --version
   zeek version 4.2.0-dev.333
   ```
