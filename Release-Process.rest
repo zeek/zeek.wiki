@@ -94,6 +94,10 @@ be closer to only a couple hours, especially for simple patch releases (good luc
     # Also update the submodule in 'zeek' if needed
     $ git add -u doc && git commit -m 'Update doc submodule [nomail] [skip ci]' && git push
 
+* If there are pull requests to be merged from the zeek-security repo, first merge them
+  into the appropriate branch (master/release) in that repo and then cherry-pick
+  the merge commits from there into the main repo.
+
 * Finalize the Zeek repo
 
   * If you're creating an X.Y.0 release (an initial *Feature* or *LTS* release,
