@@ -14,6 +14,7 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
 - Documentation
   - Complete push to cover packet capture more comprehensively
   - Write in-depth plugin concepts guide
+  - Explain the full set of environment variables and what they do -- `zeek --help` is partial and arguably not the right place
 - Code Base
   - Subsystems
     - Clusterized PCAP ingestion (Jan)
