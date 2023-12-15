@@ -6,7 +6,7 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
 
 - Infrastructure & Resources
   - Retire the machine behind old.zeek.org
-  - Package website redesign (Tim)
+  - New [Package website](https://github.com/zeek/package-website) (Tim)
   - Website revamp — minimize to resolve:
     - Lots of outdated information
     - 170+ broken links
