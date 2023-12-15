@@ -18,7 +18,7 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
   - Subsystems
     - Clusterized PCAP ingestion (Jan)
     - [Plugin SDK](https://github.com/zeek/zeek/issues/266)
-    - Cluster Controller (Christian)
+    - Management Framework (Christian)
       - https://blog.zeek.org/2019/03/beyond-brocontrol-new-process.html
       - https://github.com/zeek/zeek/discussions/582
     - [Replace regex engine](https://github.com/zeek/zeek/issues/426) (on hold due to lack of options)
@@ -44,6 +44,7 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
     - Provide native HTTP request functionality (replace current ActiveHTTP — but see JavaScript ideas below)
     - [Change time and interval to store nanosecond resolution](https://github.com/zeek/zeek/issues/1643)
   - Code quality and maintenance
+    - Migrate zeek-archiver into zeek-aux and consider dropping stale zeek-aux content
     - Security audit
     - Code Modernization
       - Add structured binding support to List and Dictionary
