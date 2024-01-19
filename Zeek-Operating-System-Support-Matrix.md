@@ -21,7 +21,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian 12           |TBD        |                  |✓                         |✓ |✓                   |GCC 12.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
 |Fedora 38           |2024-05-14 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
-|Fedora 39           |2024-11-12 |                  |✓                         |✓ |                    |GCC 13.2.1                |
+|Fedora 39           |2024-11-12 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
 |SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
 |openSUSE Leap 15.4  |2023-11-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 11.2.1                |
