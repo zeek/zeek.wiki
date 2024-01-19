@@ -15,12 +15,13 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |--------------------|-----------|------------------|--------------------------|--|--------------------|--------------------------|
 |CentOS 7            |2020-12-31 |2024-06-30        |✓ [(*)](#centos-7)        |✓ |✓                   |GCC 7.3.1                 |
 |CentOS 8 Stream     |2024-05-31 |                  |✓ [(*)](#centos-8-stream) |✓ |✓                   |GCC 8.4.1                 |
-|CentOS 9 Stream     |TBA        |                  |✓                         |✓ |                    |GCC 11.2.1                |
+|CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.2.1                |
 |Debian 10           |2022-07    |2024-06           |✓                         |✓ | [(*)](#debian-10)  |GCC 8.3.0                 |
 |Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
+|Debian 12           |TBD        |                  |✓                         |✓ |✓                   |GCC 12.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
-|Fedora 36           |2023-05-17 |                  |✓                         |✓ |✓                   |GCC 12.0.1                |
-|Fedora 37           |2023-12-14 |                  |✓                         |✓ |✓                   |GCC 12.2.1                |
+|Fedora 38           |2024-05-14 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
+|Fedora 39           |2024-11-12 |                  |✓                         |✓ |                    |GCC 13.2.1                |
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
 |SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
 |openSUSE Leap 15.4  |2023-11-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 11.2.1                |
@@ -31,17 +32,14 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Ubuntu 20.04        |2025-04-30 |2030-04-30        |✓                         |✓ |✓                   |GCC 9.3.0                 |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
 |Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |                    |GCC 12.2.0                |
-|Ubuntu 23.04        |2024-01-30 |                  |✓                         |✓ |✓                   |GCC 12.2.0                |
+|Ubuntu 23.10        |2024-07-30 |                  |✓                         |✓ |                    |GCC 13.2.0                |
 |macOS 10.14         |2021-11-30 |                  |✓                         |  |                    |AppleClang 11.0.0         |
 |macOS 10.15         |TBA        |                  |✓                         |  |                    |AppleClang 11.0.3         |
-|macOS 11            |TBA        |                  |✓                         |✓ |                    |AppleClang 12.0.0         |
+|macOS 11            |TBA        |                  |✓                         |  |                    |AppleClang 12.0.0         |
 |macOS 12            |TBA        |                  |✓                         |✓ |                    |AppleClang 13.0.0         |
-|FreeBSD 11.3        |2020-09-30 |                  |✓                         |  |                    |Clang 8.0.0               |
-|FreeBSD 11.4        |2021-09-30 |                  |✓                         |  |                    |Clang 10.0.0              |
-|FreeBSD 12.2        |2024-06-30 |                  |✓                         |✓ |                    |Clang 10.0.1              |
-|FreeBSD 13.0        |2026-01-31 |                  |✓                         |✓ |                    |Clang 11.0.1              |
-|FreeBSD 13.1        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
-|FreeBSD 14.0        |TBA        |                  |(not yet)                 |✓ |                    |Clang 14.0.6              |
+|macOS 13            |TBA        |                  |✓                         |✓ |                    |AppleClang 14.0.0         |
+|FreeBSD 13.2        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
+|FreeBSD 14.0        |2028-11-30 |                  |✓                         |✓ |                    |Clang 16.0.6              |
 
 Notes
 =====
