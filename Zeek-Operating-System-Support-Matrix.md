@@ -18,7 +18,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.2.1                |
 |Debian 10           |2022-07    |2024-06           |✓                         |✓ | [(*)](#debian-10)  |GCC 8.3.0                 |
 |Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
-|Debian 12           |TBD        |                  |✓                         |✓ |✓                   |GCC 12.2.0                |
+|Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
 |Fedora 38           |2024-05-14 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
 |Fedora 39           |2024-11-12 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
