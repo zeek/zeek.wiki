@@ -33,9 +33,9 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
 |Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |                    |GCC 12.2.0                |
 |Ubuntu 23.10        |2024-07-30 |                  |✓                         |✓ |                    |GCC 13.2.0                |
-|macOS 11            |TBA        |                  |✓                         |  |                    |AppleClang 12.0.0         |
 |macOS 12            |TBA        |                  |✓                         |✓ |                    |AppleClang 13.0.0         |
 |macOS 13            |TBA        |                  |✓                         |✓ |                    |AppleClang 14.0.0         |
+|macOS 14            |TBA        |                  |✓                         |✓ |                    |AppleClang 15.0.0         |
 |FreeBSD 13.2        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
 |FreeBSD 14.0        |2028-11-30 |                  |✓                         |✓ |                    |Clang 16.0.6              |
 
