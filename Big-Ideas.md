@@ -17,6 +17,8 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
   - Explain the full set of environment variables and what they do -- `zeek --help` is partial and arguably not the right place
 - Code Base
   - Subsystems
+    - Logger-less clusters, in settings where export already naturally talks many-to-one and loggers are unnatural bottlenecks
+    - Reconfigurable flow tuples (https://github.com/zeek/zeek/issues/284)
     - Clusterized PCAP ingestion (Jan)
     - [Plugin SDK](https://github.com/zeek/zeek/issues/266)
     - Management Framework (Christian)
