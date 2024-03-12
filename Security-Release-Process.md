@@ -90,7 +90,7 @@ The ZST may decide on a custom timeline, or a different process, on a case-by-ca
 
 ## Zeek Security Team
 
-The Zeek Security Team consists of a small, trusted group of people who have volunteered to help triage and fix Zeek security issues. The team can be collectively reached at [security@zeek.org](mailto:security@zeek.org). Make sure to use [our GPG key](https://zeek.org/security-reporting/) for any discussion of security issues.
+The Zeek Security Team consists of a small, trusted group of people who have volunteered to help triage and fix Zeek security issues. The team can be collectively reached at [security@zeek.org](mailto:security@zeek.org).
 
 The Zeek Security Team automatically includes all the Merge Masters as well as the Chair of the Leadership Team. Additional Team Members may be selected to join as well. Any change in membership must be approved by 2/3 of the current group, as well as by 2/3 of the Merge Masters.
 
