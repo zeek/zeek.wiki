@@ -36,9 +36,10 @@ simultaneously with the other zeek packages.
 
 For a list of supported operating systems, see [the support matrix](https://github.com/zeek/zeek/wiki/Zeek-Operating-System-Support-Matrix).
 
-**Note:** we no longer support the older abstract package naming of ``zeek``
-and ``zeek-lts`` that automatically referred to the latest feature and LTS
-releases. Explicit selection of release lines is safer for most users.
+**Note:** we no longer support the older abstract package naming of
+``zeek-lts`` that automatically referred to the latest LTS
+release. Explicit selection of LTS release lines is safer for most users.
+``zeek`` continues to refer to the latest feature release.
 
 **Note:** ``/opt/zeek/bin`` is not automatically added to ``$PATH``.
   You either have to run Zeek using the full path to the binaries or add
