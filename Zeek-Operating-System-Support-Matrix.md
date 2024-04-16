@@ -24,9 +24,10 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Fedora 39           |2024-11-12 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
 |SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
-|openSUSE Leap 15.4  |2023-11-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 11.2.1                |
+|openSUSE Leap 15.4  |2023-11-30 |                  |✓ [(*)](#sle--opensuse)   |  |                    |GCC 11.2.1                |
 |openSUSE Leap 15.5  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
-|openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 10.2.1                |
+|openSUSE Leap 15.6  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
+|openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
 |Ubuntu 20.04        |2025-04-30 |2030-04-30        |✓                         |✓ |✓                   |GCC 9.3.0                 |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
 |Ubuntu 22.10        |2023-07-14 |                  |✓                         |  |                    |GCC 12.2.0                |
