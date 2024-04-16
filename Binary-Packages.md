@@ -34,7 +34,7 @@ The package names for our nightly builds are ``zeek-nightly``, ``zeek-nightly-co
 etc. Nightly packages are installed to ``/opt/zeek-nightly`` and can be installed
 simultaneously with the other zeek packages.
 
-For a list of supported operating systems, see `the support matrix <https://github.com/zeek/zeek/wiki/Zeek-Operating-System-Support-Matrix>`_.
+For a list of supported operating systems, see [the support matrix](https://github.com/zeek/zeek/wiki/Zeek-Operating-System-Support-Matrix>).
 
 **Note:** we no longer support the older abstract package naming of ``zeek``
 and ``zeek-lts`` that automatically referred to the latest feature and LTS
