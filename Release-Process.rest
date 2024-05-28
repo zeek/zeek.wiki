@@ -107,6 +107,14 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
 * Finalize the Zeek repo
 
+  * If you're creating an X.0.0 release (an initial *LTS* release), update all of the
+    submodules to their current master branches. You can use the 
+    ``auxil/zeek-aux/devel-tools/git-move-submodules`` script to do this in an automated
+    way. Be cautious as it will update *all* submodules to their master branches
+    including ones that we don't control directly. It won't commit the changes right
+    away but give you a list of commands to push the commits, so be sure to inspect the
+    output before running them.
+
   * If you're creating an X.Y.0 release (an initial *Feature* or *LTS* release,
     but not a patch/bugfix release):
 
