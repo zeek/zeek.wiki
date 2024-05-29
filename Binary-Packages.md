@@ -111,6 +111,14 @@ zypper refresh
 zypper install [zeek, zeek-6.0, or zeek-nightly]
 ```
 
+### OpenSUSE Leap 15.6
+
+```bash
+zypper addrepo https://download.opensuse.org/repositories/security:zeek/15.6/security:zeek.repo
+zypper refresh
+zypper install [zeek, zeek-6.0, or zeek-nightly]
+```
+
 ### Raspbian 11 (armhf only - for arm64, please use Debian packages)
 
 ```bash
