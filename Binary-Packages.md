@@ -128,6 +128,15 @@ sudo apt update
 sudo apt install [zeek, zeek-6.0, or zeek-nightly]
 ```
 
+### Raspbian 12 (armhf only - for arm64, please use Debian packages)
+
+```bash
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/Raspbian_12/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/Raspbian_12/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+sudo apt update
+sudo apt install [zeek, zeek-6.0, or zeek-nightly]
+```
+
 ### Ubuntu 23.10
 
 ```bash
