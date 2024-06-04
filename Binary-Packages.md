@@ -81,6 +81,13 @@ sudo apt update
 sudo apt install [zeek, zeek-6.0, or zeek-nightly]
 ```
 
+### Fedora 40
+
+```bash
+dnf config-manager --add-repo https://download.opensuse.org/repositories/security:zeek/Fedora_40/security:zeek.repo
+dnf install [zeek, zeek-6.0, or zeek-nightly]
+```
+
 ### Fedora 39
 
 ```bash
@@ -133,6 +140,15 @@ sudo apt install [zeek, zeek-6.0, or zeek-nightly]
 ```bash
 echo 'deb http://download.opensuse.org/repositories/security:/zeek/Raspbian_12/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
 curl -fsSL https://download.opensuse.org/repositories/security:zeek/Raspbian_12/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+sudo apt update
+sudo apt install [zeek, zeek-6.0, or zeek-nightly]
+```
+
+### Ubuntu 24.04
+
+```bash
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_24.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_24.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
 sudo apt update
 sudo apt install [zeek, zeek-6.0, or zeek-nightly]
 ```
