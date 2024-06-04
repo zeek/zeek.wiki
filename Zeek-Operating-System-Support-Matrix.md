@@ -59,20 +59,6 @@ Debian 10
 
 OBS does not provide packages for Debian 10; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers/cmake versions for .deb packages.
 
-Ubuntu 16.04
-------------
-
-The default compiler is too old to compile recent versions of Zeek. Using the clang-10 package, plus downloading a new version of cmake allows compilation of Zeek. Note that with neither CI coverage nor OBS support, our support for this version is best-effort.
-
-Ubuntu 18.04
-------------
-
-The default compiler is too old to compile recent versions of Zeek. Using the clang-10 package, plus downloading a new version of cmake allows compilation of Zeek.
-
-OBS does not provide packages for Ubuntu 18.04; due to the setup of OBS it is currently not possible for us to install distribution-specific compilers/cmake versions for .deb packages.
-
-Note that with neither CI coverage nor OBS support, our support for this version is best-effort.
-
 SLE & OpenSUSE
 --------------
 
