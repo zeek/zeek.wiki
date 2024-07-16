@@ -38,7 +38,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   have recently been updated. To update ``mozilla-ca-list.zeek``, download the most recent
   release of NSS from https://ftp.mozilla.org/pub/security/nss/releases/,
   extract ``certdata.txt``, and run ``auxil/zeek-aux/devel-tools/gen-mozilla-ca-list.rb``
-  on it. Please also update the NSS version number in the resulting file.
+  on it. Update the "Generated from:" line in the generated file with the version of NSS that was used.
   To update ``ct-list.zeek``, run ``auxil/zeek-aux/devel-tools/gen-ct-list.pl``.
 
 * Finalize and make releases for all git submodules before their parent git
