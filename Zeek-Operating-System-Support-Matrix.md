@@ -36,7 +36,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |macOS 12            |TBA        |                  |✓                         |✓ |                    |AppleClang 13.0.0         |
 |macOS 13            |TBA        |                  |✓                         |✓ |                    |AppleClang 14.0.0         |
 |macOS 14            |TBA        |                  |✓                         |✓ |                    |AppleClang 15.0.0         |
-|FreeBSD 13.2        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
+|FreeBSD 13.3        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
 |FreeBSD 14.0        |2028-11-30 |                  |✓                         |✓ |                    |Clang 16.0.6              |
 
 Notes
