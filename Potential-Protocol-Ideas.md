@@ -11,3 +11,10 @@ This is a non-exhaustive list of protocols that the team things would make good 
 - [SCTP](https://datatracker.ietf.org/doc/html/rfc9260)
 - [IGMP](https://datatracker.ietf.org/doc/html/rfc3376)
 - Various IPSec transport protocols (ESP, etc)
+
+### Kubeshark Protocols
+
+- [AMQP](https://www.rabbitmq.com/amqp-0-9-1-reference)
+- [Apache Kafka](https://kafka.apache.org/protocol)
+- [Redis](https://redis.io/docs/latest/develop/reference/protocol-spec/)
+- [GraphQL over HTTP 1/2](https://graphql.org/learn/serving-over-http/)
