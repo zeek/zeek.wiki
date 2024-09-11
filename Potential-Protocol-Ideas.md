@@ -8,5 +8,6 @@ This is a non-exhaustive list of protocols that the team things would make good 
 
 ### IP Transports
 
-- [SCTP](https://www.juniper.net/documentation/us/en/software/junos/gtp-sctp/topics/topic-map/security-gprs-sctp.html)
+- [SCTP](https://datatracker.ietf.org/doc/html/rfc9260)
+- [IGMP](https://datatracker.ietf.org/doc/html/rfc3376)
 - Various IPSec transport protocols (ESP, etc)
