@@ -12,7 +12,7 @@ This is a non-exhaustive list of protocols that the team things would make good 
 - [IGMP](https://datatracker.ietf.org/doc/html/rfc3376)
 - Various IPSec transport protocols (ESP, etc)
 
-### Kubeshark Protocols
+### Supported by Kubeshark
 
 - [AMQP](https://www.rabbitmq.com/amqp-0-9-1-reference)
 - [Apache Kafka](https://kafka.apache.org/protocol)
