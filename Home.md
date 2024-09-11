@@ -59,6 +59,7 @@ On-going Work
 * [Zeek Supervisor Client Design](http://github.com/zeek/zeek/wiki/Zeek-Supervisor-Client)
 * [Zeek Supervisor Log Handling Design](http://github.com/zeek/zeek/wiki/Zeek-Supervisor-Log-Handling)
 * [Big Ideas](https://github.com/zeek/zeek/wiki/Big-Ideas)
+* [Potential Protocol Implementations](https://github.com/zeek/zeek/wiki/Protocol-Ideas)
 
 Archived Content
 ================
