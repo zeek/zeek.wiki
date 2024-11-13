@@ -20,6 +20,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
 |Fedora 39           |2024-11-12 |                  |✓                         |✓ |✓                   |GCC 13.2.1                |
 |Fedora 40           |2025-15-14 |                  |✓                         |✓ |✓                   |GCC 14.0.1                |
+|Fedora 41           |2025-11-19 |                  |✓                         |  |✓                   |GCC 14.2.1                |
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
 |SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
 |openSUSE Leap 15.5  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
@@ -27,8 +28,8 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 13.3.1                |
 |Ubuntu 20.04        |2025-04-30 |2030-04-30        |✓                         |✓ |✓                   |GCC 9.3.0                 |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
-|Ubuntu 23.10        |2024-07-30 |                  |✓                         |✓ |✓                   |GCC 13.2.0                |
 |Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.2.0 (+Clang 18.1.3)|
+|Ubuntu 24.10        |2025-07-30 |                  |✓                         |  |✓                   |GCC 14.2.0                |
 |macOS 13            |TBA        |                  |✓                         |✓ |                    |AppleClang 14.0.0         |
 |macOS 14            |TBA        |                  |✓                         |✓ |                    |AppleClang 15.0.0         |
 |FreeBSD 13.3        |2026-01-31 |                  |✓                         |✓ |                    |Clang 13.0.0              |
