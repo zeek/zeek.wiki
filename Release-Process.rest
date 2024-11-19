@@ -201,9 +201,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   to whatever the latest patch release is, while the later points to whatever
   the latest patch release of the long-term supported version is.
 
-  Now activate the new versions on Read the Docs: https://readthedocs.org/projects/zeek-docs/versions/
+  Now activate the new versions on Read the Docs: https://app.readthedocs.org/projects/zeek-docs/
 
-  You can monitor the build succeeds here: https://readthedocs.org/projects/zeek-docs/builds/
+  You can monitor the build succeeds here: https://app.readthedocs.org/projects/zeek-docs/builds/
 
   Once the builds complete, refresh https://docs.zeek.org and check the version indicators
   display as they're supposed to.
