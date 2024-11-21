@@ -155,15 +155,6 @@ sudo apt update
 sudo apt install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
 ```
 
-### Ubuntu 23.10
-
-```bash
-echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_23.10/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
-curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_23.10/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
-sudo apt update
-sudo apt install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
-```
-
 ### Ubuntu 22.04
 
 ```bash
