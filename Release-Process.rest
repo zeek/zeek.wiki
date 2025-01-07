@@ -27,6 +27,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   changes in submodules.  Also, if ``site/local.zeek`` has changed, point out how to
   adapt a previous one accordingly.
 
+  For feature releases (X.Y.0) make sure to call out contributors, using "@"-tagging
+  on their Github handles so Github links them in its rendering of release notes.
+
   For patch releases, you can typically copy directly from the information tracked
   in https://github.com/zeek/zeek/issues/724 and use it as the release notes in ``NEWS``.
 
