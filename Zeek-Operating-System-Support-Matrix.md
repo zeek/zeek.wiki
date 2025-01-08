@@ -38,12 +38,13 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 Notes
 =====
 
-CentOS 8 Stream
----------------
+Red Hat based systems
+--------------------
 
-CentOS 8 Stream binary package builds are currently broken, pending resolution of a repository structure problem with OBS/CentOS, see mailing list threads
-[here](https://lists.opensuse.org/archives/list/buildservice@lists.opensuse.org/thread/KYBPPIMZTWMPRMFA3GJBZF5TY5ZTRMKH/) and
-[here](https://lists.opensuse.org/archives/list/buildservice@lists.opensuse.org/thread/A2T7CATUGIDFCO7JFTNKWFTFBPTY3I7Z/). 
+Due to the build system we use to create binary packages (OBS), we can currently not provide binary packages for most RedHat based or derived distributions.
+Fedora is the only such distribution for which we can currently provide binaries.
+
+Source builds should continue to work on Red Hat derived distributions; please see the above matrix for the automated CI tests that we perform.
 
 SLE & OpenSUSE
 --------------
