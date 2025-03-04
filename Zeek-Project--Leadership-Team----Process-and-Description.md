@@ -26,18 +26,7 @@ The Founder’s seat is held by Vern Paxson and is exempted from the voting proc
 
 ## Composition of Current LT 
 
-Role-based seats
-
-* Vern Paxson (Founder’s seat) 
-* Christian Kreibich (Technical Lead seat) 
-
-Individual seats 
-
- * Aashish Sharma 
- * Fatema Bannat Wala 
- * Johanna Amann (Chair)
- * Keith Lehigh 
- * Robin Sommer 
+See [here](https://zeek.org/leadership-team/).
 
 ## How does the LT resist single company dominance? 
 
