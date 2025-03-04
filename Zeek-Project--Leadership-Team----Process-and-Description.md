@@ -7,7 +7,7 @@ Currently, the Zeek LT operates as an organizational board, technical governance
 * Fiduciary responsibility 
   * Oversight and approval of any one-time or recurring expenses paid by Zeek funds. 
 * Technical governance oversight 
-  * Approval of addition/removal of merge masters. 
+  * Approval of addition/removal of [merge masters](https://github.com/zeek/zeek/wiki/Technical-Projects-&-Roles#how-do-i-become-a-merge-master). 
 * Outreach/Events 
   * Coordination of outreach activities and regular events, such as conferences or workshops, whether they are virtual, in-person, or a hybrid. 
 * Communications 
