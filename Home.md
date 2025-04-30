@@ -35,6 +35,11 @@ Script/Plugin/Package Authors
 
 * [How-To Work Across Many Zeek Versions](https://github.com/zeek/zeek/wiki/Working-Across-Many-Zeek-Versions)
 
+Zeek Internals
+--------------
+
+* [ZAM Internals](https://github.com/zeek/zeek/wiki/ZAM-Optimization:-Internals)
+
 Contributors
 ------------
 
