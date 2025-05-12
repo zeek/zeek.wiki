@@ -18,8 +18,8 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
 |Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
-|Fedora 40           |2025-15-14 |                  |✓                         |✓ |✓                   |GCC 14.0.1                |
-|Fedora 41           |2025-11-19 |                  |✓                         |  |✓                   |GCC 14.2.1                |
+|Fedora 41           |2025-11-19 |                  |✓                         |✓ |✓                   |GCC 14.2.1                |
+|Fedora 42           |2026-05-15 |                  |✓                         |✓ |✓                   |GCC 15.1.1                |
 |SLE 12              |2024-10-31 |2027-10-31        |                          |  |                    |GCC 4.8.5 (SP5)           |
 |SLE 15              |2028-07-31 |2031-07-31        |✓ [(*)](#sle--opensuse)   |  |                    |GCC 10.3.0 (SP3)          |
 |openSUSE Leap 15.5  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
