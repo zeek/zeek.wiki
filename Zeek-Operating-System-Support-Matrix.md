@@ -13,7 +13,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 
 | Operating System   | EOL       | Extended Support | Zeek Support             |CI|OBS                 | Compiler                 |
 |--------------------|-----------|------------------|--------------------------|--|--------------------|--------------------------|
-|Alpine              |N/A        |                  |✓                         |✓ |                    |GCC 13.2.1                |
+|Alpine              |N/A        |                  |✓                         |✓ |                    |GCC 14.2.1                |
 |CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.2.1                |
 |Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
 |Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
