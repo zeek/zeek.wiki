@@ -13,7 +13,6 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 
 | Operating System   | EOL       | Extended Support | Zeek Support             |CI|OBS                 | Compiler                 |
 |--------------------|-----------|------------------|--------------------------|--|--------------------|--------------------------|
-|Alpine              |N/A        |                  |✓                         |✓ |                    |GCC 14.2.1                |
 |CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.2.1                |
 |Debian 11           |2024-07    |2026-06           |✓                         |✓ |✓                   |GCC 10.2.1                |
 |Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
@@ -34,8 +33,13 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 Notes
 =====
 
+Alpine
+------
+
+We run Alpine with musl libc in our CI and ensure it passes our regular testsuites. We're not currently including it among our supported platforms because we're not testing it as broadly as its use of musl warrants. We currently don't provide packages for Alpine.
+
 Red Hat based systems
---------------------
+---------------------
 
 Due to the build system we use to create binary packages (OBS), we can currently not provide binary packages for most RedHat based or derived distributions.
 Fedora is the only such distribution for which we can currently provide binaries.
