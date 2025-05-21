@@ -1,10 +1,6 @@
-We track our development roadmap through projects of the [Github Zeek organization](https://github.com/orgs/zeek):
+We track our development roadmap in [Github projects](https://github.com/orgs/zeek/projects) for each of our feature releases.
 
-- [Zeek 6.1](https://github.com/orgs/zeek/projects/13)
-- [Zeek 6.2](https://github.com/orgs/zeek/projects/16)
-- [Zeek 7.0](https://github.com/orgs/zeek/projects/17)
-
-Notes about our project maintenance:
+A few notes about our project maintenance:
 - The development team gets together at around the beginning of each release cycle to plan and review feature work for the upcoming releases. 
 - We maintain organization-level projects to accommodate Zeek's complex repository structure. This allows us to view work going on in the various projects (Zeek itself, Spicy, the package manager, etc) in one place.
 - This also means we cannot rely on Github's milestones, which only apply to individual repositories, to track everything going into a given Zeek release. Instead, we create a new project for each upcoming Zeek release.
