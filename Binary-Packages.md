@@ -81,6 +81,20 @@ sudo apt update
 sudo apt install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
 ```
 
+### Fedora Rawhide
+
+```bash
+dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_Rawhide/security:zeek.repo
+dnf install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
+```
+
+### Fedora 42
+
+```bash
+dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_42/security:zeek.repo
+dnf install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
+```
+
 ### Fedora 41
 
 ```bash
@@ -88,12 +102,6 @@ dnf config-manager addrepo --from-repofile=https://download.opensuse.org/reposit
 dnf install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
 ```
 
-### Fedora 40
-
-```bash
-dnf config-manager --add-repo https://download.opensuse.org/repositories/security:zeek/Fedora_40/security:zeek.repo
-dnf install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
-```
 
 ### OpenSUSE Tumbleweed
 
