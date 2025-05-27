@@ -111,14 +111,6 @@ zypper refresh
 zypper install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
 ```
 
-### OpenSUSE Leap 15.5
-
-```bash
-zypper addrepo https://download.opensuse.org/repositories/security:zeek/15.5/security:zeek.repo
-zypper refresh
-zypper install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
-```
-
 ### OpenSUSE Leap 15.6
 
 ```bash
@@ -141,6 +133,15 @@ sudo apt install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
 ```bash
 echo 'deb http://download.opensuse.org/repositories/security:/zeek/Raspbian_12/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
 curl -fsSL https://download.opensuse.org/repositories/security:zeek/Raspbian_12/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+sudo apt update
+sudo apt install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
+```
+
+### Ubuntu 25.04
+
+```bash
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_25.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_25.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
 sudo apt update
 sudo apt install [zeek, zeek-6.0, zeek-7.0, or zeek-nightly]
 ```
