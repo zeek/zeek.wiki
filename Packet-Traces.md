@@ -1,5 +1,3 @@
-# Packet Traces
-
 When experimenting with Zeek it is often very useful to work offline from trace files (PCAPs). Unfortunately (though not surprisingly) there aren't many public traces of significant volume. This page collects some, but please keep in mind that there's no such thing as "typical" network traffic.
 
 * [chrissanders/packets repo](https://github.com/chrissanders/packets)
