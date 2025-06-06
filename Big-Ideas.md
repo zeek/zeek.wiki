@@ -65,14 +65,14 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
     - Review & overhaul handling of text vs binary data  (includes UTF-8 work from [#596](https://github.com/zeek/zeek/issues/596))
     - String interpolation
     - Overhaul name spacing
-    - [LSP server](https://github.com/bbannier/zeek-language-server) (Benjamin)
+    - ~[LSP server](https://github.com/bbannier/zeek-language-server) (Benjamin)~
     - New types
       - nullable/optional
       - result/error
     - Provide functionality to operate on JSON data
       - JSON reader
-    - [Script formatter](https://github.com/zeek/zeekscript) (Christian)
-    - Script linter (need a place to collect ideas for this)
+    - ~[Script formatter](https://github.com/zeek/zeekscript) (Christian)~
+    - ~Script linter (need a place to collect ideas for this)~ EDIT: https://github.com/bbannier/zeek-lint has a prototype for this, see https://github.com/bbannier/spicy-lint for concrete examples of Spicy lint checks
     - Disable event handlers (or groups of event handler) on a per connection basis
       - If there's no handler anymore, stop processing connection
   - Scripts, Frameworks, Packages
