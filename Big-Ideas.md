@@ -53,7 +53,7 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
       - Add structured binding support to List and Dictionary
       - Use std::string_view to standardize how we handle strings ([#708](https://github.com/zeek/zeek/issues/708))
       - [Fix Reporter so that it can take std::string directly as arguments instead of needing to call c_str() first (using libfmt)](https://github.com/zeek/zeek/issues/872) (Tim)
-      - CMake overhaul (Dominik)
+      - ~CMake overhaul (Dominik)~
   - Analyzers
     - Multipath TCP (recognize at least)
     - SCTCP
@@ -69,8 +69,8 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
     - New types
       - nullable/optional
       - result/error
-    - Provide functionality to operate on JSON data
-      - JSON reader
+    - ~Provide functionality to operate on JSON data~
+      - ~JSON reader~
     - ~[Script formatter](https://github.com/zeek/zeekscript) (Christian)~
     - ~Script linter (need a place to collect ideas for this)~ EDIT: https://github.com/bbannier/zeek-lint has a prototype for this, see https://github.com/bbannier/spicy-lint for concrete examples of Spicy lint checks
     - Disable event handlers (or groups of event handler) on a per connection basis
@@ -88,18 +88,18 @@ See the discussion at https://github.com/zeek/zeek/discussions/2850 for more.
         - standardize a JSON-level rendering of what Zeek logs look like
         - Produce such as log schema with each release, to allow tracking changes in one place and via tooling
         - Possibly expand tooling to capture how packages adapt this log schema by adding columns, logs, etc.
-      - Delayed logging, with a generalized notion of additional log annotations
+      - ~Delayed logging, with a generalized notion of additional log annotations~
       - Universal log format alterations (based on a predicate, say — anything that contains a conn_id changes in a particular way).
         - Could relate to delayed logging, as a generalized “log alteration framework”
     - New frameworks
       - [High-level cluster state sharing framework](https://github.com/zeek/zeek/discussions/2833)
-      - Persistence / data sharing framework
-        - SQLite-backed datastores are the only out-of-the-box persistence option in Zeek right now, and are not designed to address any and all use cases
-        - Could initially explore alternatives via dedicated packages and low-level BiFs, to shape into a framework at a later stage
-        - Contenders: generic SQL backend, Redis, memcached
+      - ~Persistence / data sharing framework~
+        - ~SQLite-backed datastores are the only out-of-the-box persistence option in Zeek right now, and are not designed to address any and all use cases~
+        - ~Could initially explore alternatives via dedicated packages and low-level BiFs, to shape into a framework at a later stage~
+        - ~Contenders: generic SQL backend, Redis, memcached~
       - Authentication framework
         - Track host/IP/user mapping
-        - LDAP/AD integration
+        - ~LDAP~/AD integration
       - Alerting framework (Replace notice framework with something more generic than interfaces to Slack etc.)
       - Asset database framework (aggregate information from different sources: network, zeek-agent, Suricata)
     - Port Sumstats to new Broker ALM functionality [ALM is on hold]
