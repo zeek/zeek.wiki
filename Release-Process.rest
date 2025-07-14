@@ -17,6 +17,27 @@ If this is your first time making a release, you might expect this to take at le
 a full day to get everything organized and pushed out, but with familiarity it can
 be closer to only a couple hours, especially for simple patch releases (good luck!).
 
+* For a patch release (X.Y.Z), use the following process to cherry-pick patches
+  into the release branch. https://github.com/zeek/zeek/issues/724 contains a list
+  of patches that should be included for the next versions. Open the GitHub link
+  for each PR, then open the link to the merge commit and copy the commit hash.
+  On the release branch, run the following::
+
+    $ git cherry-pick -m 1 -x <commit hash>
+      - This will likely result in merge conflicts with CHANGES and VERSION
+    $ git reset CHANGES VERSION && git restore CHANGES VERSION
+      - At this point, fix the remainder of the merge conflicts (btest baselines, etc)
+    $ git cherry-pick --continue
+    $ update-changes
+      - Delete the changes block that was added automatically and copy/paste
+        the entry from the merge commit if one exists. Make sure to keep the
+        "cherry-picked from" line at the end, and copy/paste it if the merge commit
+        contained multiple commits.
+    $ git push
+
+  Note if you're cherry-picking multiple commits, you can wait to push all of them
+  at once, but you should still run `update-changes` for each one individually.
+
 * For a patch release (X.Y.Z), verify that the ``release/X.Y`` branch passes
   CI: it runs automatically on every commit to the branch, just make sure
   there's no failures in the latest commit you intend to release.
