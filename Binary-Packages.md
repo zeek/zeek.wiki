@@ -20,7 +20,7 @@ the individual packages are:
 * ``zeek-<ver>-devel`` (or ``zeek-<ver>-core-dev`` for .deb-based systems) contains header and other development files necessary to compile plugins.
 * ``zeek-<ver>-spicy-devel`` (or ``zeek-<ver>-spicy-dev`` for .deb-based systems) contains Spicy header and development files.
 * ``libbroker-<ver>-devel`` (or ``libbroker-<ver>-dev`` for .deb-based systems) contains Broker header and development files.
-* ``zeek-<ver>-btest`` is installed starting with the 4.0 release - and contains the system that is used to drive unit tests and may be necessary to test plugins.
+* ``zeek-<ver>-btest`` contains the system that is used to drive unit tests and may be necessary to test plugins.
 * ``zeek-<ver>-zkg`` contains the Zeek package manager.
 * ``zeek-<ver>-client`` contains the Management framework's command-line client.
 
