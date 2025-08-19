@@ -24,7 +24,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 13.3.1                |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
 |Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.2.0 (+Clang 18.1.3)|
-|Ubuntu 24.10        |2025-07-30 |                  |✓                         |✓ |✓                   |GCC 14.2.0                |
+|Ubuntu 25.04        |2026-01-31 |                  |✓                         |✓ |✓                   |GCC 14.2.0                |
 |macOS 14            |TBA        |                  |✓                         |✓ |                    |AppleClang 15.0.0         |
 |macOS 15            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
 |FreeBSD 13.4        |2026-01-31 |                  |✓                         |✓ |                    |Clang 18.1.6              |
