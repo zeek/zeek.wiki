@@ -63,20 +63,20 @@ sudo apt update
 sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
 
+### Debian 13
+
+```bash
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/Debian_13/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/Debian_13/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+sudo apt update
+sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
+```
+
 ### Debian 12
 
 ```bash
 echo 'deb http://download.opensuse.org/repositories/security:/zeek/Debian_12/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
 curl -fsSL https://download.opensuse.org/repositories/security:zeek/Debian_12/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
-sudo apt update
-sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
-```
-
-### Debian 11
-
-```bash
-echo 'deb http://download.opensuse.org/repositories/security:/zeek/Debian_11/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
-curl -fsSL https://download.opensuse.org/repositories/security:zeek/Debian_11/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
 sudo apt update
 sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
@@ -142,15 +142,6 @@ sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```bash
 echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_25.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
 curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_25.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
-sudo apt update
-sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
-```
-
-### Ubuntu 24.10
-
-```bash
-echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_24.10/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
-curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_24.10/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
 sudo apt update
 sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
