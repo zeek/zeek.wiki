@@ -8,6 +8,7 @@ When experimenting with Zeek it is often very useful to work offline from trace 
 * [NETRESEC PCAP archive](https://www.netresec.com/?page=PcapFiles) (around 2010-2015)
 * [Packet Safari](https://app.packetsafari.com/pcaps/public)
 * [Stratosphere's CTU-SME-11 dataset](https://zenodo.org/records/7958259)
+* [Tshark pcap table](https://tshark.dev/search/pcaptable/)
 * [University of Magdeburg pcap index](https://gitti.cs.uni-magdeburg.de/klamshoeft/ics-datasets/) (ICS, Malcolm, Modbus)
 * [Wireshark's sample captures](https://wiki.wireshark.org/samplecaptures) (best for small, specific samples)
 * [WRCCDC archive](https://archive.wrccdc.org/)
