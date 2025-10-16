@@ -12,6 +12,17 @@ This is a non-exhaustive list of protocols that the team things would make good 
 - [IGMP](https://datatracker.ietf.org/doc/html/rfc3376)
 - Various IPSec transport protocols (ESP, etc)
 
+### Modern HTTP and related
+
+- [SSE](https://html.spec.whatwg.org/multipage/server-sent-events.html#server-sent-events)
+- [JSON-RPC](https://www.jsonrpc.org/specification)
+
+### Home networking
+
+- UPnP
+- [NAT-PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol)
+- [PCP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol)
+
 ### Supported by Kubeshark
 
 - [AMQP](https://www.rabbitmq.com/amqp-0-9-1-reference)
