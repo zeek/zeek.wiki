@@ -48,7 +48,7 @@ Fedora is the only such distribution for which we can currently provide binaries
 
 Source builds should continue to work on Red Hat derived distributions; please see the above matrix for the automated CI tests that we perform.
 
-SLE & OpenSUSE
---------------
+OpenSUSE Leap
+-------------
 
-The default compiler is too old to compile recent versions of Zeek. Using the gcc-10 or gcc-11 packages allows compilation of Zeek. Similarly the default python installation is too old for recent versions of Zeek. Using the python39 packages works.
+The default python installation is too old for recent versions of Zeek. Using the python39 packages works.
