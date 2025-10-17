@@ -32,4 +32,4 @@ This is a non-exhaustive list of protocols that the team things would make good 
 
 ### Others
 
-- [RTP](https://www.rfc-editor.org/rfc/rfc3550)/[RTSP](https://www.rfc-editor.org/rfc/rfc2326)
+- [RTP](https://www.rfc-editor.org/rfc/rfc3550) / [RTSP](https://www.rfc-editor.org/rfc/rfc2326)
