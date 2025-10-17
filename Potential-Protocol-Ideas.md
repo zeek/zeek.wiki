@@ -29,3 +29,7 @@ This is a non-exhaustive list of protocols that the team things would make good 
 - [Apache Kafka](https://kafka.apache.org/protocol)
 - [Redis](https://redis.io/docs/latest/develop/reference/protocol-spec/)
 - [GraphQL over HTTP 1/2](https://graphql.org/learn/serving-over-http/)
+
+### Others
+
+- [RTP](https://www.rfc-editor.org/rfc/rfc3550)/[RTSP](https://www.rfc-editor.org/rfc/rfc2326)
