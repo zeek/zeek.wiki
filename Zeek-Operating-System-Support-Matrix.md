@@ -13,23 +13,23 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 
 | Operating System   | EOL       | Extended Support | Zeek Support             |CI|OBS                 | Compiler                 |
 |--------------------|-----------|------------------|--------------------------|--|--------------------|--------------------------|
-|CentOS 9 Stream     |2029-12-31 |                  |✓                         |✓ |                    |GCC 14.3.1                |
-|CentOS 10 Stream    |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.2.1                |
+|CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.5.0                |
+|CentOS 10 Stream    |2029-12-31 |                  |✓                         |✓ |                    |GCC 14.3.1                |
 |Debian 11           |2024-07    |2026-06           |                          |  |✓                   |GCC 10.2.1                |
 |Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
 |Debian 13           |2028-06    |2030-06           |✓                         |✓ |✓                   |GCC 14.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
 |Fedora 41           |2025-11-19 |                  |✓                         |✓ |✓                   |GCC 14.2.1                |
 |Fedora 42           |2026-05-15 |                  |✓                         |✓ |✓                   |GCC 15.1.1                |
-|openSUSE Leap 15.5  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
-|openSUSE Leap 15.6  |2024-12-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
-|openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 13.3.1                |
-|Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.2.0                |
-|Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.2.0 (+Clang 18.1.3)|
+|openSUSE Leap 16.0  |2027-10-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
+|openSUSE Leap 15.6  |2026-04-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.3.0                |
+|openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
+|Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.4.0                |
+|Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.3.0 (+Clang 18.1.3)|
 |Ubuntu 25.04        |2026-01-31 |                  |✓                         |✓ |✓                   |GCC 14.2.0                |
-|macOS 14            |TBA        |                  |✓                         |✓ |                    |AppleClang 15.0.0         |
 |macOS 15            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
-|FreeBSD 13.4        |2026-01-31 |                  |✓                         |✓ |                    |Clang 18.1.6              |
+|macOS 26            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
+|FreeBSD 13.5        |2026-04-30 |                  |✓                         |✓ |                    |Clang 19.1.7              |
 |FreeBSD 14.2        |2028-11-30 |                  |✓                         |✓ |                    |Clang 18.1.6              |
 
 Notes
