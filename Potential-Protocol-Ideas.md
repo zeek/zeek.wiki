@@ -9,7 +9,7 @@ This is a non-exhaustive list of protocols that the team things would make good 
 ### IP Transports
 
 - [SCTP](https://datatracker.ietf.org/doc/html/rfc9260)
-- [IGMP](https://datatracker.ietf.org/doc/html/rfc3376)
+- ~~[IGMP](https://datatracker.ietf.org/doc/html/rfc3376)~~ (see https://github.com/zeek-plugins/igmp)
 - Various IPSec transport protocols (ESP, etc)
 
 ### Modern HTTP and related
