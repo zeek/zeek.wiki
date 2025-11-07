@@ -59,11 +59,10 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   section that comes before other non-security bugfixes)
 
 * Make sure that ``mozilla-ca-list.zeek`` and ``ct-list.zeek`` (in ``scripts/base/protocols/ssl/``)
-  have recently been updated. To update ``mozilla-ca-list.zeek``, download the most recent
-  release of NSS from https://ftp.mozilla.org/pub/security/nss/releases/,
-  extract ``certdata.txt``, and run ``auxil/zeek-aux/devel-tools/gen-mozilla-ca-list.rb``
-  on it. Update the "Generated from:" line in the generated file with the version of NSS that was used.
-  To update ``ct-list.zeek``, run ``auxil/zeek-aux/devel-tools/gen-ct-list.pl``.
+  have recently been updated. Both can be updated by running the
+  ``auxil/zeek-aux/devel-tools/refresh-ct-ca-lists.sh`` script and passing it
+  the path to the top of a Zeek clone. Once it's finished running, those two
+  scripts can be committed.
 
 * Finalize and make releases for all git submodules before their parent git
   repo to ensure the parent's submodule points at the correct version.  If a
