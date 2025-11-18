@@ -21,7 +21,7 @@ This is a non-exhaustive list of protocols that the team things would make good 
 
 - UPnP
 - [NAT-PMP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol)
-- [PCP](https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol)
+- [PCP](https://en.wikipedia.org/wiki/Port_Control_Protocol)
 
 ### Supported by Kubeshark
 
