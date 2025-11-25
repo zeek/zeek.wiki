@@ -13,7 +13,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 
 | Operating System   | EOL       | Extended Support | Zeek Support             |CI|OBS                 | Compiler                 |
 |--------------------|-----------|------------------|--------------------------|--|--------------------|--------------------------|
-|CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 11.5.0                |
+|CentOS 9 Stream     |2027-12-31 |                  |✓                         |✓ |                    |GCC 12.2.1                |
 |CentOS 10 Stream    |2029-12-31 |                  |✓                         |✓ |                    |GCC 14.3.1                |
 |Debian 11           |2024-07    |2026-06           |                          |  |                    |GCC 10.2.1                |
 |Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
@@ -24,7 +24,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |openSUSE Leap 16.0  |2027-10-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
 |openSUSE Leap 15.6  |2026-04-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.3.0                |
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
-|Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 11.4.0                |
+|Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 12.3.0                |
 |Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.3.0 (+Clang 18.1.3)|
 |Ubuntu 25.04        |2026-01-31 |                  |✓                         |✓ |✓                   |GCC 14.2.0                |
 |macOS 15            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
