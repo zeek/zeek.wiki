@@ -21,8 +21,8 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 10.2.1                |
 |Fedora 42           |2026-05-15 |                  |✓                         |✓ |✓                   |GCC 15.1.1                |
 |Fedora 43           |2026-12-09 |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
-|openSUSE Leap 16.0  |2027-10-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.2.1                |
 |openSUSE Leap 15.6  |2026-04-30 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 12.3.0                |
+|openSUSE Leap 16.0  |2027-10-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 15.1.1                |
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 12.3.0                |
 |Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.3.0 (+Clang 18.1.3)|
@@ -30,7 +30,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |macOS 15            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
 |macOS 26            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
 |FreeBSD 13.5        |2026-04-30 |                  |✓                         |✓ |                    |Clang 19.1.7              |
-|FreeBSD 14.2        |2028-11-30 |                  |✓                         |✓ |                    |Clang 18.1.6              |
+|FreeBSD 14.3        |2028-11-30 |                  |✓                         |✓ |                    |Clang 19.1.7              |
 
 Notes
 =====
