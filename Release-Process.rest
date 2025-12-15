@@ -107,7 +107,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * Python projects may additionally have a ``make upload`` target to upload the
   release to PyPI.
 
-* (Starting from Zeek v4.0.0+) Ensure the ``zeek-docs`` repo has generated all the latest content::
+* Ensure the ``zeek-docs`` repo has generated all the latest content::
 
     # Make sure to use have a fully up-to-date local Zeek build before building docs
     $ ./configure && make -j $(nproc)
@@ -126,6 +126,10 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
   You'll need to run this section on a Linux machine with NodeJS installed. This is due to us
   including the docs for the AF_Packet and ZeekJS plugins in our documentation.
+
+  Starting with Zeek 8.1.0, the docs live in the main Zeek repo and the zeek-docs repo is
+  deprecated. Any docs changes made by the ``update-zeekygen-docs.sh`` script above should
+  be committed directly to the main Zeek repo instead.
 
 * If there are pull requests to be merged from the zeek-security repo, first merge them
   into the appropriate branch (master/release) in that repo and then cherry-pick
