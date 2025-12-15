@@ -107,22 +107,19 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * Python projects may additionally have a ``make upload`` target to upload the
   release to PyPI.
 
-* (Starting from Zeek v4.0.0+) Ensure the ``zeek-docs`` repo has generated all the latest content::
+* Ensure the ``doc`` directory has generated all the latest content::
 
     # Make sure to use have a fully up-to-date local Zeek build before building docs
     $ ./configure && make -j $(nproc)
     $ ./ci/update-zeekygen-docs.sh
 
-    # If there's changes, push those to the zeek-docs repo.
-    # If this is for a maintenance release, you'll likely be pushing
-    # a zeek-docs 'release/x.y' branch rather than 'master'.
-    $ ( cd doc && git add -u scripts/ && git commit -m 'Generate docs' && git push )
-
     # Check the sphinx docs also build successfully
     $ ( cd doc && make )
 
-    # Also update the submodule in 'zeek' if needed
-    $ git add -u doc && git commit -m 'Update doc submodule [nomail] [skip ci]' && git push
+    # If there's changes, push those to the zeek repo. If this is for a
+    # maintenance release, you'll likely be pushing to a zeek 'release/x.y'
+    # branch rather than 'master'.
+    $ ( cd doc && git add -u scripts/ && git commit -m 'Regenerate docs [nomail] [skip ci]' && git push )
 
   You'll need to run this section on a Linux machine with NodeJS installed. This is due to us
   including the docs for the AF_Packet and ZeekJS plugins in our documentation.
