@@ -24,11 +24,11 @@ When we merge your contribution, we’ll credit you by name in the CHANGES file.
 
 ## Contributions to our Documentation
 
-If you'd like to make a contribution to the documentation on [docs.zeek.org](https://docs.zeek.org), please submit pull requests to the [zeek-docs](https://github.com/zeek/zeek-docs) repository and take a look at our [Documentation Style and Conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions).
+If you'd like to make a contribution to the documentation on [docs.zeek.org](https://docs.zeek.org), please submit pull requests to the [zeek](https://github.com/zeek/zeek) repository and take a look at our [Documentation Style and Conventions](https://github.com/zeek/zeek/wiki/Documentation-Style-and-Conventions).
 
 For smaller, single-file contributions you can complete the process entirely in the Github UI, as follows:
 
-- Locate the file to edit. There's a one-to-one correspondence between URL paths on docs.zeek.org and files in the zeek-docs repo. For example, the sources of https://docs.zeek.org/en/master/install.html reside in https://github.com/zeek/zeek-docs/blob/master/install.rst.
+- Locate the file to edit. There's a one-to-one correspondence between URL paths on docs.zeek.org and files in `doc` directory of the zeek repo. For example, the sources of https://docs.zeek.org/en/master/install.html reside in https://github.com/zeek/zeek/blob/master/doc/install.rst.
 - Enter edit mode for this file: clicking the pencil icon in the top right or hit the `e` key.
 
   ![Screenshot_20230106_132534](https://user-images.githubusercontent.com/493785/211102885-19994581-027d-4e2d-89da-6b5db4dfd88e.png)
