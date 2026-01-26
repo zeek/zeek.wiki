@@ -27,7 +27,7 @@ This is a non-exhaustive list of protocols that the team things would make good 
 
 - [AMQP](https://www.rabbitmq.com/amqp-0-9-1-reference)
 - [Apache Kafka](https://kafka.apache.org/protocol)
-- [Redis](https://redis.io/docs/latest/develop/reference/protocol-spec/)
+- ~~[Redis](https://redis.io/docs/latest/develop/reference/protocol-spec/)~~
 - [GraphQL over HTTP 1/2](https://graphql.org/learn/serving-over-http/)
 
 ### Others
