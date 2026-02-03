@@ -87,6 +87,12 @@ sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_Rawhide/security:zeek.repo
 dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
+### Fedora 43
+
+```bash
+dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_43/security:zeek.repo
+dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
+```
 
 ### Fedora 42
 
