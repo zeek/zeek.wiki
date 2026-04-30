@@ -30,7 +30,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |macOS 15            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
 |macOS 26            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
 |FreeBSD 14.3        |2028-11-30 |                  |✓                         |✓ |                    |Clang 19.1.7              |
-|FreeBSD 15.0        |2029-12-29 |                  |✓                         |✓ |                    |?                         |
+|FreeBSD 15.0        |2029-12-29 |                  |✓                         |✓ |                    |Clang 19.1.7                         |
 
 Notes
 =====
