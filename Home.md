@@ -15,12 +15,12 @@ Project Governance & Policies
 
 Technical Processes
 ===================
+* [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence)
 * [Development Roadmap](https://github.com/zeek/zeek/wiki/Development-Roadmap)
 * [Technical Projects & Roles](https://github.com/zeek/zeek/wiki/Technical-Projects-&-Roles)
 * [Platform Support Policy](https://github.com/zeek/zeek/wiki/Platform-Support-Policy)
 * [General Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
 * [Security Release Process](https://github.com/zeek/zeek/wiki/Security-Release-Process)
-* [Release Cadence](https://github.com/zeek/zeek/wiki/Release-Cadence)
 
 Binary Packages
 ===============
