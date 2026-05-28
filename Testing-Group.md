@@ -12,9 +12,7 @@ _(See [blog post](https://zeek.org/2021/04/21/announcing-the-zeek-testing-subgro
 
 ## Ways to get involved in the group: 
 
-** Application for Participation - [https://forms.gle/5L6v6oUYu2U6j3fv9 ](https://forms.gle/5L6v6oUYu2U6j3fv9 ) 
-
-Email: [testing@zeek.org](mailto:testing@zeek.org)
+Please email [testing@zeek.org](mailto:testing@zeek.org) for more information.
 
 ## More information
 
