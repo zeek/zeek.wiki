@@ -2,6 +2,8 @@
 
 The Zeek Project is eager to work with the community to resolve any security vulnerabilities. We strive to address security concerns in a timely manner, and to properly acknowledge the contributor(s). To report a security vulnerability, please follow the [process on our website](https://zeek.org/security-reporting/).
 
+Please note that we do not participate in bug bounty programs and cannot offer rewards for any findings you report.
+
 ## Handling of Security Issues
 
 The handling of security issues poses a challenge for any open source project, as maintainers straddle the line between providing the usual transparency into development while shielding users from attacks before they have the means to protect themselves. For that reason, we generally treat severe security issues as confidential until we are ready to publish updates for all currently supported Zeek releases. At that point we will then open source the fix and provide additional context on the vulnerability’s implications.
