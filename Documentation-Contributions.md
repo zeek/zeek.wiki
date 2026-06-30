@@ -13,7 +13,7 @@ For small, single-file changes, you can complete the entire process in the GitHu
 3. Make your changes.
 
 4. At the bottom of the page, create a new branch for your contribution and click "Propose changes."
-<img width="1421" height="575" alt="Screenshot 2026-06-30 at 3 38 40 PM" src="https://github.com/user-attachments/assets/92dc0d8e-b762-4e0f-b0ce-9f8a03be3279" />
+<img width="1421" height="500" alt="Screenshot 2026-06-30 at 3 38 40 PM" src="https://github.com/user-attachments/assets/92dc0d8e-b762-4e0f-b0ce-9f8a03be3279" />
 
 5. On the next screen, review the diff for any unintended changes and submit the PR.
 
