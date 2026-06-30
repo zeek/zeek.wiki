@@ -8,12 +8,12 @@ For small, single-file changes, you can complete the entire process in the GitHu
 1. Locate the file to edit. There's a one-to-one correspondence between URL paths on docs.zeek.org and files in the doc directory of the zeek repo. For example, the source for https://docs.zeek.org/en/master/install.html lives at https://github.com/zeek/zeek/blob/master/doc/install.rst. 
 
 2. Enter edit mode by clicking the pencil icon in the top right, or press the `e` key.
-<img width="659" height="152" alt="Screenshot 2026-06-30 at 3 35 31 PM" src="https://github.com/user-attachments/assets/08f1f7e1-d644-4d0b-847a-a7bc717b2fa0" />
+<img width="600" alt="Screenshot 2026-06-30 at 3 35 31 PM" src="https://github.com/user-attachments/assets/08f1f7e1-d644-4d0b-847a-a7bc717b2fa0" />
 
 3. Make your changes.
 
 4. At the bottom of the page, create a new branch for your contribution and click "Propose changes."
-<img width="1421" height="500" alt="Screenshot 2026-06-30 at 3 38 40 PM" src="https://github.com/user-attachments/assets/92dc0d8e-b762-4e0f-b0ce-9f8a03be3279" />
+<img width="600" alt="Screenshot 2026-06-30 at 3 38 40 PM" src="https://github.com/user-attachments/assets/92dc0d8e-b762-4e0f-b0ce-9f8a03be3279" />
 
 5. On the next screen, review the diff for any unintended changes and submit the PR.
 
