@@ -1,4 +1,6 @@
-Zeek is an active open source project that welcomes and encourages contributions from the community. As with most open source projects, active community members may expand their role over time as their involvement with Zeek grows. This document summarizes our policy for managing Zeek-related technical projects and roles. Looking for all the ways to contribute to Zeek? See the [Contribution Guide](https://github.com/zeek/zeek/wiki/Contribution-Guide).
+Zeek is an active open source project that welcomes and encourages contributions from the community. As with most open source projects, active community members may expand their role over time as their involvement with Zeek grows. This document summarizes our policy for managing Zeek-related technical projects and roles. 
+
+Looking for all the ways to contribute to Zeek? See the [Contribution Guide](https://github.com/zeek/zeek/wiki/Contribution-Guide).
 
 ## Types of Projects
 
