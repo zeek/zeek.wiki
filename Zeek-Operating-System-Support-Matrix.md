@@ -19,7 +19,7 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian 13           |2028-06    |2030-06           |✓                         |✓ |✓                   |GCC 14.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 15.2.0                |
 |Fedora 43           |2026-12-09 |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
-|Fedora 44           |2027-06-01 |                  |✓                         |✓ |✓                   |GCC 16.1.0                |
+|Fedora 44           |2027-06-01 |                  |✓                         |✓ |✓                   |GCC 16.0.1                |
 |openSUSE Leap 16.0  |2027-10-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 15.1.1                |
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 12.3.0                |
