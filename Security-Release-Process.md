@@ -64,7 +64,7 @@ The ZST determines the course of action within at most a week after the initial 
   </tr>
   <tr>
     <td>High</td>
-    <td>4 weeks</td>
+    <td>12 weeks</td>
     <td>2 business days</td>
   </tr>
   <tr>
