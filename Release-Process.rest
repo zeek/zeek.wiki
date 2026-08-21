@@ -36,7 +36,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
     $ git push
 
   Note if you're cherry-picking multiple commits, you can wait to push all of them
-  at once, but you should still run `update-changes` for each one individually.
+  at once, but you should still run ``update-changes`` for each one individually.
 
 * For a patch release (X.Y.Z), verify that the ``release/X.Y`` branch passes
   CI: it runs automatically on every commit to the branch, just make sure
@@ -107,7 +107,7 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 * Python projects may additionally have a ``make upload`` target to upload the
   release to PyPI.
 
-* Ensure the ``zeek-docs`` repo has generated all the latest content::
+* Ensure the ``docs`` directory was re-generated with all the latest content::
 
     # Make sure to use have a fully up-to-date local Zeek build before building docs
     $ ./configure && make -j $(nproc)
