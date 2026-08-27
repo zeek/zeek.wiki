@@ -1,6 +1,4 @@
-## Zeek Security Patch Process
-
-This document describes the process for creating security patches in the zeek-security repo from the initial patch to merging it into the branch at release time. The first half applies to everyone working on security patches, while the second half only applies to the person doing release management.
+This page describes the process for creating security patches in the zeek-security repo from the initial patch to merging it into the branch at release time. The first half applies to everyone working on security patches, while the second half only applies to the person doing release management.
 
 ### Patch PR
 
