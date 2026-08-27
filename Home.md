@@ -54,6 +54,7 @@ Maintainers
 * [Zeek Release Process](https://github.com/zeek/zeek/wiki/Release-Process)
 * [zkg Release Process](https://github.com/zeek/zeek/wiki/zkg-Release-Process)
 * [Binary Package Maintenance](https://github.com/zeek/zeek/wiki/Binary-Package-Maintenance)
+* [Security Patch Process](https://github.com/zeek/zeek/wiki/Security-Patch-Process)
 
 On-going Work
 =============
