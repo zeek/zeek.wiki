@@ -87,27 +87,20 @@ sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_Rawhide/security:zeek.repo
 dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
+
+### Fedora 44
+
+```bash
+dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_44/security:zeek.repo
+dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
+```
+
 ### Fedora 43
 
 ```bash
 dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_43/security:zeek.repo
 dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
-
-### Fedora 42
-
-```bash
-dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_42/security:zeek.repo
-dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
-```
-
-### Fedora 41
-
-```bash
-dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/security:zeek/Fedora_41/security:zeek.repo
-dnf install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
-```
-
 
 ### OpenSUSE Tumbleweed
 
@@ -117,19 +110,19 @@ zypper refresh
 zypper install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
 
-### OpenSUSE Leap 15.6
+### OpenSUSE Leap 16.0
 
 ```bash
-zypper addrepo https://download.opensuse.org/repositories/security:zeek/15.6/security:zeek.repo
+zypper addrepo https://download.opensuse.org/repositories/security:zeek/16.0/security:zeek.repo
 zypper refresh
 zypper install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
 
-### Raspbian 11 (armhf only - for arm64, please use Debian packages)
+### Raspbian 13 (armhf only - for arm64, please use Debian packages)
 
 ```bash
-echo 'deb http://download.opensuse.org/repositories/security:/zeek/Raspbian_11/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
-curl -fsSL https://download.opensuse.org/repositories/security:zeek/Raspbian_11/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/Raspbian_13/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/Raspbian_13/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
 sudo apt update
 sudo apt install [zeek, zeek-7.0, zeek-8.0, or zeek-nightly]
 ```
