@@ -10,9 +10,9 @@ Currently we maintain the following packages:
 
   The [zeek](https://build.opensuse.org/package/show/security:zeek/zeek) package contains our current feature release. The package gets installed to ``/opt/zeek/`` and conflicts with the zeek-lts package.
 
-* [zeek-6.0](https://build.opensuse.org/package/show/security:zeek/zeek-6.0) and [zeek-5.0](https://build.opensuse.org/package/show/security:zeek/zeek-5.0) 
+* [zeek-9.0](https://build.opensuse.org/package/show/security:zeek/zeek-9.0) and [zeek-8.0](https://build.opensuse.org/package/show/security:zeek/zeek-8.0) 
 
-  These are our currently maintained LTS release trains. The package gets installed to ``/opt/zeek/`` and conflicts with the `zeek` package. These packages stick to a given release train, i.e., installing e.g. a `zeek-6.0` package will provide the latest patch version on the 6.0 release train, but never pull you to 6.1 or newer.
+  These are our currently maintained LTS release trains. The package gets installed to ``/opt/zeek/`` and conflicts with the `zeek` package. These packages stick to a given release train, i.e., installing e.g. a `zeek-8.0` package will provide the latest patch version on the 8.0 release train, but never pull you to 8.1 or newer.
 
 * [zeek-nightly](https://build.opensuse.org/package/show/security:zeek/zeek-nightly)
 
