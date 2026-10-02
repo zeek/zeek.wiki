@@ -2,24 +2,21 @@ This page describes the process for creating security patches in the zeek-securi
 
 ### Patch PR
 
-- Create a branch with a patch like with any other issue, preferably including a pcap and btest that reproduces the issue.  
-  - Use a branch name starting with the issue number for easier tracking.  
-  - Do not put the ticket number in the commit messages.  
-- Open a draft Github security advisory at [https://github.com/zeek/zeek/security/advisories](https://github.com/zeek/zeek/security/advisories) for the issue using the following template:
-
-
-  \#\#\# Description of issue  
-  \_A short one-to-two line description of the issue. It doesn't have to be extremely detailed, but enough to expand on the GHSA subject line.\_  
-    
-  \#\#\# Impact/category  
-  \_Is this a denial-of-service? An evasion? Can it be exploited via remote traffic? Something like "This is a denial-of-service risk due to the possibility of receiving these packets from remote systems". If you adjusted the severity for some reason, explain why here. For example, if you have an issue that's normally High, but the issue is in code that isn't enabled by default, it might be downgraded to a Medium.\_  
-    
-  \#\#\# Fix included  
-  \_What changes were made in the patch? If this adds any new constants or weirds, those should be spelled out.\_  
-    
-  \#\#\# Reporter (optional)  
-  \_If the reporter was an external source and they can't and/or don't want to be linked to a Github username, list the reporter here.\_  
-    
+- Create a branch with a patch like with any other issue, preferably including a pcap and btest that reproduces the issue.
+  - Use a branch name starting with the issue number for easier tracking.
+  - Do not put the ticket number in the commit messages.
+- Open a draft Github security advisory at [https://github.com/zeek/zeek/security/advisories](https://github.com/zeek/zeek/security/advisories) for the issue. Use the following guidance for the fields on the form:
+  - **Summary**: A short one-to-line description of the issue. It doesn't have to extremely details, but enough to expand on the GHSA subject line. If the reporter of the issue doesn't have a GitHub username to link to, mention them here.
+  - **Details**: What changes were made in the patch? If the patch adds any new constants or weirds, those should be spelled out
+  - **Proof of Concept**: If a new python script, pcap, and/or btest were added, link to them here (a path to the file is fine). If none were added, explain why.
+  - **Impact**: Is this a denial-of-service? An evasion? Can it be exploited via remote traffic? Something like "This is a denial-of-service risk due to the possibility of receiving these packets from remote systems". If you adjusted the severity for some reason, explain why here. For example, if you have an issue that's normally High, but the issue is in code that isn't enabled by default, it might be downgraded to a Medium.
+  - **Affected products**:
+    - **Ecosystem**: Set this to "Other" and put "zeek" in the text field.
+    - **Package name**: Set this to "zeek" for most patches. If it's in some other repository (which we haven't actually had any of yet), we can name that here.
+    - **Affected versions**: This should be the version that the bug was found in. It's possible that this is multiple versions, depending on what were the current releases at the time. This should be something like "<=8.0.9, <=8.2.1".
+    - **Patched versions**: The versions that the patch will be included in. Again, something like "8.0.11, 9.0.1".
+  - **Severity**: This should match the severity of the ticket.
+  - **Credits**: If the reporter has a GitHub username, link to their account here and set the credit type field to "Reporter".
 - Create a PR in zeek-security with the patch  
   - Add a link in the description to the GHSA created above. This should be done when the PR is opened, and not deferred until later.  
   - Link to the ticket being closed by the PR, either by mentioning it in the PR description or by finding it in the Development section in the sidebar.
