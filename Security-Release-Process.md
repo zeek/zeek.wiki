@@ -20,7 +20,7 @@ As we learn about a security issue, we first assess its severity by categorizing
 
 2. **High**:
 
-    - Remotely exploitable vulnerabilities that let attackers carry out denial of service attacks leaving Zeek functionality unavailable (e.g., by causing a crash or clogging up resources).
+    - Remotely exploitable vulnerabilities that let attackers carry out denial of service attacks leaving Zeek functionality unavailable (e.g., by causing a crash). Egregious cases of memory amplification may end up here.
 
     - Remotely exploitable vulnerabilities that may provide attackers access to relatively insensitive site information (e.g., local IP addresses).
 
@@ -28,6 +28,7 @@ As we learn about a security issue, we first assess its severity by categorizing
 
     - Vulnerabilities that require local system access for exploitation.
     - Evasion attacks affecting Zeek's detection & analysis capabilities.
+    - Remote packet data that results in memory amplification.
 
 4. **Low, or no risk**: Anything that’s unlikely to impact a site’s operational security.
 
