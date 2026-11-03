@@ -31,4 +31,4 @@ Start with a short informal summary in the [#development channel](https://zeekor
 When we merge your contribution, we'll credit you by name in the CHANGES file. 🎉
 
 ## Not sure where to start?
-Look for issues tagged `good first issue` [here](https://github.com/zeek/zeek/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) or ask in the [#development channel](https://zeekorg.slack.com/archives/CTGDG83B8) in Slack. We look forward to seeing your contributions to the project!
+Look for issues tagged `good first issue` [here](https://github.com/zeek/zeek/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). Before you start working on it, please claim the issue by posting a message in the [#contribute channel](https://zeekorg.slack.com/archives/CTGDG83B8) in [Slack](zeek.org/slack) with the issue number and someone from the team will assign it to you. This helps us make sure each issue goes to someone who's invested in seeing it through. We look forward to seeing your contributions to the project!
