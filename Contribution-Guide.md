@@ -47,6 +47,6 @@ To get started, see the [package creation guide](https://docs.zeek.org/projects/
 ## Code
 Core contributions to Zeek (new features, bug fixes, performance improvements) happen through pull requests against the [zeek/zeek](https://github.com/zeek/zeek) repository. The process involves opening an issue first to discuss the change, then submitting a pull request for review.
 
-Core work involves C++ and Zeek's scripting language. If you're new to the codebase, look for issues tagged `good first issue` or ask in [Slack](https://zeekorg.slack.com/archives/C06QWLCSEAU) about where to start.
+Core work involves C++ and Zeek's scripting language. If you're new to the codebase, issues tagged `good first issue` are a good starting point. To claim one, post a message in the #contribute channel on the [Zeek Slack](zeek.org/slack) with the issue number and someone on the team will assign it to you.
 
 [Code contribution guide →](https://github.com/zeek/zeek/wiki/Code-Contributions)
