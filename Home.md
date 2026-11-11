@@ -3,7 +3,7 @@ Project Governance & Policies
 
 * [Code Of Conduct](https://github.com/zeek/zeek/wiki/Code-of-Conduct)
 * [Slack Guidelines](https://github.com/zeek/zeek/wiki/Slack-Guidelines)
-* [Zeek Project Leadership Team Process and Description](https://github.com/zeek/zeek/wiki/Zeek-Project--Leadership-Team----Process-and-Description)
+* [Leadership Team Process and Description](https://github.com/zeek/zeek/wiki/Leadership-Team-Process-and-Description)
 * [Zeek Leadership Team Meeting Minutes](https://github.com/zeek/zeek/wiki/LT-Meeting-Notes)
 
 ## Sub-Groups
