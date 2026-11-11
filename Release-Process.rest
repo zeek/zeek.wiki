@@ -24,19 +24,13 @@ be closer to only a couple hours, especially for simple patch releases (good luc
   On the release branch, run the following::
 
     $ git cherry-pick -m 1 -x <commit hash>
-      - This will likely result in merge conflicts with CHANGES and VERSION
-    $ git reset CHANGES VERSION && git restore CHANGES VERSION
-      - At this point, fix the remainder of the merge conflicts (btest baselines, etc)
-    $ git cherry-pick --continue
-    $ update-changes
-      - Delete the changes block that was added automatically and copy/paste
-        the entry from the merge commit if one exists. Make sure to keep the
-        "cherry-picked from" line at the end, and copy/paste it if the merge commit
-        contained multiple commits.
     $ git push
 
   Note if you're cherry-picking multiple commits, you can wait to push all of them
-  at once, but you should still run ``update-changes`` for each one individually.
+  at once.
+
+  If the cherry-pick reports conflicts (such as with ``NEWS``), resolve the conflicts,
+  stage the resolved files with ``git add``, then run ``git cherry-pick --continue``.
 
 * For a patch release (X.Y.Z), verify that the ``release/X.Y`` branch passes
   CI: it runs automatically on every commit to the branch, just make sure
@@ -94,6 +88,9 @@ be closer to only a couple hours, especially for simple patch releases (good luc
         The ``update-changes`` script can be also re-run for the same version if
         you make last minute tweaks and it will delete the old tags and create new
         ones, but you should only do that if the version hasn't been pushed yet.
+
+        Do not run ``update-changes`` for Zeek itself, just on the submodules which
+        use it. The number of submodules which use it should only decrease.
 
   Note::
 
@@ -153,7 +150,6 @@ be closer to only a couple hours, especially for simple patch releases (good luc
     * Switch back to master and create a commit that does the following:
 
       * Add a new section to NEWS for the next release.
-      * Update VERSION to create a ``-dev`` placeholder for the start of the next version.
       * Update the ``testing/btest/scripts/site/local-compat.test`` to match the new version.
 
     * Add a tag to that commit to point to the ``-dev`` version. For example, after the
@@ -164,8 +160,8 @@ be closer to only a couple hours, especially for simple patch releases (good luc
 
     * The same procedure could technically also be done for patch releases, but it's
       not generally worth the trouble and additional tag-clutter: for patch releases,
-      instead prefer to bump the version only during the final ``update-changes -R``
-      of that patch release.
+      instead create the annotated version tag when finalizing the release.
+
 
     * For our `Docker images <https://github.com/zeek/zeek/wiki/Docker-Images>`_,
       update the Github workflows to adapt the image tagging on the release branches.
@@ -177,20 +173,19 @@ be closer to only a couple hours, especially for simple patch releases (good luc
       releases on that branch only get tagged with its version number.
       The image build for the new release will trigger once you push its git tag.
 
-  * Run ``update-changes -R vX.Y.Z`` (e.g. v3.0.0, v3.0.1, v3.1.0, or v3.1.1).
-    If you're creating a Release Candidate, the tag is instead created/named
-    like ``update-changes -B v3.0.0-rc1`` (note the ``-B`` flag instead of ``-R``,
-    which also creates a ``beta`` tag instead of ``release`` -- these tags should be
-    mostly traditional/historical at this point, but still created anyway.  Some URLs
-    out there may still use them to refer to "latest" release).
+  * Run ``git tag -a vX.Y.Z -m "Version tag" <release-commit>`` (e.g. v3.0.0, v3.0.1,
+    v3.1.0, or v3.1.1). If you're creating a Release Candidate, the tag is instead
+    created/named like ``git tag -a vX.Y.Z-rc1 -m "Beta version tag" <release-commit>``.
 
   * At this point, it's a good idea to run ``make dist``, then do a quick
-    sanity check of the resulting Zeek tarfile.  E.g. from untar'd dir,
-    check ``VERSION`` file contents, run the btest suite, etc. ``make dist`` will
-    attempt to clean up any extra files in the clone you run it from, but check
-    to make sure things such as macOS's ``.DS_Store`` files weren't included.
+    sanity check of the resulting Zeek tarfile. Make sure you first check out the
+    release tag (``git switch --detach vX.Y.Z`` or the ``-rcX`` tag), then run
+    ``make dist``. From untar'd dir, build Zeek, run the btest suite, etc. ``make dist``
+    will attempt to clean up any extra files in the clone you run it from, but check to
+    make sure things such as macOS's ``.DS_Store`` files weren't included.
 
-  * Run ``git push && git push --tags``
+  * Run ``git push origin release/X.Y && git push origin --tags`` (assuming origin is
+    the official Zeek repository remote).
 
 * Build tarfiles for all new releases: every repo comes with a ``make dist``
   target to generate these.
@@ -284,11 +279,6 @@ Release Candidates
 
 Releasing a beta version is roughly the same process as above for the real
 release, with the following tweaks:
-
-* ``update-changes`` has a separate option ``-B <version>`` to make a beta
-  version.  Using that creates a corresponding ``beta`` tag instead of
-  ``release`` (the latter remains untouched). A beta version number must be of
-  the form ``vX.Y.Z-rc*`` (e.g. v3.0.0-rc1).
 
 * When doing a Zeek beta, it’s usually best to simply go ahead and make
   releases of all the submodules first. Often the
