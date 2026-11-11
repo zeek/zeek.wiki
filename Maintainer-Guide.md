@@ -77,15 +77,18 @@ basically follows these steps:
   commit, you just run `git add -u auxil/broker` to stage that into the
   changes.  
 
-  And similarly, a PR may have made changes to external test suites that you
+  Some Zeek projects use an `update-changes` script, found in
+  `zeek-aux/devel-tools/update-changes`. This script updates a `CHANGES` and
+  `VERSION` file for the project, and gives a chance to edit them. If the project
+  has a `CHANGES` file, make sure to run that script before pushing.
+
+  Similarly, a PR may have made changes to external test suites that you
   have to merge.  Those are not handled with Git submodules directly, but
   it's still a similar idea: first merge the changes to the external test
   suite repo (and remember they'll need to be pushed before `zeek` is
   pushed).  Then there are files named `testing/external/commit-hash.*` that
   you can update with the associated Git commit hash that will inform CI
-  about commit of each external repo it needs to use.  (The `update-changes`
-  scripts in a later step also tries to help catch mismatches in these
-  commit-hash files and may prompt/remind you to check whether it's correct).
+  about commit of each external repo it needs to use.
 
 * [Run the test suite](#running-the-testsuite) locally and verify it passes.  Note this can be
   important especially for external contributions since CI will not run some
@@ -94,23 +97,6 @@ basically follows these steps:
 * `git commit` to finalize the merge commit.  If there's any notable
   adjustments you did in a previous step, it can be helpful to note them
   in the commit message.
-
-* Run the script which updates the `VERSION` and `CHANGES` files:
-  `zeek-aux/devel-tools/update-changes`.  You'll be given a chance to make
-  adjustments to the new `CHANGES` entries: you can generally use some
-  judgement to just get rid of entries that few people would ever care about,
-  like commits that have no semantic changes and are things like "Fixed
-  whitespace in Foo.cc".  You can also choose to re-contextualize some entries
-  that aren't easily understood just going by the description in original git
-  commit message or to re-summarize and aggregate commits that are conceptually
-  part of a higher-level feature that was just added (e.g. if there's a bunch
-  of commits related to "Added a test case for Foo", it's usually assumed that
-  if we added a "Foo", it comes with test cases, so don't bother listing all
-  those lower-level details with the inceptual change).
-
-  (If you're merging things into a `release/x.y` branch, you can also
-  consider just skipping the `update-changes` and save doing that until
-  just before your ready to do the release).
 
 * `git push` to send everything upstream.  If you've also merged anything
   into submodules or external test suites, make sure to push those
