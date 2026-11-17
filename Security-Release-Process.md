@@ -61,7 +61,7 @@ The ZST determines the course of action within at most a week after the initial 
   <tr>
     <td>Critical</td>
     <td>ASAP</td>
-    <td>24 hours</td>
+    <td>Subject to responsible disclosure among the PDG</td>
   </tr>
   <tr>
     <td>High</td>
