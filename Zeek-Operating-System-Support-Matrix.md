@@ -18,17 +18,16 @@ from can be found in [this table](https://en.wikipedia.org/wiki/Xcode#Version_co
 |Debian 12           |2026-06    |2028-06           |✓                         |✓ |✓                   |GCC 12.2.0                |
 |Debian 13           |2028-06    |2030-06           |✓                         |✓ |✓                   |GCC 14.2.0                |
 |Debian Testing      |N/A        |                  |✓                         |  |✓                   |GCC 15.2.0                |
-|Fedora 43           |2026-12-09 |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
 |Fedora 44           |2027-06-01 |                  |✓                         |✓ |✓                   |GCC 16.0.1                |
-|openSUSE Leap 16.0  |2027-10-31 |                  |✓ [(*)](#sle--opensuse)   |✓ |✓                   |GCC 15.1.1                |
+|Fedora 45           |2027-12-08 |                  |✓                         |✓ |✓                   |GCC 16.2.1                |
+|openSUSE Leap 16.0  |2027-10-31 |                  |✓                         |✓ |✓                   |GCC 15.1.1                |
 |openSUSE Tumbleweed |N/A        |                  |✓                         |✓ |✓                   |GCC 15.2.1                |
 |Ubuntu 22.04        |2027-04-30 |                  |✓                         |✓ |✓                   |GCC 12.3.0                |
 |Ubuntu 24.04        |2029-04-30 |                  |✓                         |✓ |✓                   |GCC 13.3.0 (+Clang 18.1.3)|
 |Ubuntu 26.04        |2031-01-31 |                  |✓                         |✓ |✓                   |GCC 15.2.0                |
-|macOS 15            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
-|macOS 26            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0         |
-|FreeBSD 14.3        |2028-11-30 |                  |✓                         |✓ |                    |Clang 19.1.7              |
-|FreeBSD 15.0        |2029-12-29 |                  |✓                         |✓ |                    |Clang 19.1.7                         |
+|Ubuntu 26.10        |2027-07-15 |                  |✓                         |✓ |✓                   |GCC 15.3.0                |
+|macOS 26            |TBA        |                  |✓                         |✓ |                    |AppleClang 17.0.0/21.0.0  |
+|macOS 27            |TBA        |                  |✓                         |✓ |                    |AppleClang 21.0.0         |
 
 Notes
 =====
@@ -45,8 +44,3 @@ Due to the build system we use to create binary packages (OBS), we can currently
 Fedora is the only such distribution for which we can currently provide binaries.
 
 Source builds should continue to work on Red Hat derived distributions; please see the above matrix for the automated CI tests that we perform.
-
-OpenSUSE Leap
--------------
-
-The default python installation is too old for recent versions of Zeek. Using the python39 packages works.
