@@ -11,7 +11,7 @@ The Zeek project officially supports a range of platforms and current releases. 
 
 <sup><a name="fn1">_1_</a>: Fedora releases every 6 months and maintains for 13, so it has 2-3 currently maintained releases; 3 during the 1-month overlap window, 2 otherwise.</sup>
 <br/>
-<sup><a name="fn2">_2_</a>: CircleCI identifies available macOS releases via xcode version numbers.</sup>
+<sup><a name="fn2">_2_</a>: CircleCI identifies available macOS releases via xcode version numbers.</sup><br/>
 <sup><a name="fn3">_3_</a>: During time windows where Ubuntu maintains three LTS releases on standard support, we do not officially support the oldest. Zeek should build fine on those, though, and any requirements for newer toolchain components should be easy to provide.</sup>
 
 For details on individual operating system versions, please consult our [OS support matrix](https://github.com/zeek/zeek/wiki/Zeek-Operating-System-Support-Matrix).
