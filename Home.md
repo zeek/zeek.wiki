@@ -1,3 +1,9 @@
+Community Contributions
+=======================
+
+* [Awesome Zeek!](https://github.com/zeek/zeek/wiki/Awesome-Zeek!)
+* [packages.zeek.org](https://packages.zeek.org), Zeek's package index
+
 Project Governance & Policies
 =============================
 
@@ -60,8 +66,6 @@ On-going Work
 =============
 
 * [Performance investigations](http://github.com/zeek/zeek/wiki/Performance-Investigations)
-* [Zeek Supervisor Client Design](http://github.com/zeek/zeek/wiki/Zeek-Supervisor-Client)
-* [Zeek Supervisor Log Handling Design](http://github.com/zeek/zeek/wiki/Zeek-Supervisor-Log-Handling)
 * [Big Ideas](https://github.com/zeek/zeek/wiki/Big-Ideas)
 * [Potential Protocol Implementations](https://github.com/zeek/zeek/wiki/Potential-Protocol-Ideas)
 
