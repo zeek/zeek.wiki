@@ -1,7 +1,7 @@
 Community Contributions
 =======================
 
-* [Awesome Zeek!](https://github.com/zeek/zeek/wiki/Awesome-Zeek!)
+* [Awesome Zeek!](https://github.com/zeek/zeek/wiki/Awesome-Zeek)
 * [packages.zeek.org](https://packages.zeek.org), Zeek's package index
 
 Project Governance & Policies
